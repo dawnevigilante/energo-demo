@@ -61,3 +61,6 @@ nav a:hover::after{transform:scaleX(1)}
   *,*::before,*::after{animation-duration:.001ms !important;transition-duration:.001ms !important}
   .rv{opacity:1;transform:none}
 }
+
+/* переносы заголовков: не оставлять одно слово на строке */
+h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
