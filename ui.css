@@ -83,3 +83,12 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
 .mdl .ok{display:none;color:#1a7f37;font-weight:700;font-size:14px}
 .mdl .fine{font-size:12px;color:#888}
 @media (max-width:560px){.mdl{padding:26px 18px 18px}.mdl h3{font-size:22px}}
+
+/* мобильная всплывающая форма: нижняя шторка, крупные поля */
+@media (max-width:560px){
+  .mbg{align-items:flex-end;padding:0}
+  .mdl{width:100%;max-height:92vh;border-radius:16px 16px 0 0;padding:26px 18px calc(18px + env(safe-area-inset-bottom,0px));transform:translateY(40px)}
+  .mdl input,.mdl select,.mdl textarea{min-height:48px;font-size:16px}
+  .mdl .mx{width:40px;height:40px;font-size:22px;right:12px;top:12px}
+  .mdl .fine{font-size:13px}
+}
