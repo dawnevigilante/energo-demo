@@ -65,4 +65,47 @@
       }
     }).observe(res, {childList:true});
   }
+
+  // 6) всплывающая форма заявки для кнопок «Получить расчёт» (data-modal)
+  var mbg = null, mLast = null;
+  function buildModal(){
+    mbg = document.createElement('div');
+    mbg.id = 'mdlBg'; mbg.className = 'mbg'; mbg.setAttribute('role','dialog'); mbg.setAttribute('aria-modal','true');
+    mbg.innerHTML = '<div class="mdl"><button class="mx" type="button" aria-label="Закрыть">×</button>'+
+      '<h3>Получить расчёт</h3><p class="msub">Оставьте контакты — менеджер подберёт оборудование под задачу и рассчитает доставку.</p>'+
+      '<form><input type="text" name="name" placeholder="Ваше имя" aria-label="Ваше имя" required>'+
+      '<input type="tel" name="phone" placeholder="Телефон" aria-label="Телефон" required>'+
+      '<input type="email" name="email" placeholder="Email" aria-label="Email">'+
+      '<textarea name="msg" rows="3" placeholder="Мощность, объект, сроки" aria-label="Мощность, объект, сроки"></textarea>'+
+      '<button type="submit">Отправить заявку</button>'+
+      '<div class="ok">Заявка принята (форма-заглушка). Позвоните по указанному телефону.</div>'+
+      '<div class="fine">Нажимая кнопку, вы соглашаетесь с обработкой персональных данных.</div></form></div>';
+    document.body.appendChild(mbg);
+    mbg.addEventListener('click', function(e){ if (e.target === mbg) closeModal(); });
+    mbg.querySelector('.mx').addEventListener('click', closeModal);
+    var f = mbg.querySelector('form');
+    f.addEventListener('submit', function(e){
+      e.preventDefault();
+      var ok = f.querySelector('.ok'); ok.style.display = 'block'; f.reset();
+      setTimeout(function(){ ok.style.display = 'none'; }, 7000);
+    });
+    document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && mbg.classList.contains('show')) closeModal(); });
+  }
+  function openModal(trigger){
+    if (!mbg) buildModal();
+    mLast = trigger || document.activeElement;
+    mbg.classList.add('show');
+    document.body.style.overflow = 'hidden';
+    setTimeout(function(){ var i = mbg.querySelector('input'); if (i) i.focus(); }, 60);
+  }
+  function closeModal(){
+    if (!mbg) return;
+    mbg.classList.remove('show');
+    document.body.style.overflow = '';
+    if (mLast && mLast.focus) mLast.focus();
+  }
+  document.querySelectorAll('[data-modal]').forEach(function(el){
+    el.addEventListener('click', function(e){ e.preventDefault(); openModal(el); });
+  });
+
 })();
