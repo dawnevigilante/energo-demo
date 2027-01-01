@@ -39,6 +39,35 @@
     });
   });
 
+  // сворачивание групп и «показать все» для длинных списков (двигатели)
+  [].forEach.call(box.querySelectorAll('.fgrp'), function (g) {
+    var h = g.querySelector('.fgrp-h');
+    if (h) h.addEventListener('click', function () {
+      g.classList.toggle('closed');
+      h.setAttribute('aria-expanded', !g.classList.contains('closed'));
+    });
+    var opts = g.querySelector('.fopts');
+    if (opts && opts.querySelectorAll('.fch').length > 8) {
+      g.classList.add('fold');
+      var btn = document.createElement('button');
+      btn.type = 'button'; btn.className = 'fmore-opt';
+      var nAll = opts.querySelectorAll('.fch').length;
+      btn.textContent = 'Показать все (' + nAll + ')';
+      btn.addEventListener('click', function () {
+        var open = g.classList.toggle('open');
+        btn.textContent = open ? 'Свернуть' : 'Показать все (' + nAll + ')';
+      });
+      g.appendChild(btn);
+    }
+  });
+  // мобильный переключатель панели
+  var fmob = document.getElementById('fmob');
+  if (fmob) fmob.addEventListener('click', function () {
+    var open = box.classList.toggle('open');
+    fmob.setAttribute('aria-expanded', open);
+    fmob.textContent = open ? 'Скрыть фильтры' : 'Фильтры';
+  });
+
   function fmt(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' '); }
   function money(n) { return n ? fmt(n) + ' ₽' : 'Цена по запросу'; }
   function esc(s) {
@@ -128,7 +157,8 @@
         for (var i = 0; i < rows.length; i++) if (chipOk(el, rows[i])) n++;
         el.setAttribute('data-n', n);
         el.classList.toggle('z', !n);
-        el.innerHTML = esc(el.getAttribute('data-label')) + ' <span>' + fmt(n) + '</span>';
+        el.innerHTML = '<i class="fbox" aria-hidden="true"></i><span class="fch-t">' + esc(el.getAttribute('data-label')) +
+          '</span><span class="fnum">' + fmt(n) + '</span>';
         if (!el.getAttribute('data-init')) {
           el.setAttribute('data-init', '1');
           el.style.display = n ? '' : 'none';
