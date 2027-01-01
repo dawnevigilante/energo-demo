@@ -155,4 +155,31 @@
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
+  /* --- витрина марок в подвале --- */
+  (function(){
+    function renderBrands(){
+      var box = document.getElementById('fbrands');
+      if (!box || box.dataset.done || !window.BRANDS) return;
+      box.dataset.done = '1';
+      var base = box.getAttribute('data-base') || '';
+      var html = '';
+      for (var i=0; i<window.BRANDS.length; i++){
+        var b = window.BRANDS[i];
+        html += '<a href="' + base + 'search.html?q=' + encodeURIComponent(b[0]) + '" title="' + esc(b[0]) + '">' +
+                '<img src="' + base + 'images/brands/' + esc(b[1]) + '" alt="' + esc(b[0]) + '" loading="lazy"></a>';
+      }
+      box.innerHTML = html;
+    }
+    function initBrands(){
+      if (!document.getElementById('fbrands')) return;
+      if (window.BRANDS) { renderBrands(); return; }
+      var cur = document.currentScript && document.currentScript.src || '';
+      var sc = document.createElement('script');
+      sc.src = (cur ? cur.replace(/[^\/]*$/, '') : '') + 'brands.js';
+      sc.onload = renderBrands;
+      document.head.appendChild(sc);
+    }
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initBrands);
+    else initBrands();
+  })();
 })();
