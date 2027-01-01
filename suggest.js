@@ -182,4 +182,32 @@
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', initBrands);
     else initBrands();
   })();
+
+  /* --- липкая нижняя панель в карточке товара (мобила) --- */
+  // 7) липкая нижняя панель в карточке товара (мобила): цена + «Заказать» + «КП»
+  var pdp = document.querySelector('.pdp');
+  if (pdp) {
+    var sbActs = pdp.querySelector('.acts');
+    var sbPrice = pdp.querySelector('.price');
+    var sbBtn = sbActs && sbActs.querySelector('a.btn');
+    var sbar = document.createElement('div');
+    sbar.className = 'sbar'; sbar.id = 'sbar';
+    sbar.innerHTML = '<div class="sbar-p">' + (sbPrice ? sbPrice.innerHTML : '') + '</div>' +
+      '<a class="sbar-b" href="' + (sbBtn ? sbBtn.getAttribute('href') : '#contact') + '">Заказать</a>' +
+      '<button type="button" class="sbar-b sec" id="sbar-kp">КП</button>';
+    document.body.appendChild(sbar);
+    var sbKp = sbar.querySelector('#sbar-kp');
+    sbKp.addEventListener('click', function () {
+      var k = document.getElementById('kp-open');
+      if (k) k.click(); else location.href = 'index.html#contact';
+    });
+    function sbToggle() {
+      var show = window.scrollY > 240;
+      if (sbActs) show = sbActs.getBoundingClientRect().top < 40 || window.scrollY > 400;
+      sbar.classList.toggle('show', show);
+      document.body.classList.toggle('has-sbar', show);
+    }
+    window.addEventListener('scroll', sbToggle, {passive: true});
+    sbToggle();
+  }
 })();

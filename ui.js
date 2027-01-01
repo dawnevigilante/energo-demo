@@ -107,5 +107,4 @@
   document.querySelectorAll('[data-modal]').forEach(function(el){
     el.addEventListener('click', function(e){ e.preventDefault(); openModal(el); });
   });
-
 })();

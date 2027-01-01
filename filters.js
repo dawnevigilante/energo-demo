@@ -11,7 +11,10 @@
   var freset = document.getElementById('freset');
   var fmorewrap = document.getElementById('fmorewrap');
   var fmore = document.getElementById('fmore');
+  var sortsel = document.getElementById('sortsel');
   if (!cat) return;
+  var sort = '';
+  if (sortsel) sortsel.addEventListener('change', function () { sort = sortsel.value; withData(apply); });
   var origCat = cat.innerHTML;
   var origPager = pager ? pager.outerHTML : '';
   var pagerShown = true;
@@ -134,10 +137,24 @@
     }
   }
 
+  function bySort(a, b) {
+    var A, B;
+    if (sort === 'pa' || sort === 'pd') {
+      A = a[1] || 0; B = b[1] || 0;
+      if (!A !== !B) return A ? -1 : 1;
+      if (!A) return 0;
+      return sort === 'pa' ? A - B : B - A;
+    }
+    A = a[2] || 0; B = b[2] || 0;
+    if (!A !== !B) return A ? -1 : 1;
+    if (!A) return 0;
+    return sort === 'ka' ? A - B : B - A;
+  }
+
   function apply() {
     if (!loaded) return;
     var sel = activeGroups();
-    if (!sel.length) {
+    if (!sel.length && !sort) {
       cat.innerHTML = origCat;
       if (pager) { pager.style.display = pagerShown ? '' : 'none'; }
       if (fmorewrap) fmorewrap.hidden = true;
@@ -147,7 +164,8 @@
       return;
     }
     if (pager) pager.style.display = 'none';
-    cur = DATA.filter(function (r) { return rowMatches(r, sel); });
+    cur = sel.length ? DATA.filter(function (r) { return rowMatches(r, sel); }) : DATA.slice();
+    if (sort) cur.sort(bySort);
     shown = 0;
     cat.innerHTML = '';
     renderMore();
@@ -167,7 +185,7 @@
       fmorewrap.hidden = !(cur.length > shown);
       if (fmore) fmore.textContent = 'Показать ещё ' + Math.min(STEP, cur.length - shown);
     }
-    if (!cur.length) {
+    if (!cur.length && activeGroups().length) {
       cat.innerHTML = '<div class="fempty">По выбранным фильтрам ничего не найдено. Снимите один из фильтров.</div>';
     }
   }

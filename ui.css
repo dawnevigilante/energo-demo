@@ -146,3 +146,38 @@ footer .fbrands a{display:flex;align-items:center;justify-content:center;height:
 footer .fbrands a:hover{outline:2px solid var(--yellow)}
 footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;display:block}
 @media(max-width:600px){footer .fbrands img{height:34px}.fbrands{grid-template-columns:repeat(auto-fill,minmax(86px,1fr));gap:6px}footer .fbrands a{height:52px;padding:4px 6px}}
+
+/* --- сортировка в каталоге --- */
+.frow.fsort{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.frow.fsort .flbl{font-weight:700;font-size:14px}
+.frow.fsort select{background:#fff;color:var(--black);border:1px solid #ddd9cb;border-radius:4px;padding:9px 12px;font:inherit;font-weight:700;font-size:14px;cursor:pointer}
+.frow.fsort select:focus{outline:2px solid var(--yellow);outline-offset:1px}
+
+/* --- калькулятор мощности --- */
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,380px);gap:26px;align-items:start}
+.calc-loads{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.cl{display:flex;gap:10px;align-items:center;background:#fff;border:1px solid #e3dfd1;border-radius:4px;padding:12px 14px;cursor:pointer;font-size:15px;line-height:1.3;transition:border-color .15s,background .15s}
+.cl input{width:18px;height:18px;accent-color:var(--yellow-dark);flex:none;margin:0}
+.cl small{display:block;color:#777;font-size:12px}
+.cl:hover{border-color:var(--yellow-dark)}
+.cl:has(input:checked){border-color:var(--yellow-dark);background:#FFF7DC}
+.calc-res{background:#fff;border:1px solid #e3dfd1;border-radius:4px;padding:20px;position:sticky;top:90px}
+.calc-num{font-size:42px;font-weight:800;line-height:1;letter-spacing:-1px}
+.calc-num span{font-size:16px;font-weight:700;margin-left:6px;letter-spacing:0}
+.calc-note{color:#555;font-size:13px;margin:8px 0 0;line-height:1.45}
+.calc-hint,.calc-wait{color:#777;font-size:14px}
+.calc-items{margin-top:14px;display:grid;gap:8px}
+.calc-it{display:flex;gap:10px;align-items:baseline;border-top:1px solid #eee;padding-top:8px;font-size:14px}
+.calc-it a{flex:1;font-weight:600;color:var(--black)}
+.calc-it b{white-space:nowrap}
+.calc-it span{white-space:nowrap;color:#555}
+.calc-more{display:inline-block;margin-top:12px;font-weight:700;color:var(--black);border-bottom:2px solid var(--yellow)}
+@media(max-width:860px){.calc{grid-template-columns:1fr}.calc-res{position:static}.calc-num{font-size:36px}}
+
+/* --- липкая нижняя панель в карточке (мобила) --- */
+.sbar{position:fixed;left:0;right:0;bottom:0;z-index:70;display:none;align-items:center;gap:10px;background:var(--black);color:#fff;padding:10px 14px;box-shadow:0 -6px 20px rgba(0,0,0,.28);transform:translateY(110%);transition:transform .22s ease}
+.sbar.show{transform:none}
+.sbar-p{font-size:19px;font-weight:800;flex:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sbar-b{background:var(--yellow);color:var(--black);font-weight:800;padding:11px 16px;border-radius:4px;font-size:15px;white-space:nowrap;border:0;cursor:pointer;line-height:1.2}
+.sbar-b.sec{background:transparent;color:#fff;border:2px solid #5a574d}
+@media(max-width:860px){.sbar{display:flex}body.has-sbar{padding-bottom:66px}}
