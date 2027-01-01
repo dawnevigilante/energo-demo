@@ -26,11 +26,11 @@
   /* header */
   header{background:var(--black);color:var(--white);position:sticky;top:0;z-index:50;border-bottom:3px solid var(--yellow)}
   .head{display:flex;align-items:center;justify-content:space-between;height:76px;position:relative}
-  .logo{font-weight:900;font-size:30px;letter-spacing:.5px;text-transform:uppercase}
+  .logo{font-weight:900;font-size:26px;letter-spacing:.5px;text-transform:uppercase}
   .logo span{color:var(--yellow)}
-  nav a{margin-left:16px;font-size:15px;font-weight:600;opacity:.9;white-space:nowrap}
+  nav a{margin-left:26px;font-size:15px;font-weight:600;opacity:.9}
   nav a:hover{color:var(--yellow);opacity:1}
-  .phone{background:var(--yellow);color:var(--black);padding:10px 18px;font-weight:800;border-radius:4px;white-space:nowrap;margin-left:16px;flex:0 0 auto}
+  .phone{background:var(--yellow);color:var(--black);padding:10px 18px;font-weight:800;border-radius:4px;white-space:nowrap}
   .nav-toggle{position:absolute;opacity:0;pointer-events:none}
   .burger{display:none;align-items:center;justify-content:center;width:42px;height:42px;border:2px solid var(--yellow);border-radius:4px;color:var(--yellow);cursor:pointer;flex:0 0 auto;margin-left:12px}
   .burger b,.burger b:before,.burger b:after{display:block;width:20px;height:2px;background:currentColor;position:relative;content:""}
@@ -92,8 +92,6 @@
   .item h4{font-size:18px;overflow-wrap:break-word}
   .item .meta{color:var(--grey);font-size:14px}
   .item .price{font-weight:900;font-size:20px;margin-top:auto}
-.price a[data-modal]{color:inherit;text-decoration:underline dotted;text-underline-offset:3px;cursor:pointer}
-.price a[data-modal]:hover{color:#000;text-decoration-color:#000}
   .item .price small{font-size:12px;color:var(--grey);font-weight:600;display:block}
   .item .order{background:var(--black);color:var(--yellow);text-align:center;padding:10px;font-weight:800;font-size:14px}
   .note{margin-top:28px;font-size:14px;color:var(--grey)}
@@ -162,16 +160,16 @@
     .adv div{padding:28px 22px}
     /* шапка: логотип + бургер в первой строке, телефон — во второй */
     .head{height:auto;padding-top:10px;padding-bottom:10px;flex-wrap:wrap;row-gap:10px}
-    .logo{font-size:24px}
+    .logo{font-size:21px}
     .burger{margin-left:auto}
-    .phone{order:10;flex:1 0 100%;text-align:center;font-size:15px;padding:11px;margin-left:0}
+    .phone{order:10;flex:1 0 100%;text-align:center;font-size:15px;padding:11px}
     section[id],#top{scroll-margin-top:120px}
     .cat-title,.item{scroll-margin-top:130px}
   }
   @media (max-width:380px){
     .card{padding:24px 18px}
     .card h3{font-size:22px;overflow-wrap:break-word}
-    .logo{font-size:20px}
+    .logo{font-size:18px}
     .chips a,.chips span{font-size:13px;padding:5px 10px}
   }
 
@@ -558,6 +556,31 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
   .mdl .fine{font-size:13px}
 }
 
+/* фильтры каталога (v8): топливо, охлаждение, исполнение, АВР, запуск */
+.filts{border:1px solid #e5e2d6;background:var(--off);padding:14px 16px;margin:0 0 22px}
+.filts .frow{display:flex;align-items:flex-start;gap:10px;margin:7px 0}
+.filts .flab{flex:0 0 110px;font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--grey);padding-top:9px}
+.filts .fchips{display:flex;flex-wrap:wrap;gap:7px}
+.filts .fch{border:1px solid #cfc9b5;background:#fff;padding:6px 12px;font-size:14px;font-weight:600;font-family:inherit;color:var(--black);cursor:pointer;line-height:1.3}
+.filts .fch span{color:var(--grey);font-weight:600;font-size:12px;margin-left:2px}
+.filts .fch:hover{border-color:var(--black)}
+.filts .fch.on{background:var(--yellow);border-color:var(--yellow)}
+.filts .fch.on span{color:#3a3000}
+.filts .fstat{justify-content:space-between;align-items:center;margin-top:2px}
+.filts .fcount{font-size:13px;color:var(--grey)}
+.filts .fcount b{color:var(--black)}
+.filts .freset{border:0;background:none;text-decoration:underline;font-size:13px;font-family:inherit;color:var(--grey);cursor:pointer;padding:6px 0}
+.filts .freset:hover{color:var(--black)}
+.fmore{margin:22px 0 0}
+.fmore-btn{display:inline-block;border:2px solid var(--black);background:#fff;color:var(--black);padding:11px 26px;font-weight:800;font-size:15px;font-family:inherit;cursor:pointer}
+.fmore-btn:hover{background:var(--yellow);border-color:var(--yellow)}
+.fempty{padding:26px 0;color:var(--grey);font-size:15px}
+@media(max-width:760px){
+  .filts{padding:12px}
+  .filts .frow{flex-direction:column;gap:6px;margin:10px 0}
+  .filts .flab{flex:none;padding-top:0}
+  .filts .fstat{flex-direction:row}
+}
 
 </style>
 </head>
@@ -572,7 +595,6 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
       <a href="search.html">Поиск</a>
       <a href="index.html#advantages">Преимущества</a>
       <a href="index.html#process">Этапы</a>
-      <a href="index.html#delivery">Доставка</a>
       <a href="index.html#contact">Контакты</a>
     </nav>
     <a class="phone" href="tel:+700****0000">+7 (000) 000-00-00</a>
@@ -584,118 +606,71 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
   <div class="wrap">
     <div class="crumbs"><a href="index.html">Главная</a> / <a href="catalog.html">Каталог</a> / Осветительные мачты</div>
     <h1>Осветительные мачты</h1>
-    <p>Осветительные установки для стройки, дорожных работ и аварийного освещения. 220 позиций · страница 1 из 4<br>Нужна консультация и подбор? <a href="index.html#contact">Оставьте заявку</a> — с вами свяжутся наши инженеры.</p>
+    <p>Осветительные установки для стройки, дорожных работ и аварийного освещения. 100 позиций · страница 1 из 2<br>Нужна консультация и подбор? <a href="index.html#contact">Оставьте заявку</a> — с вами свяжутся наши инженеры.</p>
   </div>
 </section>
 <section class="alt">
   <div class="wrap">
     
-        
+        <div class="filts" id="filts" data-src="f-machy.js">
+      <div class="frow"><span class="flab">Топливо</span><div class="fchips"><button type="button" class="fch" data-grp="fuel" data-b="1">дизель</button><button type="button" class="fch" data-grp="fuel" data-b="2">бензин</button><button type="button" class="fch" data-grp="fuel" data-b="4">газ</button></div></div>
+      <div class="frow"><span class="flab">Охлаждение</span><div class="fchips"><button type="button" class="fch" data-grp="cool" data-b="8">жидкостное</button><button type="button" class="fch" data-grp="cool" data-b="16">воздушное</button></div></div>
+      <div class="frow"><span class="flab">Исполнение</span><div class="fchips"><button type="button" class="fch" data-grp="enc" data-b="32">в кожухе</button><button type="button" class="fch" data-grp="enc" data-b="64">без кожуха</button><button type="button" class="fch" data-grp="enc" data-b="128">контейнер</button></div></div>
+      <div class="frow"><span class="flab">АВР</span><div class="fchips"><button type="button" class="fch" data-grp="avr" data-b="1024">с АВР</button><button type="button" class="fch" data-grp="avr" data-b="2048">без АВР</button></div></div>
+      <div class="frow"><span class="flab">Запуск</span><div class="fchips"><button type="button" class="fch" data-grp="start" data-b="256">электростартер</button><button type="button" class="fch" data-grp="start" data-b="512">ручной</button></div></div>
+      <div class="frow fstat"><span class="fcount" id="fcount"></span><button type="button" class="freset" id="freset">Сбросить фильтры</button></div>
+    </div>
+    <div class="fmore" id="fmorewrap" hidden><button type="button" class="fmore-btn" id="fmore">Показать ещё</button></div>
+    <script src="filters.js" defer></script>
     <div class="catalog">
       <div class="item">
         <div class="thumb"><a href="p/cc/cc823e6202.html"><img src="images/v2/53db032a076ae45e.jpg" alt="Вышка освещения Generac CUBE+ Empty LED 4x320W" loading="lazy"></a></div>
         <h4><a href="p/cc/cc823e6202.html">Вышка освещения Generac CUBE+ Empty LED 4x320W</a></h4>
         <div class="meta">без двигателя</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/cc/cc823e6202.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/af/afda006e5b.html"><img src="images/v2/f91ee8b1abf28f4c.jpg" alt="Вышка освещения Generac CUBE+ Empty MH 4x1000W" loading="lazy"></a></div>
-        <h4><a href="p/af/afda006e5b.html">Вышка освещения Generac CUBE+ Empty MH 4x1000W</a></h4>
-        <div class="meta">без двигателя</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/af/afda006e5b.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/cf/cf666e1533.html"><img src="images/v2/8983e99a45e32aba.jpg" alt="Генератор Kedasa Alpha KLD 5000 4x320W" loading="lazy"></a></div>
         <h4><a href="p/cf/cf666e1533.html">Генератор Kedasa Alpha KLD 5000 4x320W</a></h4>
         <div class="meta">Kohler (Франция)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/cf/cf666e1533.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/24/24c6a8c443.html"><img src="images/v2/dcd6cc2307d764e9.jpg" alt="Генератор Kedasa Okapi MINE 6x320W" loading="lazy"></a></div>
-        <h4><a href="p/24/24c6a8c443.html">Генератор Kedasa Okapi MINE 6x320W</a></h4>
-        <div class="meta">Yanmar (Япония)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/24/24c6a8c443.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/bf/bf8bf47530.html"><img src="images/v2/7ead55061a3931e3.jpg" alt="Генератор MPMC MLT 4 KSC-1400DLF" loading="lazy"></a></div>
         <h4><a href="p/bf/bf8bf47530.html">Генератор MPMC MLT 4 KSC-1400DLF</a></h4>
         <div class="meta">Kubota (Япония)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/bf/bf8bf47530.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/d5/d59535d527.html"><img src="images/v2/b2e940907275fa84.jpg" alt="Генератор MPMC MLT 4 KSC-4000LD" loading="lazy"></a></div>
-        <h4><a href="p/d5/d59535d527.html">Генератор MPMC MLT 4 KSC-4000LD</a></h4>
-        <div class="meta">Kubota (Япония)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/d5/d59535d527.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/cf/cfe36371c6.html"><img src="images/v2/c17e87e42163ae0f.jpg" alt="Генератор Trime X-Start 4x160W" loading="lazy"></a></div>
-        <h4><a href="p/cf/cfe36371c6.html">Генератор Trime X-Start 4x160W</a></h4>
-        <div class="meta">Kubota (Япония)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/cf/cfe36371c6.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/e3/e34bd8e4e2.html"><img src="images/v2/38512864b60cc2b3.jpg" alt="Генератор Trime X-Start 6x160W" loading="lazy"></a></div>
         <h4><a href="p/e3/e34bd8e4e2.html">Генератор Trime X-Start 6x160W</a></h4>
         <div class="meta">Kubota (Япония)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/e3/e34bd8e4e2.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/ba/ba3e7c5f7d.html"><img src="images/v2/229560fb81c48438.jpg" alt="Генератор Wacker Neuson LTS8K (50 Гц)" loading="lazy"></a></div>
-        <h4><a href="p/ba/ba3e7c5f7d.html">Генератор Wacker Neuson LTS8K (50 Гц)</a></h4>
-        <div class="meta">Kubota (Япония)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/ba/ba3e7c5f7d.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/da/daf286a141.html"><img src="images/v2/229560fb81c48438.jpg" alt="Генератор Wacker Neuson LTS8K (60 Гц)" loading="lazy"></a></div>
         <h4><a href="p/da/daf286a141.html">Генератор Wacker Neuson LTS8K (60 Гц)</a></h4>
         <div class="meta">Kubota (Япония)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/da/daf286a141.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/14/14a816d598.html"><img src="images/v2/64dc0a513d73ae37.jpg" alt="Генератор с осветительной мачтой Generac Linktiwer ATEX 4x150W" loading="lazy"></a></div>
-        <h4><a href="p/14/14a816d598.html">Генератор с осветительной мачтой Generac Linktiwer ATEX 4x150W</a></h4>
-        <div class="meta">без двигателя</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/14/14a816d598.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/84/8405305b6d.html"><img src="images/v2/64dc0a513d73ae37.jpg" alt="Генератор с осветительной мачтой Generac Linktiwer LED 4x185W" loading="lazy"></a></div>
         <h4><a href="p/84/8405305b6d.html">Генератор с осветительной мачтой Generac Linktiwer LED 4x185W</a></h4>
         <div class="meta">без двигателя</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/84/8405305b6d.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/5b/5bd611b8c4.html"><img src="images/v2/96b8e893f0f602f1.jpg" alt="Генератор с осветительной мачтой Generac Linktiwer MH 4x400W" loading="lazy"></a></div>
-        <h4><a href="p/5b/5bd611b8c4.html">Генератор с осветительной мачтой Generac Linktiwer MH 4x400W</a></h4>
-        <div class="meta">без двигателя</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/5b/5bd611b8c4.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/55/55e4d90227.html"><img src="images/v2/bac9a3d5cd282deb.jpg" alt="Генератор с осветительной мачтой Generac Linktiwer UFO 1x400W" loading="lazy"></a></div>
         <h4><a href="p/55/55e4d90227.html">Генератор с осветительной мачтой Generac Linktiwer UFO 1x400W</a></h4>
         <div class="meta">без двигателя</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/55/55e4d90227.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/db/db502c3483.html"><img src="images/v2/2f4a992bdb7aa1c3.jpg" alt="Генератор с осветительной мачтой Light-techno LT1100" loading="lazy"></a></div>
-        <h4><a href="p/db/db502c3483.html">Генератор с осветительной мачтой Light-techno LT1100</a></h4>
-        <div class="meta">без двигателя</div>
-        <div class="price">159 900 ₽</div>
-        <div class="acts-row"><a class="order" href="p/db/db502c3483.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/d9/d940f79bca.html"><img src="images/v2/1e33fdc652bf5bf2.jpg" alt="Генератор с осветительной мачтой Light-techno LT1150" loading="lazy"></a></div>
@@ -705,20 +680,6 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
         <div class="acts-row"><a class="order" href="p/d9/d940f79bca.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/15/1525980b92.html"><img src="images/v2/80d74cca9d6b1789.jpg" alt="Генератор с осветительной мачтой Light-techno LT1200" loading="lazy"></a></div>
-        <h4><a href="p/15/1525980b92.html">Генератор с осветительной мачтой Light-techno LT1200</a></h4>
-        <div class="meta">без двигателя</div>
-        <div class="price">57 900 ₽</div>
-        <div class="acts-row"><a class="order" href="p/15/1525980b92.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/93/938e069540.html"><img src="images/v2/f002186e3e8cb2f7.jpg" alt="Генератор с осветительной мачтой ТСС Многофункциональный мобильный агрегат 4 в 1 WALGG 5.0/200E" loading="lazy"></a></div>
-        <h4><a href="p/93/938e069540.html">Генератор с осветительной мачтой ТСС Многофункциональный мобильный агрегат 4 в 1 WALGG 5.0/200E</a></h4>
-        <div class="meta">TSS (Россия)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/93/938e069540.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
         <div class="thumb"><a href="p/93/93d63f9d71.html"><img src="images/v2/789a8917e5a56b1f.jpg" alt="ДГУ AGG AD11-230Y-S" loading="lazy"></a></div>
         <h4><a href="p/93/93d63f9d71.html">ДГУ AGG AD11-230Y-S</a></h4>
         <div class="meta">Yanmar</div>
@@ -726,165 +687,74 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
         <div class="acts-row"><a class="order" href="p/93/93d63f9d71.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/02/02439f07e9.html"><img src="images/v2/60cead964e50de79.jpg" alt="ДГУ Atlas Copco H6+" loading="lazy"></a></div>
-        <h4><a href="p/02/02439f07e9.html">ДГУ Atlas Copco H6+</a></h4>
-        <div class="meta">Kubota (Япония)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/02/02439f07e9.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
         <div class="thumb"><a href="p/25/25824ef98b.html"><img src="images/v2/145ce5b2d3e5d758.jpg" alt="ДГУ Atlas Copco V4+" loading="lazy"></a></div>
         <h4><a href="p/25/25824ef98b.html">ДГУ Atlas Copco V4+</a></h4>
         <div class="meta">Kubota (Япония)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/25/25824ef98b.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/7a/7ae9c9a1fd.html"><img src="images/v2/2524962a90618ccb.jpg" alt="ДГУ Atlas Copco V5+" loading="lazy"></a></div>
-        <h4><a href="p/7a/7ae9c9a1fd.html">ДГУ Atlas Copco V5+</a></h4>
-        <div class="meta">Kubota (Япония)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/7a/7ae9c9a1fd.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/d3/d3498379a3.html"><img src="images/v2/f47c330f234ac53e.jpg" alt="ДГУ Baysar ZUX2000 MI M8,5 LED" loading="lazy"></a></div>
         <h4><a href="p/d3/d3498379a3.html">ДГУ Baysar ZUX2000 MI M8,5 LED</a></h4>
         <div class="meta">Mitsubishi (Япония)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/d3/d3498379a3.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/df/dfe3a17452.html"><img src="images/v2/2a38bd7a65e0c7c9.jpg" alt="ДГУ CTG LTW3K LED" loading="lazy"></a></div>
-        <h4><a href="p/df/dfe3a17452.html">ДГУ CTG LTW3K LED</a></h4>
-        <div class="meta">Kubota</div>
-        <div class="price">1 320 837 ₽</div>
-        <div class="acts-row"><a class="order" href="p/df/dfe3a17452.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/bc/bc51b77ede.html"><img src="images/v2/3b6d9b541b05680b.jpg" alt="ДГУ Generac MT1 LED 4x185W" loading="lazy"></a></div>
         <h4><a href="p/bc/bc51b77ede.html">ДГУ Generac MT1 LED 4x185W</a></h4>
         <div class="meta">Yanmar (Япония)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/bc/bc51b77ede.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/c6/c682613d91.html"><img src="images/v2/96b8e893f0f602f1.jpg" alt="ДГУ Generac MT1 MH 4x400W" loading="lazy"></a></div>
-        <h4><a href="p/c6/c682613d91.html">ДГУ Generac MT1 MH 4x400W</a></h4>
-        <div class="meta">Yanmar (Япония)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/c6/c682613d91.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/ed/edfe3fa77d.html"><img src="images/v2/7d1c5b9273705382.jpg" alt="ДГУ Generac MT2 4x185W Honda" loading="lazy"></a></div>
-        <h4><a href="p/ed/edfe3fa77d.html">ДГУ Generac MT2 4x185W Honda</a></h4>
-        <div class="meta">Honda (Япония)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/ed/edfe3fa77d.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/8c/8c1407116d.html"><img src="images/v2/a4e3e7e7ce2a2c44.jpg" alt="ДГУ MPMC MLT 4 KD-4000LS" loading="lazy"></a></div>
         <h4><a href="p/8c/8c1407116d.html">ДГУ MPMC MLT 4 KD-4000LS</a></h4>
         <div class="meta">Kubota (Япония)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/8c/8c1407116d.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/99/994f341c61.html"><img src="images/v2/a4e3e7e7ce2a2c44.jpg" alt="ДГУ MPMC MLT 4 KME-1400LS" loading="lazy"></a></div>
-        <h4><a href="p/99/994f341c61.html">ДГУ MPMC MLT 4 KME-1400LS</a></h4>
-        <div class="meta">Kubota (Япония)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/99/994f341c61.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/0b/0b9f36215b.html"><img src="images/v2/a4e3e7e7ce2a2c44.jpg" alt="ДГУ MPMC MLT 4 KSC-4000LS" loading="lazy"></a></div>
         <h4><a href="p/0b/0b9f36215b.html">ДГУ MPMC MLT 4 KSC-4000LS</a></h4>
         <div class="meta">Kubota (Япония)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/0b/0b9f36215b.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/12/126bc21e65.html"><img src="images/v2/4551193720efe736.jpg" alt="ДГУ Trime X-Box 4x320W" loading="lazy"></a></div>
-        <h4><a href="p/12/126bc21e65.html">ДГУ Trime X-Box 4x320W</a></h4>
-        <div class="meta">Kubota (Япония)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/12/126bc21e65.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/e1/e1b03bb192.html"><img src="images/v2/82317a17ea783e82.jpg" alt="ДГУ Trime X-Box 6x160W" loading="lazy"></a></div>
         <h4><a href="p/e1/e1b03bb192.html">ДГУ Trime X-Box 6x160W</a></h4>
         <div class="meta">Kubota (Япония)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/e1/e1b03bb192.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/08/080b526a9a.html"><img src="images/v2/ff85523c99feaebb.jpg" alt="ДГУ Trime X-Rent 6x320W" loading="lazy"></a></div>
-        <h4><a href="p/08/080b526a9a.html">ДГУ Trime X-Rent 6x320W</a></h4>
-        <div class="meta">Kubota (Япония)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/08/080b526a9a.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/63/63242bfa07.html"><img src="images/v2/9326e8bc9c2aa703.jpg" alt="ДГУ ТСС ЭД-16С-Т400-1РПМ18" loading="lazy"></a></div>
         <h4><a href="p/63/63242bfa07.html">ДГУ ТСС ЭД-16С-Т400-1РПМ18</a></h4>
         <div class="meta">Perkins (Великобритания)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/63/63242bfa07.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/a4/a4e35a10a7.html"><img src="images/v2/fef904ee45bc995f.jpg" alt="ДЭС Atlas Copco B5+" loading="lazy"></a></div>
-        <h4><a href="p/a4/a4e35a10a7.html">ДЭС Atlas Copco B5+</a></h4>
-        <div class="meta">Hatz (Германия)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/a4/a4e35a10a7.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/30/305341dd4f.html"><img src="images/v2/10c01d9654df6cb0.jpg" alt="ДЭС Generac MT1 RT-UFO 1x400W" loading="lazy"></a></div>
         <h4><a href="p/30/305341dd4f.html">ДЭС Generac MT1 RT-UFO 1x400W</a></h4>
         <div class="meta">Yanmar (Япония)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/30/305341dd4f.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/43/4333d917d0.html"><img src="images/v2/fbb2400257b424b2.jpg" alt="ДЭС Generac VTevo K 4x320W" loading="lazy"></a></div>
-        <h4><a href="p/43/4333d917d0.html">ДЭС Generac VTevo K 4x320W</a></h4>
-        <div class="meta">Kubota (Япония)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/43/4333d917d0.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/49/49ee6b92d9.html"><img src="images/v2/6735c380301925b1.jpg" alt="ДЭС Himoinsa AS4005ECO M5" loading="lazy"></a></div>
-        <h4><a href="p/49/49ee6b92d9.html">ДЭС Himoinsa AS4005ECO M5</a></h4>
-        <div class="meta">Yanmar (Япония)</div>
-        <div class="price">654 642 ₽</div>
-        <div class="acts-row"><a class="order" href="p/49/49ee6b92d9.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/a4/a4061227f1.html"><img src="images/v2/dfd048a9d63177f2.jpg" alt="ДЭС Himoinsa AS4006V M5" loading="lazy"></a></div>
         <h4><a href="p/a4/a4061227f1.html">ДЭС Himoinsa AS4006V M5</a></h4>
         <div class="meta">Yanmar (Япония)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/a4/a4061227f1.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/75/75332faf50.html"><img src="images/v2/41f1d23c8d2edc6a.jpg" alt="ДЭС Himoinsa Box LED M5" loading="lazy"></a></div>
-        <h4><a href="p/75/75332faf50.html">ДЭС Himoinsa Box LED M5</a></h4>
-        <div class="meta">Yanmar (Япония)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/75/75332faf50.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/7e/7e41465bf7.html"><img src="images/v2/964407283ceadfa0.jpg" alt="ДЭС Himoinsa Compact Heavy Duty LED M5" loading="lazy"></a></div>
         <h4><a href="p/7e/7e41465bf7.html">ДЭС Himoinsa Compact Heavy Duty LED M5</a></h4>
         <div class="meta">Yanmar (Япония)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/7e/7e41465bf7.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/c8/c830b1d421.html"><img src="images/v2/a4e3e7e7ce2a2c44.jpg" alt="ДЭС MPMC MLT 4 KSC-1400DLS" loading="lazy"></a></div>
-        <h4><a href="p/c8/c830b1d421.html">ДЭС MPMC MLT 4 KSC-1400DLS</a></h4>
-        <div class="meta">Kubota (Япония)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/c8/c830b1d421.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/90/903eaf2746.html"><img src="images/v2/fab568bb3d54c13e.jpg" alt="ДЭС Trime X-Mine 1800 6x300W" loading="lazy"></a></div>
@@ -894,13 +764,6 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
         <div class="acts-row"><a class="order" href="p/90/903eaf2746.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/35/355e454496.html"><img src="images/v2/993ea8296964a2f4.jpg" alt="ДЭС Trime X-Mine Monster 30x150W" loading="lazy"></a></div>
-        <h4><a href="p/35/355e454496.html">ДЭС Trime X-Mine Monster 30x150W</a></h4>
-        <div class="meta">Kubota (Япония)</div>
-        <div class="price">19 900 000 ₽</div>
-        <div class="acts-row"><a class="order" href="p/35/355e454496.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
         <div class="thumb"><a href="p/79/79e8dc1702.html"><img src="images/v2/f8c54e778df7e7d1.jpg" alt="Дизель генератор Energoprom LLH V9" loading="lazy"></a></div>
         <h4><a href="p/79/79e8dc1702.html">Дизель генератор Energoprom LLH V9</a></h4>
         <div class="meta">Kohler (Франция)</div>
@@ -908,116 +771,282 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
         <div class="acts-row"><a class="order" href="p/79/79e8dc1702.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/88/8844946103.html"><img src="images/v2/a865cc751391c172.jpg" alt="Дизель генератор Generac VT-Mine K 6x320W" loading="lazy"></a></div>
-        <h4><a href="p/88/8844946103.html">Дизель генератор Generac VT-Mine K 6x320W</a></h4>
-        <div class="meta">Kubota (Япония)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/88/8844946103.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
         <div class="thumb"><a href="p/e6/e61ff3bdaa.html"><img src="images/v2/a865cc751391c172.jpg" alt="Дизель генератор Generac VT-Mine P 6x320W" loading="lazy"></a></div>
         <h4><a href="p/e6/e61ff3bdaa.html">Дизель генератор Generac VT-Mine P 6x320W</a></h4>
         <div class="meta">Perkins (Великобритания)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/e6/e61ff3bdaa.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/46/46003e87de.html"><img src="images/v2/fbb2400257b424b2.jpg" alt="Дизель генератор Generac VTevo Y 4x320W" loading="lazy"></a></div>
-        <h4><a href="p/46/46003e87de.html">Дизель генератор Generac VTevo Y 4x320W</a></h4>
-        <div class="meta">Yanmar (Япония)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/46/46003e87de.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/d1/d1a7a8cd92.html"><img src="images/v2/627b85b8aa3f1da7.jpg" alt="Дизель генератор Generac Vmax 6x320W" loading="lazy"></a></div>
-        <h4><a href="p/d1/d1a7a8cd92.html">Дизель генератор Generac Vmax 6x320W</a></h4>
-        <div class="meta">Perkins (Великобритания)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/d1/d1a7a8cd92.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/de/debc261e88.html"><img src="images/v2/646c14ad28ca1edd.jpg" alt="Дизель генератор Himoinsa AS4006 M5" loading="lazy"></a></div>
         <h4><a href="p/de/debc261e88.html">Дизель генератор Himoinsa AS4006 M5</a></h4>
         <div class="meta">Yanmar (Япония)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/de/debc261e88.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/14/14f5dd12d1.html"><img src="images/v2/4da1953baa913ca2.jpg" alt="Дизель генератор Himoinsa AS4008 M5" loading="lazy"></a></div>
-        <h4><a href="p/14/14f5dd12d1.html">Дизель генератор Himoinsa AS4008 M5</a></h4>
-        <div class="meta">Yanmar (Япония)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/14/14f5dd12d1.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/86/86d19176bc.html"><img src="images/v2/82a1fca939464807.jpg" alt="Дизель генератор Himoinsa Compact Heavy Duty M5" loading="lazy"></a></div>
         <h4><a href="p/86/86d19176bc.html">Дизель генератор Himoinsa Compact Heavy Duty M5</a></h4>
         <div class="meta">Yanmar (Япония)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/86/86d19176bc.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/01/01fec7550f.html"><img src="images/v2/686305b6ae885e9a.jpg" alt="Дизель генератор Himoinsa Compact Standart M5" loading="lazy"></a></div>
-        <h4><a href="p/01/01fec7550f.html">Дизель генератор Himoinsa Compact Standart M5</a></h4>
-        <div class="meta">Yanmar (Япония)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/01/01fec7550f.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/d3/d3bdb63eb4.html"><img src="images/v2/9e4402f2f64dea61.jpg" alt="Дизель генератор Himoinsa Mini Kit" loading="lazy"></a></div>
         <h4><a href="p/d3/d3bdb63eb4.html">Дизель генератор Himoinsa Mini Kit</a></h4>
         <div class="meta">Yanmar (Япония)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/d3/d3bdb63eb4.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/99/9937b3f947.html"><img src="images/v2/dcc391b17f46a560.jpg" alt="Дизель генератор Trime X-Double 12x320W" loading="lazy"></a></div>
-        <h4><a href="p/99/9937b3f947.html">Дизель генератор Trime X-Double 12x320W</a></h4>
-        <div class="meta">Kubota (Япония)</div>
-        <div class="price">6 800 000 ₽</div>
-        <div class="acts-row"><a class="order" href="p/99/9937b3f947.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/a5/a5a1a0b7ac.html"><img src="images/v2/28e2649ea3e86ac9.jpg" alt="Дизель генератор Trime X-Hybrid 4x150W LED" loading="lazy"></a></div>
         <h4><a href="p/a5/a5a1a0b7ac.html">Дизель генератор Trime X-Hybrid 4x150W LED</a></h4>
         <div class="meta">Kubota (Япония)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/a5/a5a1a0b7ac.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/74/74958aa1c6.html"><img src="images/v2/ca580bf2724c2791.jpg" alt="Дизель генератор Trime X-Light 4x1000W MH" loading="lazy"></a></div>
-        <h4><a href="p/74/74958aa1c6.html">Дизель генератор Trime X-Light 4x1000W MH</a></h4>
-        <div class="meta">Kubota (Япония)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/74/74958aa1c6.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/65/65ff929e7a.html"><img src="images/v2/53eaeafa576fed03.jpg" alt="Дизель генератор Trime X-Light 6x150W LED" loading="lazy"></a></div>
-        <h4><a href="p/65/65ff929e7a.html">Дизель генератор Trime X-Light 6x150W LED</a></h4>
-        <div class="meta">Kubota (Япония)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/65/65ff929e7a.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/5a/5a2dcd0d74.html"><img src="images/v2/a5954e8e16ef0484.jpg" alt="Дизельная генераторная установка Kedasa Okapi EVO 6x160W" loading="lazy"></a></div>
         <h4><a href="p/5a/5a2dcd0d74.html">Дизельная генераторная установка Kedasa Okapi EVO 6x160W</a></h4>
         <div class="meta">Kohler (Франция)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/5a/5a2dcd0d74.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/4d/4dbda50927.html"><img src="images/v2/c21b2d4f4369ae06.jpg" alt="Дизельная генераторная установка Kedasa Okapi PRO 4x320W" loading="lazy"></a></div>
-        <h4><a href="p/4d/4dbda50927.html">Дизельная генераторная установка Kedasa Okapi PRO 4x320W</a></h4>
+        <div class="thumb"><a href="p/f2/f2f7962635.html"><img src="images/v2/7ead55061a3931e3.jpg" alt="Дизельная генераторная установка MPMC MLT 4 KD-4000LF" loading="lazy"></a></div>
+        <h4><a href="p/f2/f2f7962635.html">Дизельная генераторная установка MPMC MLT 4 KD-4000LF</a></h4>
+        <div class="meta">Kubota (Япония)</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/f2/f2f7962635.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/8c/8c50c865e6.html"><img src="images/v2/8da2b1edbceb06c8.jpg" alt="Дизельная генераторная установка Trime X-MINE 1800 6x320W" loading="lazy"></a></div>
+        <h4><a href="p/8c/8c50c865e6.html">Дизельная генераторная установка Trime X-MINE 1800 6x320W</a></h4>
+        <div class="meta">Kubota (Япония)</div>
+        <div class="price">4 700 000 ₽</div>
+        <div class="acts-row"><a class="order" href="p/8c/8c50c865e6.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/f0/f0f097c41b.html"><img src="images/v2/a7fb5a53995f72a8.jpg" alt="Дизельная генераторная установка Trime X-Start 4x1000W Kubota" loading="lazy"></a></div>
+        <h4><a href="p/f0/f0f097c41b.html">Дизельная генераторная установка Trime X-Start 4x1000W Kubota</a></h4>
+        <div class="meta">Kubota (Япония)</div>
+        <div class="price">1 790 000 ₽</div>
+        <div class="acts-row"><a class="order" href="p/f0/f0f097c41b.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/3f/3f33e44b2c.html"><img src="images/v2/229560fb81c48438.jpg" alt="Дизельная генераторная установка Wacker Neuson LTS8L (60 Гц)" loading="lazy"></a></div>
+        <h4><a href="p/3f/3f33e44b2c.html">Дизельная генераторная установка Wacker Neuson LTS8L (60 Гц)</a></h4>
         <div class="meta">Kohler (Франция)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/4d/4dbda50927.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/3f/3f33e44b2c.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/08/08884e8534.html"><img src="images/v2/53db032a076ae45e.jpg" alt="Дизельная установка Generac CUBE+ Super 4x320W" loading="lazy"></a></div>
+        <h4><a href="p/08/08884e8534.html">Дизельная установка Generac CUBE+ Super 4x320W</a></h4>
+        <div class="meta">Kubota (Япония)</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/08/08884e8534.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/88/886a3f6f7c.html"><img src="images/v2/7dfa3fac7314caa6.jpg" alt="Дизельная установка Light-techno LT41000" loading="lazy"></a></div>
+        <h4><a href="p/88/886a3f6f7c.html">Дизельная установка Light-techno LT41000</a></h4>
+        <div class="meta">Laidong</div>
+        <div class="price">1 250 000 ₽</div>
+        <div class="acts-row"><a class="order" href="p/88/886a3f6f7c.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/2e/2e7b26c191.html"><img src="images/v2/2e0592c42d3fbd3d.jpg" alt="Дизельная установка Trime X-Gen 6x320W LED 9M" loading="lazy"></a></div>
+        <h4><a href="p/2e/2e7b26c191.html">Дизельная установка Trime X-Gen 6x320W LED 9M</a></h4>
+        <div class="meta">Kubota (Япония)</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/2e/2e7b26c191.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/19/1992d22996.html"><img src="images/v2/f7b0b6c841183a34.jpg" alt="Дизельная электростанция Denyo PL-254D" loading="lazy"></a></div>
+        <h4><a href="p/19/1992d22996.html">Дизельная электростанция Denyo PL-254D</a></h4>
+        <div class="meta">Kubota (Япония)</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/19/1992d22996.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/c7/c7b0b6fda0.html"><img src="images/v2/f7b0b6c841183a34.jpg" alt="Дизельная электростанция Denyo PL8000HG" loading="lazy"></a></div>
+        <h4><a href="p/c7/c7b0b6fda0.html">Дизельная электростанция Denyo PL8000HG</a></h4>
+        <div class="meta">Kubota (Япония)</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/c7/c7b0b6fda0.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/79/79df6603fd.html"><img src="images/v2/1948627c3a8f3ec3.jpg" alt="Дизельная электростанция Kedasa Astrid PRO 4x320W" loading="lazy"></a></div>
+        <h4><a href="p/79/79df6603fd.html">Дизельная электростанция Kedasa Astrid PRO 4x320W</a></h4>
+        <div class="meta">Kohler (Франция)</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/79/79df6603fd.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/b8/b8b90bd443.html"><img src="images/v2/7e9475fa1eee5117.jpg" alt="Дизельная электростанция Light-techno LT440" loading="lazy"></a></div>
+        <h4><a href="p/b8/b8b90bd443.html">Дизельная электростанция Light-techno LT440</a></h4>
+        <div class="meta">Changchai</div>
+        <div class="price">525 000 ₽</div>
+        <div class="acts-row"><a class="order" href="p/b8/b8b90bd443.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/e0/e09d54d008.html"><img src="images/v2/7ead55061a3931e3.jpg" alt="Дизельная электростанция MPMC MLT 4 KSC-4000LF" loading="lazy"></a></div>
+        <h4><a href="p/e0/e09d54d008.html">Дизельная электростанция MPMC MLT 4 KSC-4000LF</a></h4>
+        <div class="meta">Kubota (Япония)</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/e0/e09d54d008.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/54/544e8f1a9f.html"><img src="images/v2/19dbc9f0cb5c9d60.jpg" alt="Дизельная электростанция Trime X-CITY 4x160W" loading="lazy"></a></div>
+        <h4><a href="p/54/544e8f1a9f.html">Дизельная электростанция Trime X-CITY 4x160W</a></h4>
+        <div class="meta">Yanmar (Япония)</div>
+        <div class="price">1 200 000 ₽</div>
+        <div class="acts-row"><a class="order" href="p/54/544e8f1a9f.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/25/25f2afb00f.html"><img src="images/v2/229560fb81c48438.jpg" alt="Дизельная электростанция Wacker Neuson LTS4K (50 Гц)" loading="lazy"></a></div>
+        <h4><a href="p/25/25f2afb00f.html">Дизельная электростанция Wacker Neuson LTS4K (50 Гц)</a></h4>
+        <div class="meta">Kubota (Япония)</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/25/25f2afb00f.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/d5/d59b41a794.html"><img src="images/v2/229560fb81c48438.jpg" alt="Дизельная электростанция Wacker Neuson LTS7K (60 Гц)" loading="lazy"></a></div>
+        <h4><a href="p/d5/d59b41a794.html">Дизельная электростанция Wacker Neuson LTS7K (60 Гц)</a></h4>
+        <div class="meta">Kubota (Япония)</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/d5/d59b41a794.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/aa/aa1cfd40c6.html"><img src="images/v2/f47c330f234ac53e.jpg" alt="Дизельный генератор Baysar ZUX2000 YD V8,5 LED" loading="lazy"></a></div>
+        <h4><a href="p/aa/aa1cfd40c6.html">Дизельный генератор Baysar ZUX2000 YD V8,5 LED</a></h4>
+        <div class="meta">Yangdong</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/aa/aa1cfd40c6.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/71/715263bd62.html"><img src="images/v2/62ef47d448b96e5e.jpg" alt="Дизельный генератор Generac HPB Tradition 4x1000W" loading="lazy"></a></div>
+        <h4><a href="p/71/715263bd62.html">Дизельный генератор Generac HPB Tradition 4x1000W</a></h4>
+        <div class="meta">Kubota (Япония)</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/71/715263bd62.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/71/711833ca87.html"><img src="images/v2/315e6d202670cd76.jpg" alt="Дизельный генератор Generac VT1 K 4x1000W" loading="lazy"></a></div>
+        <h4><a href="p/71/711833ca87.html">Дизельный генератор Generac VT1 K 4x1000W</a></h4>
+        <div class="meta">Kubota (Япония)</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/71/711833ca87.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/d5/d534c38c28.html"><img src="images/v2/e47237b6c538d7dc.jpg" alt="Дизельный генератор Himoinsa Compact Eco M5" loading="lazy"></a></div>
+        <h4><a href="p/d5/d534c38c28.html">Дизельный генератор Himoinsa Compact Eco M5</a></h4>
+        <div class="meta">Yanmar (Япония)</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/d5/d534c38c28.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/89/89f49b58d6.html"><img src="images/v2/761293326e183195.jpg" alt="Дизельный генератор Light-techno LT41" loading="lazy"></a></div>
+        <h4><a href="p/89/89f49b58d6.html">Дизельный генератор Light-techno LT41</a></h4>
+        <div class="meta">Yangdong</div>
+        <div class="price">1 100 000 ₽</div>
+        <div class="acts-row"><a class="order" href="p/89/89f49b58d6.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/80/80f0b8c7ed.html"><img src="images/v2/776ef1b5cb904d4f.jpg" alt="Дизельный генератор Trime X-Hybrid 6x150W LED 9M" loading="lazy"></a></div>
+        <h4><a href="p/80/80f0b8c7ed.html">Дизельный генератор Trime X-Hybrid 6x150W LED 9M</a></h4>
+        <div class="meta">Kubota (Япония)</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/80/80f0b8c7ed.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/76/7656b2f501.html"><img src="images/v2/456eae57ec6fd624.jpg" alt="Дизельный генератор Trime X-Hybrid Mobile 6x150W LED 9M" loading="lazy"></a></div>
+        <h4><a href="p/76/7656b2f501.html">Дизельный генератор Trime X-Hybrid Mobile 6x150W LED 9M</a></h4>
+        <div class="meta">Kubota (Япония)</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/76/7656b2f501.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/eb/eb2e4d8dd0.html"><img src="images/v2/a143713df0e43a2f.jpg" alt="Дизельный генератор Trime X-Rent 6x320W LED - 9M" loading="lazy"></a></div>
+        <h4><a href="p/eb/eb2e4d8dd0.html">Дизельный генератор Trime X-Rent 6x320W LED - 9M</a></h4>
+        <div class="meta">Kubota (Япония)</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/eb/eb2e4d8dd0.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/1e/1e6933bc0c.html"><img src="images/v2/f7b0b6c841183a34.jpg" alt="Дизельный электрогенератор Denyo PL4000HG" loading="lazy"></a></div>
+        <h4><a href="p/1e/1e6933bc0c.html">Дизельный электрогенератор Denyo PL4000HG</a></h4>
+        <div class="meta">Kubota (Япония)</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/1e/1e6933bc0c.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/95/9595ffa8b1.html"><img src="images/v2/74e6318c5c7d1ec0.jpg" alt="Дизельный электрогенератор Light-techno LT4500" loading="lazy"></a></div>
+        <h4><a href="p/95/9595ffa8b1.html">Дизельный электрогенератор Light-techno LT4500</a></h4>
+        <div class="meta">Laidong</div>
+        <div class="price">1 400 000 ₽</div>
+        <div class="acts-row"><a class="order" href="p/95/9595ffa8b1.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/53/531cefd34d.html"><img src="images/v2/e58a7438e328ca12.jpg" alt="Дизельный электрогенератор Wacker Neuson LTN 6L" loading="lazy"></a></div>
+        <h4><a href="p/53/531cefd34d.html">Дизельный электрогенератор Wacker Neuson LTN 6L</a></h4>
+        <div class="meta">Kohler (Франция)</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/53/531cefd34d.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/78/783cfd12f2.html"><img src="images/v2/1de5d3620e1af1e2.jpg" alt="Дизельный электрогенератор ТСС ЭД-20-Т400-1РКМ10" loading="lazy"></a></div>
+        <h4><a href="p/78/783cfd12f2.html">Дизельный электрогенератор ТСС ЭД-20-Т400-1РКМ10</a></h4>
+        <div class="meta">TSS Diesel</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/78/783cfd12f2.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/8c/8c122c50f3.html"><img src="images/v2/40426ed5d4c995c5.jpg" alt="Мобильная мачта освещения Generac CTF10 LED 4x185W" loading="lazy"></a></div>
+        <h4><a href="p/8c/8c122c50f3.html">Мобильная мачта освещения Generac CTF10 LED 4x185W</a></h4>
+        <div class="meta">без двигателя</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/8c/8c122c50f3.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/22/22cd4f6a16.html"><img src="images/v2/abe5eb87d1dffcd2.jpg" alt="Мобильная мачта освещения Generac CUBE Next 4x150W" loading="lazy"></a></div>
+        <h4><a href="p/22/22cd4f6a16.html">Мобильная мачта освещения Generac CUBE Next 4x150W</a></h4>
+        <div class="meta">без двигателя</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/22/22cd4f6a16.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/d0/d06ec23bda.html"><img src="images/v2/928045ea2679f737.jpg" alt="Мобильная мачта освещения Generac Hydro Power Box Hybrid 4x150W" loading="lazy"></a></div>
+        <h4><a href="p/d0/d06ec23bda.html">Мобильная мачта освещения Generac Hydro Power Box Hybrid 4x150W</a></h4>
+        <div class="meta">Yanmar (Япония)</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/d0/d06ec23bda.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/90/904e891632.html"><img src="images/v2/77bf9b13e4019039.jpg" alt="Мобильная мачта освещения Generac TF 7.0 2x1500W" loading="lazy"></a></div>
+        <h4><a href="p/90/904e891632.html">Мобильная мачта освещения Generac TF 7.0 2x1500W</a></h4>
+        <div class="meta">без двигателя</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/90/904e891632.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/06/06056643ed.html"><img src="images/v2/5b9d4d2632d5ff5c.jpg" alt="Мобильная мачта освещения Generac V20 Hybrid 4x300W" loading="lazy"></a></div>
+        <h4><a href="p/06/06056643ed.html">Мобильная мачта освещения Generac V20 Hybrid 4x300W</a></h4>
+        <div class="meta">Yanmar (Япония)</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/06/06056643ed.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/0d/0df055c198.html"><img src="images/v2/42c28fbb76b8538d.jpg" alt="Мобильная мачта освещения Kedasa Street Solar 1x200W" loading="lazy"></a></div>
+        <h4><a href="p/0d/0df055c198.html">Мобильная мачта освещения Kedasa Street Solar 1x200W</a></h4>
+        <div class="meta">без двигателя</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/0d/0df055c198.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
     </div>
     <div class="pager">
     <span class="on">1</span>
     <a href="cat-machy-2.html">2</a>
-    <a href="cat-machy-3.html">3</a>
-    <a href="cat-machy-4.html">4</a>
     <a href="cat-machy-2.html">Вперёд →</a>
     </div>
   </div>
@@ -1044,7 +1073,7 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
         <a href="index.html#contact">Заявка</a>
       </div>
     </div>
-    <div class="copy">© 2027 Энергорешение. Все права защищены. · <a href="login.html" style="color:inherit;text-decoration:underline">Вход для клиентов</a> Сайт-заглушка: телефон, email и адрес — временные.</div>
+    <div class="copy">© 2027 Энергорешение. Все права защищены. Сайт-заглушка: телефон, email и адрес — временные.</div>
   </div>
 </footer>
 <script>
@@ -1053,6 +1082,5 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
   });
 </script>
 <script src="ui.js" defer></script>
-<script src="kp.js" defer></script>
 </body>
 </html>

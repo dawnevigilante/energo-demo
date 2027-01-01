@@ -113,6 +113,26 @@
   .steps h4{font-size:18px;margin-bottom:6px}
   .steps p{font-size:14px;color:#bbb}
 
+  /* form */
+  .cta{background:var(--yellow);padding:90px 0}
+  .cta-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+  .cta h2{margin-top:0}
+  .cta p{font-size:18px;color:#222}
+  form{background:var(--black);color:var(--white);padding:40px;display:grid;gap:14px}
+  form input,form select,form textarea{width:100%;padding:14px;border:1px solid #333;background:var(--graphite);color:var(--white);font:inherit;font-size:15px}
+  form select option{background:var(--graphite);color:var(--white)}
+  form input::placeholder,form textarea::placeholder{color:#888}
+  form button{background:var(--yellow);color:var(--black);border:none;padding:16px;font-weight:900;font-size:16px;cursor:pointer}
+  form button:hover{background:var(--yellow-dark)}
+  form .fine{font-size:12px;color:#999}
+
+  footer{background:var(--black);color:#bbb;padding:60px 0 30px;border-top:6px solid var(--yellow)}
+  .foot{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px}
+  footer h5{color:var(--white);font-size:15px;margin-bottom:14px;text-transform:uppercase;letter-spacing:1px}
+  footer p,footer a{display:block;font-size:14px;margin-bottom:8px}
+  footer a:hover{color:var(--yellow)}
+  .copy{border-top:1px solid #2a2a2a;margin-top:40px;padding-top:20px;font-size:13px;color:#999}
+
   /* delivery */
   .dlv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
   .dlv-card{background:var(--white);border:1px solid #e5e2d6;border-top:5px solid var(--yellow);padding:30px 28px}
@@ -228,10 +248,10 @@
   <div class="wrap">
     <div class="kicker">Каталог</div>
     <h2>Быстрый подбор <mark>оборудования</mark></h2>
-    <p class="sub">Каталог вынесен на отдельную страницу: 44 998 позиций в 10 разделах&nbsp;— дизельные, бензиновые и газовые станции, сварочные генераторы, стабилизаторы, высоковольтные и гибридные установки, ИБП, осветительные мачты и мотопомпы. У каждой позиции — своя карточка с характеристиками, фото и ценой, внутри разделов — подборка по мощности.</p>
+    <p class="sub">Каталог вынесен на отдельную страницу: 6 128 позиций в 10 разделах&nbsp;— дизельные, бензиновые и газовые станции, сварочные генераторы, стабилизаторы, высоковольтные и гибридные установки, ИБП, осветительные мачты и мотопомпы. У каждой позиции — своя карточка с характеристиками, фото и ценой, внутри разделов — подборка по мощности.</p>
 
     <form class="findbox" action="search.html" method="get">
-      <input type="search" name="q" placeholder="Поиск по 44 998 позициям: «дизельный генератор 100 кВт», «АВР», «Kipor»…" aria-label="Поиск по каталогу">
+      <input type="search" name="q" placeholder="Поиск по 6 128 позициям: «дизельный генератор 100 кВт», «АВР», «Kipor»…" aria-label="Поиск по каталогу">
       <button type="submit">Найти</button>
     </form>
 
@@ -404,7 +424,7 @@
     <div>
       <div class="kicker">Обратная связь</div>
       <h2>Остались вопросы? <mark style="background:var(--black);color:var(--yellow)">Оставьте заявку</mark></h2>
-      <p>Инженер подберёт оптимальный вариант под вашу задачу и рассчитает доставку.</p>
+      <p>Нужна консультация и подбор? Оставьте заявку — с вами свяжутся наши инженеры: подберут оборудование под задачу и рассчитают доставку.</p>
     </div>
     <form onsubmit="event.preventDefault();this.querySelector('.ok').style.display='block';this.reset();">
       <input type="text" name="name" placeholder="Ваше имя" aria-label="Ваше имя" required>
@@ -441,7 +461,6 @@
         <a href="#directions">Направления</a>
         <a href="catalog.html">Каталог</a>
         <a href="#advantages">Преимущества</a>
-        <a href="#delivery">Доставка</a>
         <a href="#contact" data-modal>Заявка</a>
       </div>
     </div>

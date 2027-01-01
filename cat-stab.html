@@ -26,11 +26,11 @@
   /* header */
   header{background:var(--black);color:var(--white);position:sticky;top:0;z-index:50;border-bottom:3px solid var(--yellow)}
   .head{display:flex;align-items:center;justify-content:space-between;height:76px;position:relative}
-  .logo{font-weight:900;font-size:30px;letter-spacing:.5px;text-transform:uppercase}
+  .logo{font-weight:900;font-size:26px;letter-spacing:.5px;text-transform:uppercase}
   .logo span{color:var(--yellow)}
-  nav a{margin-left:16px;font-size:15px;font-weight:600;opacity:.9;white-space:nowrap}
+  nav a{margin-left:26px;font-size:15px;font-weight:600;opacity:.9}
   nav a:hover{color:var(--yellow);opacity:1}
-  .phone{background:var(--yellow);color:var(--black);padding:10px 18px;font-weight:800;border-radius:4px;white-space:nowrap;margin-left:16px;flex:0 0 auto}
+  .phone{background:var(--yellow);color:var(--black);padding:10px 18px;font-weight:800;border-radius:4px;white-space:nowrap}
   .nav-toggle{position:absolute;opacity:0;pointer-events:none}
   .burger{display:none;align-items:center;justify-content:center;width:42px;height:42px;border:2px solid var(--yellow);border-radius:4px;color:var(--yellow);cursor:pointer;flex:0 0 auto;margin-left:12px}
   .burger b,.burger b:before,.burger b:after{display:block;width:20px;height:2px;background:currentColor;position:relative;content:""}
@@ -92,8 +92,6 @@
   .item h4{font-size:18px;overflow-wrap:break-word}
   .item .meta{color:var(--grey);font-size:14px}
   .item .price{font-weight:900;font-size:20px;margin-top:auto}
-.price a[data-modal]{color:inherit;text-decoration:underline dotted;text-underline-offset:3px;cursor:pointer}
-.price a[data-modal]:hover{color:#000;text-decoration-color:#000}
   .item .price small{font-size:12px;color:var(--grey);font-weight:600;display:block}
   .item .order{background:var(--black);color:var(--yellow);text-align:center;padding:10px;font-weight:800;font-size:14px}
   .note{margin-top:28px;font-size:14px;color:var(--grey)}
@@ -162,16 +160,16 @@
     .adv div{padding:28px 22px}
     /* шапка: логотип + бургер в первой строке, телефон — во второй */
     .head{height:auto;padding-top:10px;padding-bottom:10px;flex-wrap:wrap;row-gap:10px}
-    .logo{font-size:24px}
+    .logo{font-size:21px}
     .burger{margin-left:auto}
-    .phone{order:10;flex:1 0 100%;text-align:center;font-size:15px;padding:11px;margin-left:0}
+    .phone{order:10;flex:1 0 100%;text-align:center;font-size:15px;padding:11px}
     section[id],#top{scroll-margin-top:120px}
     .cat-title,.item{scroll-margin-top:130px}
   }
   @media (max-width:380px){
     .card{padding:24px 18px}
     .card h3{font-size:22px;overflow-wrap:break-word}
-    .logo{font-size:20px}
+    .logo{font-size:18px}
     .chips a,.chips span{font-size:13px;padding:5px 10px}
   }
 
@@ -558,6 +556,31 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
   .mdl .fine{font-size:13px}
 }
 
+/* фильтры каталога (v8): топливо, охлаждение, исполнение, АВР, запуск */
+.filts{border:1px solid #e5e2d6;background:var(--off);padding:14px 16px;margin:0 0 22px}
+.filts .frow{display:flex;align-items:flex-start;gap:10px;margin:7px 0}
+.filts .flab{flex:0 0 110px;font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--grey);padding-top:9px}
+.filts .fchips{display:flex;flex-wrap:wrap;gap:7px}
+.filts .fch{border:1px solid #cfc9b5;background:#fff;padding:6px 12px;font-size:14px;font-weight:600;font-family:inherit;color:var(--black);cursor:pointer;line-height:1.3}
+.filts .fch span{color:var(--grey);font-weight:600;font-size:12px;margin-left:2px}
+.filts .fch:hover{border-color:var(--black)}
+.filts .fch.on{background:var(--yellow);border-color:var(--yellow)}
+.filts .fch.on span{color:#3a3000}
+.filts .fstat{justify-content:space-between;align-items:center;margin-top:2px}
+.filts .fcount{font-size:13px;color:var(--grey)}
+.filts .fcount b{color:var(--black)}
+.filts .freset{border:0;background:none;text-decoration:underline;font-size:13px;font-family:inherit;color:var(--grey);cursor:pointer;padding:6px 0}
+.filts .freset:hover{color:var(--black)}
+.fmore{margin:22px 0 0}
+.fmore-btn{display:inline-block;border:2px solid var(--black);background:#fff;color:var(--black);padding:11px 26px;font-weight:800;font-size:15px;font-family:inherit;cursor:pointer}
+.fmore-btn:hover{background:var(--yellow);border-color:var(--yellow)}
+.fempty{padding:26px 0;color:var(--grey);font-size:15px}
+@media(max-width:760px){
+  .filts{padding:12px}
+  .filts .frow{flex-direction:column;gap:6px;margin:10px 0}
+  .filts .flab{flex:none;padding-top:0}
+  .filts .fstat{flex-direction:row}
+}
 
 </style>
 </head>
@@ -572,7 +595,6 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
       <a href="search.html">Поиск</a>
       <a href="index.html#advantages">Преимущества</a>
       <a href="index.html#process">Этапы</a>
-      <a href="index.html#delivery">Доставка</a>
       <a href="index.html#contact">Контакты</a>
     </nav>
     <a class="phone" href="tel:+700****0000">+7 (000) 000-00-00</a>
@@ -584,7 +606,7 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
   <div class="wrap">
     <div class="crumbs"><a href="index.html">Главная</a> / <a href="catalog.html">Каталог</a> / Стабилизаторы напряжения</div>
     <h1>Стабилизаторы напряжения</h1>
-    <p>Однофазные и трёхфазные стабилизаторы напряжения: входное и выходное напряжение, мощность. 595 позиций · страница 1 из 10<br>Нужна консультация и подбор? <a href="index.html#contact">Оставьте заявку</a> — с вами свяжутся наши инженеры.</p>
+    <p>Однофазные и трёхфазные стабилизаторы напряжения: входное и выходное напряжение, мощность. 260 позиций · страница 1 из 5<br>Нужна консультация и подбор? <a href="index.html#contact">Оставьте заявку</a> — с вами свяжутся наши инженеры.</p>
   </div>
 </section>
 <section class="alt">
@@ -596,36 +618,15 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
         <div class="thumb"><a href="p/a0/a0f6114741.html"><img src="images/v2/a3706531440dc5eb.jpg" alt="Стабилизатор Lider PS 400W" loading="lazy"></a></div>
         <h4><a href="p/a0/a0f6114741.html">Стабилизатор Lider PS 400W</a></h4>
         <div class="meta">0,32 кВт · Lider (Россия)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/a0/a0f6114741.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/2d/2daa6f0ef4.html"><img src="images/v2/edcc5c3429fd3d8e.jpg" alt="Стабилизатор Lider PS900W-50" loading="lazy"></a></div>
-        <h4><a href="p/2d/2daa6f0ef4.html">Стабилизатор Lider PS900W-50</a></h4>
-        <div class="meta">0,72 кВт · Lider (Россия)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/2d/2daa6f0ef4.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/05/0502b29e6e.html"><img src="images/v2/edcc5c3429fd3d8e.jpg" alt="Стабилизатор напряжения Лидер PS900W-30" loading="lazy"></a></div>
         <h4><a href="p/05/0502b29e6e.html">Стабилизатор напряжения Лидер PS900W-30</a></h4>
         <div class="meta">0,72 кВт · Lider (Россия)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/05/0502b29e6e.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/51/514ff33838.html"><img src="images/v2/286b57d28283974b.jpg" alt="Стабилизатор Лидер PS1200W-30" loading="lazy"></a></div>
-        <h4><a href="p/51/514ff33838.html">Стабилизатор Лидер PS1200W-30</a></h4>
-        <div class="meta">0,96 кВт · Lider (Россия)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/51/514ff33838.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/b9/b971bb2b39.html"><img src="images/v2/286b57d28283974b.jpg" alt="Стабилизатор напряжения Lider PS1200W-50" loading="lazy"></a></div>
-        <h4><a href="p/b9/b971bb2b39.html">Стабилизатор напряжения Lider PS1200W-50</a></h4>
-        <div class="meta">0,96 кВт · Lider (Россия)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/b9/b971bb2b39.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/cf/cfd23a3ee6.html"><img src="images/v2/96b2a12ac2ce3e40.jpg" alt="Стабилизатор Ortea Vega 1-15/20" loading="lazy"></a></div>
@@ -635,158 +636,67 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
         <div class="acts-row"><a class="order" href="p/cf/cfd23a3ee6.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/27/27a4f0d120.html"><img src="images/v2/81490f42f13025fd.jpg" alt="Стабилизатор Progress 1500SL" loading="lazy"></a></div>
-        <h4><a href="p/27/27a4f0d120.html">Стабилизатор Progress 1500SL</a></h4>
-        <div class="meta">1,2 кВт · Progress (Россия)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/27/27a4f0d120.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
         <div class="thumb"><a href="p/cf/cf563060c4.html"><img src="images/v2/1993930b6b99453c.jpg" alt="Стабилизатор Progress 1500Т" loading="lazy"></a></div>
         <h4><a href="p/cf/cf563060c4.html">Стабилизатор Progress 1500Т</a></h4>
         <div class="meta">1,2 кВт · Progress (Россия)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/cf/cf563060c4.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/2d/2dd9479aa6.html"><img src="images/v2/af8f2b2c41d8f4ba.jpg" alt="Стабилизатор Lider PS2000W-30" loading="lazy"></a></div>
-        <h4><a href="p/2d/2dd9479aa6.html">Стабилизатор Lider PS2000W-30</a></h4>
-        <div class="meta">1,6 кВт · Lider (Россия)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/2d/2dd9479aa6.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/2f/2fccea0fa5.html"><img src="images/v2/19aa7798fe6be4a4.jpg" alt="Стабилизатор Progress 2000SL" loading="lazy"></a></div>
         <h4><a href="p/2f/2fccea0fa5.html">Стабилизатор Progress 2000SL</a></h4>
         <div class="meta">1,6 кВт · Progress (Россия)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/2f/2fccea0fa5.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/a8/a8db4e18bd.html"><img src="images/v2/af8f2b2c41d8f4ba.jpg" alt="Стабилизатор напряжения Lider PS2000W-50" loading="lazy"></a></div>
-        <h4><a href="p/a8/a8db4e18bd.html">Стабилизатор напряжения Lider PS2000W-50</a></h4>
-        <div class="meta">1,6 кВт · Lider (Россия)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/a8/a8db4e18bd.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/02/0258570a70.html"><img src="images/v2/14f1d1da15ca083f.jpg" alt="Стабилизатор напряжения Progress 2000T для телевизора" loading="lazy"></a></div>
         <h4><a href="p/02/0258570a70.html">Стабилизатор напряжения Progress 2000T для телевизора</a></h4>
         <div class="meta">1,6 кВт · Progress (Россия)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/02/0258570a70.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/cc/ccece6086e.html"><img src="images/v2/3377604c7d810a00.jpg" alt="Стабилизатор Lider PS3000SQ-40" loading="lazy"></a></div>
-        <h4><a href="p/cc/ccece6086e.html">Стабилизатор Lider PS3000SQ-40</a></h4>
-        <div class="meta">2,4 кВт · Lider (Россия)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/cc/ccece6086e.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/96/966323f49d.html"><img src="images/v2/c4324792ad6f2536.jpg" alt="Стабилизатор Lider PS3000SQ-C-25" loading="lazy"></a></div>
-        <h4><a href="p/96/966323f49d.html">Стабилизатор Lider PS3000SQ-C-25</a></h4>
-        <div class="meta">2,4 кВт · Lider (Россия)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/96/966323f49d.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/fd/fdd89a1be9.html"><img src="images/v2/c4324792ad6f2536.jpg" alt="Стабилизатор Lider PS3000SQ-C-40" loading="lazy"></a></div>
         <h4><a href="p/fd/fdd89a1be9.html">Стабилизатор Lider PS3000SQ-C-40</a></h4>
         <div class="meta">2,4 кВт · Lider (Россия)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/fd/fdd89a1be9.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/99/9927fa17c0.html"><img src="images/v2/c4324792ad6f2536.jpg" alt="Стабилизатор Lider PS3000SQ-L" loading="lazy"></a></div>
-        <h4><a href="p/99/9927fa17c0.html">Стабилизатор Lider PS3000SQ-L</a></h4>
-        <div class="meta">2,4 кВт · Lider (Россия)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/99/9927fa17c0.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/d7/d772816c50.html"><img src="images/v2/7034d35890efe593.jpg" alt="Стабилизатор PROGRESS 3000SL-3" loading="lazy"></a></div>
         <h4><a href="p/d7/d772816c50.html">Стабилизатор PROGRESS 3000SL-3</a></h4>
         <div class="meta">2,4 кВт · Progress (Россия)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/d7/d772816c50.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/28/2898b7dc4e.html"><img src="images/v2/f094234b23b1bc43.jpg" alt="Стабилизатор Progress 3000L" loading="lazy"></a></div>
-        <h4><a href="p/28/2898b7dc4e.html">Стабилизатор Progress 3000L</a></h4>
-        <div class="meta">2,4 кВт · Progress (Россия)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/28/2898b7dc4e.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/3f/3f61b78611.html"><img src="images/v2/3377604c7d810a00.jpg" alt="Стабилизатор Лидер PS3000SQ-15" loading="lazy"></a></div>
         <h4><a href="p/3f/3f61b78611.html">Стабилизатор Лидер PS3000SQ-15</a></h4>
         <div class="meta">2,4 кВт · Lider (Россия)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/3f/3f61b78611.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/cc/cc0cfa12a4.html"><img src="images/v2/c1a7e6642d438519.jpg" alt="Стабилизатор Лидер PS3000W-50" loading="lazy"></a></div>
-        <h4><a href="p/cc/cc0cfa12a4.html">Стабилизатор Лидер PS3000W-50</a></h4>
-        <div class="meta">2,4 кВт · Lider (Россия)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/cc/cc0cfa12a4.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/fd/fdc9783934.html"><img src="images/v2/bda283c24565e7f8.jpg" alt="Стабилизатор Прогресс 3000SL" loading="lazy"></a></div>
-        <h4><a href="p/fd/fdc9783934.html">Стабилизатор Прогресс 3000SL</a></h4>
-        <div class="meta">2,4 кВт · Progress (Россия)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/fd/fdc9783934.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/c3/c363093804.html"><img src="images/v2/c4324792ad6f2536.jpg" alt="Стабилизатор напряжения Lider PS 3000SQ-C-15" loading="lazy"></a></div>
         <h4><a href="p/c3/c363093804.html">Стабилизатор напряжения Lider PS 3000SQ-C-15</a></h4>
         <div class="meta">2,4 кВт · Lider (Россия)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/c3/c363093804.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/dd/dd944a8151.html"><img src="images/v2/c1a7e6642d438519.jpg" alt="Стабилизатор напряжения Lider PS3000W-30" loading="lazy"></a></div>
-        <h4><a href="p/dd/dd944a8151.html">Стабилизатор напряжения Lider PS3000W-30</a></h4>
-        <div class="meta">2,4 кВт · Lider (Россия)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/dd/dd944a8151.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/a7/a76a3808e7.html"><img src="images/v2/3377604c7d810a00.jpg" alt="Стабилизатор напряжения Лидер PS3000SQ-25" loading="lazy"></a></div>
         <h4><a href="p/a7/a76a3808e7.html">Стабилизатор напряжения Лидер PS3000SQ-25</a></h4>
         <div class="meta">2,4 кВт · Lider (Россия)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/a7/a76a3808e7.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/fd/fd89ce66c7.html"><img src="images/v2/27d8910a1d187e29.jpg" alt="Стабилизатор напряжения Прогресс 3000Т-20" loading="lazy"></a></div>
-        <h4><a href="p/fd/fd89ce66c7.html">Стабилизатор напряжения Прогресс 3000Т-20</a></h4>
-        <div class="meta">2,4 кВт · Progress (Россия)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/fd/fd89ce66c7.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/cb/cb88fc6800.html"><img src="images/v2/a833f2aa6624dcc9.jpg" alt="Стабилизатор напряжения Прогресс 3000ТR" loading="lazy"></a></div>
         <h4><a href="p/cb/cb88fc6800.html">Стабилизатор напряжения Прогресс 3000ТR</a></h4>
         <div class="meta">2,4 кВт · Progress (Россия)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/cb/cb88fc6800.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/dd/dd476b5bbf.html"><img src="images/v2/b3acfebf4ba4659f.jpg" alt="Стабилизатор напряжения NDCorp Helios 2,5-20" loading="lazy"></a></div>
-        <h4><a href="p/dd/dd476b5bbf.html">Стабилизатор напряжения NDCorp Helios 2,5-20</a></h4>
-        <div class="meta">2,5 кВт · NDCorp (Россия)</div>
-        <div class="price">53 900 ₽</div>
-        <div class="acts-row"><a class="order" href="p/dd/dd476b5bbf.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/0d/0d023e0c9b.html"><img src="images/v2/267e9d154b1f4d06.jpg" alt="Стабилизатор напряжения Oberon M2.5-15 / 2-20" loading="lazy"></a></div>
-        <h4><a href="p/0d/0d023e0c9b.html">Стабилизатор напряжения Oberon M2.5-15 / 2-20</a></h4>
-        <div class="meta">2,5 кВт · Oberon (Италия)</div>
-        <div class="price">56 997 ₽</div>
-        <div class="acts-row"><a class="order" href="p/0d/0d023e0c9b.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/cb/cb761a54f8.html"><img src="images/v2/267e9d154b1f4d06.jpg" alt="Стабилизатор напряжения Oberon M2.5-15 / 2-20 / 1.5-25 / 1-30" loading="lazy"></a></div>
@@ -796,25 +706,11 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
         <div class="acts-row"><a class="order" href="p/cb/cb761a54f8.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/0a/0a06def044.html"><img src="images/v2/e8ba6239e6e1dad8.jpg" alt="Стабилизатор напряжения Ortea Vega 2,5-15/20" loading="lazy"></a></div>
-        <h4><a href="p/0a/0a06def044.html">Стабилизатор напряжения Ortea Vega 2,5-15/20</a></h4>
-        <div class="meta">2,5 кВт · Ortea (Италия)</div>
-        <div class="price">128 883 ₽</div>
-        <div class="acts-row"><a class="order" href="p/0a/0a06def044.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
         <div class="thumb"><a href="p/f7/f7543380f6.html"><img src="images/v2/b72de55f3af26f42.jpg" alt="Стабилизатор напряжения Oberon Y3.3-15/35" loading="lazy"></a></div>
         <h4><a href="p/f7/f7543380f6.html">Стабилизатор напряжения Oberon Y3.3-15/35</a></h4>
         <div class="meta">2,64 кВт · Oberon (Италия)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/f7/f7543380f6.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/3f/3f623b604c.html"><img src="images/v2/7c3145e2f77387da.jpg" alt="Стабилизатор напряжения Энерготех NORMA 3000" loading="lazy"></a></div>
-        <h4><a href="p/3f/3f623b604c.html">Стабилизатор напряжения Энерготех NORMA 3000</a></h4>
-        <div class="meta">2,8 кВт · Энерготех (Россия)</div>
-        <div class="price">29 800 ₽</div>
-        <div class="acts-row"><a class="order" href="p/3f/3f623b604c.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/fa/fade1f5bf9.html"><img src="images/v2/c04e84e3f5b2a624.jpg" alt="Стабилизатор напряжения Энерготех NORMA 3000 HV" loading="lazy"></a></div>
@@ -824,32 +720,11 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
         <div class="acts-row"><a class="order" href="p/fa/fade1f5bf9.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/82/822ce02a33.html"><img src="images/v2/b3acfebf4ba4659f.jpg" alt="Стабилизатор напряжения NDCorp Helios 4-20" loading="lazy"></a></div>
-        <h4><a href="p/82/822ce02a33.html">Стабилизатор напряжения NDCorp Helios 4-20</a></h4>
-        <div class="meta">3,5 кВт · NDCorp (Россия)</div>
-        <div class="price">58 800 ₽</div>
-        <div class="acts-row"><a class="order" href="p/82/822ce02a33.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
         <div class="thumb"><a href="p/6e/6e5c184658.html"><img src="images/v2/b72de55f3af26f42.jpg" alt="Стабилизатор напряжения Oberon Y4.5-25" loading="lazy"></a></div>
         <h4><a href="p/6e/6e5c184658.html">Стабилизатор напряжения Oberon Y4.5-25</a></h4>
         <div class="meta">3,6 кВт · Oberon (Италия)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/6e/6e5c184658.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/c7/c783e24789.html"><img src="images/v2/b72de55f3af26f42.jpg" alt="Стабилизатор напряжения Oberon Y4.5-30" loading="lazy"></a></div>
-        <h4><a href="p/c7/c783e24789.html">Стабилизатор напряжения Oberon Y4.5-30</a></h4>
-        <div class="meta">3,6 кВт · Oberon (Италия)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/c7/c783e24789.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/8a/8a26765781.html"><img src="images/v2/716683ccff52242e.jpg" alt="Стабилизатор напряжения ПРОГРЕСС 4500SL-3" loading="lazy"></a></div>
-        <h4><a href="p/8a/8a26765781.html">Стабилизатор напряжения ПРОГРЕСС 4500SL-3</a></h4>
-        <div class="meta">3,6 кВт · Progress (Россия)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/8a/8a26765781.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/fd/fd80f06332.html"><img src="images/v2/b72b69ab1073cb5b.jpg" alt="Однофазные стабилизаторы напряжения PROGRESS 5000ТR" loading="lazy"></a></div>
@@ -859,88 +734,39 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
         <div class="acts-row"><a class="order" href="p/fd/fd80f06332.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/c4/c4e8b0e589.html"><img src="images/v2/18b64a71d2a349e9.jpg" alt="Однофазный стабилизатор напряжения PROGRESS 5000L" loading="lazy"></a></div>
-        <h4><a href="p/c4/c4e8b0e589.html">Однофазный стабилизатор напряжения PROGRESS 5000L</a></h4>
-        <div class="meta">4 кВт · Progress (Россия)</div>
-        <div class="price">75 200 ₽</div>
-        <div class="acts-row"><a class="order" href="p/c4/c4e8b0e589.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
         <div class="thumb"><a href="p/ef/ef72ec6a07.html"><img src="images/v2/c1a7e6642d438519.jpg" alt="Стабилизатор Lider PS5000W-30" loading="lazy"></a></div>
         <h4><a href="p/ef/ef72ec6a07.html">Стабилизатор Lider PS5000W-30</a></h4>
         <div class="meta">4 кВт · Lider (Россия)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/ef/ef72ec6a07.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/19/1948b4cda9.html"><img src="images/v2/c1a7e6642d438519.jpg" alt="Стабилизатор Lider PS5000W-50" loading="lazy"></a></div>
-        <h4><a href="p/19/1948b4cda9.html">Стабилизатор Lider PS5000W-50</a></h4>
-        <div class="meta">4 кВт · Lider (Россия)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/19/1948b4cda9.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/01/015851c8ee.html"><img src="images/v2/3377604c7d810a00.jpg" alt="Стабилизатор напряжения Lider PS5000SQ-15" loading="lazy"></a></div>
         <h4><a href="p/01/015851c8ee.html">Стабилизатор напряжения Lider PS5000SQ-15</a></h4>
         <div class="meta">4 кВт · Lider (Россия)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/01/015851c8ee.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/16/16dcadab08.html"><img src="images/v2/3377604c7d810a00.jpg" alt="Стабилизатор напряжения Lider PS5000SQ-25" loading="lazy"></a></div>
-        <h4><a href="p/16/16dcadab08.html">Стабилизатор напряжения Lider PS5000SQ-25</a></h4>
-        <div class="meta">4 кВт · Lider (Россия)</div>
-        <div class="price">54 880 ₽</div>
-        <div class="acts-row"><a class="order" href="p/16/16dcadab08.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/70/703d2b99c9.html"><img src="images/v2/3377604c7d810a00.jpg" alt="Стабилизатор напряжения Lider PS5000SQ-40" loading="lazy"></a></div>
-        <h4><a href="p/70/703d2b99c9.html">Стабилизатор напряжения Lider PS5000SQ-40</a></h4>
-        <div class="meta">4 кВт · Lider (Россия)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/70/703d2b99c9.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/41/41d751821f.html"><img src="images/v2/73e2d18e42083522.jpg" alt="Стабилизатор напряжения Lider PS5000SQ-C-15" loading="lazy"></a></div>
         <h4><a href="p/41/41d751821f.html">Стабилизатор напряжения Lider PS5000SQ-C-15</a></h4>
         <div class="meta">4 кВт · Lider (Россия)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/41/41d751821f.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/60/601072d82a.html"><img src="images/v2/73e2d18e42083522.jpg" alt="Стабилизатор напряжения Lider PS5000SQ-C-25" loading="lazy"></a></div>
-        <h4><a href="p/60/601072d82a.html">Стабилизатор напряжения Lider PS5000SQ-C-25</a></h4>
-        <div class="meta">4 кВт · Lider (Россия)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/60/601072d82a.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/1e/1e2bce98d9.html"><img src="images/v2/73e2d18e42083522.jpg" alt="Стабилизатор напряжения Lider PS5000SQ-C-40" loading="lazy"></a></div>
         <h4><a href="p/1e/1e2bce98d9.html">Стабилизатор напряжения Lider PS5000SQ-C-40</a></h4>
         <div class="meta">4 кВт · Lider (Россия)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/1e/1e2bce98d9.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/17/17f8f0ce4c.html"><img src="images/v2/73e2d18e42083522.jpg" alt="Стабилизатор напряжения Lider PS5000SQ-E" loading="lazy"></a></div>
-        <h4><a href="p/17/17f8f0ce4c.html">Стабилизатор напряжения Lider PS5000SQ-E</a></h4>
-        <div class="meta">4 кВт · Lider (Россия)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/17/17f8f0ce4c.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/20/20057efdf1.html"><img src="images/v2/c4324792ad6f2536.jpg" alt="Стабилизатор напряжения Lider PS5000SQ-L" loading="lazy"></a></div>
         <h4><a href="p/20/20057efdf1.html">Стабилизатор напряжения Lider PS5000SQ-L</a></h4>
         <div class="meta">4 кВт · Lider (Россия)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/20/20057efdf1.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/99/99f975c09b.html"><img src="images/v2/00381a7b23c6f223.jpg" alt="Стабилизатор напряжения PROGRESS 5000SL" loading="lazy"></a></div>
-        <h4><a href="p/99/99f975c09b.html">Стабилизатор напряжения PROGRESS 5000SL</a></h4>
-        <div class="meta">4 кВт · Progress (Россия)</div>
-        <div class="price">88 200 ₽</div>
-        <div class="acts-row"><a class="order" href="p/99/99f975c09b.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/18/1880a9735a.html"><img src="images/v2/c4d8c959baa7fb20.jpg" alt="Стабилизатор напряжения PROGRESS 5000Т-20" loading="lazy"></a></div>
@@ -950,32 +776,11 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
         <div class="acts-row"><a class="order" href="p/18/1880a9735a.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/31/31f800afc9.html"><img src="images/v2/53467d9d380b3f95.jpg" alt="Стабилизатор напряжения Прогресс 5000 Т" loading="lazy"></a></div>
-        <h4><a href="p/31/31f800afc9.html">Стабилизатор напряжения Прогресс 5000 Т</a></h4>
-        <div class="meta">4 кВт · Progress (Россия)</div>
-        <div class="price">55 300 ₽</div>
-        <div class="acts-row"><a class="order" href="p/31/31f800afc9.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/5e/5ea0841439.html"><img src="images/v2/4ca42f86e4533729.jpg" alt="Стабилизатор напряжения Прогресс 5000SL-20" loading="lazy"></a></div>
-        <h4><a href="p/5e/5ea0841439.html">Стабилизатор напряжения Прогресс 5000SL-20</a></h4>
-        <div class="meta">4 кВт · Progress (Россия)</div>
-        <div class="price">77 000 ₽</div>
-        <div class="acts-row"><a class="order" href="p/5e/5ea0841439.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
         <div class="thumb"><a href="p/6e/6ee6bd9c0b.html"><img src="images/v2/53a01270c8e1b92d.jpg" alt="Стабилизатор напряжения Прогресс 8000ТR" loading="lazy"></a></div>
         <h4><a href="p/6e/6ee6bd9c0b.html">Стабилизатор напряжения Прогресс 8000ТR</a></h4>
         <div class="meta">4 кВт · Progress (Россия)</div>
         <div class="price">68 600 ₽</div>
         <div class="acts-row"><a class="order" href="p/6e/6ee6bd9c0b.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/48/48afd22392.html"><img src="images/v2/ff8d936718a6dfb2.jpg" alt="Стабилизатор напряжения Энерготех INFINITY 5000" loading="lazy"></a></div>
-        <h4><a href="p/48/48afd22392.html">Стабилизатор напряжения Энерготех INFINITY 5000</a></h4>
-        <div class="meta">4 кВт · Энерготех (Россия)</div>
-        <div class="price">47 500 ₽</div>
-        <div class="acts-row"><a class="order" href="p/48/48afd22392.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/b1/b19b71b85e.html"><img src="images/v2/379fbe385e5e5049.jpg" alt="Стабилизатор напряжения Энерготех NORMA 5000" loading="lazy"></a></div>
@@ -985,13 +790,6 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
         <div class="acts-row"><a class="order" href="p/b1/b19b71b85e.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/7e/7ee0b7b467.html"><img src="images/v2/b36237f648390250.jpg" alt="Стабилизатор напряжения Энерготех NORMA 5000 HV" loading="lazy"></a></div>
-        <h4><a href="p/7e/7ee0b7b467.html">Стабилизатор напряжения Энерготех NORMA 5000 HV</a></h4>
-        <div class="meta">4 кВт · Энерготех (Россия)</div>
-        <div class="price">35 600 ₽</div>
-        <div class="acts-row"><a class="order" href="p/7e/7ee0b7b467.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
         <div class="thumb"><a href="p/13/1376a2aa04.html"><img src="images/v2/bbfb06c60b2f4b4b.jpg" alt="Стабилизатор напряжения Энерготех NORMA Exclusive 5000" loading="lazy"></a></div>
         <h4><a href="p/13/1376a2aa04.html">Стабилизатор напряжения Энерготех NORMA Exclusive 5000</a></h4>
         <div class="meta">4 кВт · Энерготех (Россия)</div>
@@ -999,18 +797,242 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
         <div class="acts-row"><a class="order" href="p/13/1376a2aa04.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/84/84af22b297.html"><img src="images/v2/be00dbba16af6039.jpg" alt="Стабилизатор напряжения Энерготех OPTIMUM+ 5000" loading="lazy"></a></div>
-        <h4><a href="p/84/84af22b297.html">Стабилизатор напряжения Энерготех OPTIMUM+ 5000</a></h4>
+        <div class="thumb"><a href="p/b9/b91b820521.html"><img src="images/v2/7204c6e4bd4a595b.jpg" alt="Стабилизатор напряжения Энерготех STANDARD 5000" loading="lazy"></a></div>
+        <h4><a href="p/b9/b91b820521.html">Стабилизатор напряжения Энерготех STANDARD 5000</a></h4>
         <div class="meta">4 кВт · Энерготех (Россия)</div>
-        <div class="price">40 900 ₽</div>
-        <div class="acts-row"><a class="order" href="p/84/84af22b297.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="price">45 200 ₽</div>
+        <div class="acts-row"><a class="order" href="p/b9/b91b820521.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/8f/8f5d140a08.html"><img src="images/v2/d358596be3f2f87a.jpg" alt="Стабилизатор напряжения Энерготех OPTIMUM+ 5000 HV" loading="lazy"></a></div>
-        <h4><a href="p/8f/8f5d140a08.html">Стабилизатор напряжения Энерготех OPTIMUM+ 5000 HV</a></h4>
-        <div class="meta">4 кВт · Энерготех (Россия)</div>
-        <div class="price">42 900 ₽</div>
-        <div class="acts-row"><a class="order" href="p/8f/8f5d140a08.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/44/446c1dc432.html"><img src="images/v2/b72de55f3af26f42.jpg" alt="Стабилизатор напряжения Oberon Y6-20" loading="lazy"></a></div>
+        <h4><a href="p/44/446c1dc432.html">Стабилизатор напряжения Oberon Y6-20</a></h4>
+        <div class="meta">4,8 кВт · Oberon (Италия)</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/44/446c1dc432.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/61/6128eac0fa.html"><img src="images/v2/74b706b450b4fc5b.jpg" alt="Стабилизатор напряжения PROGRESS 6000SL-3" loading="lazy"></a></div>
+        <h4><a href="p/61/6128eac0fa.html">Стабилизатор напряжения PROGRESS 6000SL-3</a></h4>
+        <div class="meta">4,8 кВт · Progress (Россия)</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/61/6128eac0fa.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/2c/2c40d807cd.html"><img src="images/v2/c67a351f38898f30.jpg" alt="Стабилизатор UNIVERSAL 5000 (LV)" loading="lazy"></a></div>
+        <h4><a href="p/2c/2c40d807cd.html">Стабилизатор UNIVERSAL 5000 (LV)</a></h4>
+        <div class="meta">5 кВт · Энерготех (Россия)</div>
+        <div class="price">51 800 ₽</div>
+        <div class="acts-row"><a class="order" href="p/2c/2c40d807cd.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/b9/b9c3f250bb.html"><img src="images/v2/267e9d154b1f4d06.jpg" alt="Стабилизатор напряжения Oberon M5-15 / 4-20 / 3-25 / 2.5 - 30" loading="lazy"></a></div>
+        <h4><a href="p/b9/b9c3f250bb.html">Стабилизатор напряжения Oberon M5-15 / 4-20 / 3-25 / 2.5 - 30</a></h4>
+        <div class="meta">5 кВт · Oberon (Италия)</div>
+        <div class="price">124 556 ₽</div>
+        <div class="acts-row"><a class="order" href="p/b9/b9c3f250bb.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/3a/3a7cb0aa2a.html"><img src="images/v2/a3373fbb078d1693.jpg" alt="Стабилизатор напряжения Энерготех UNIVERSAL 5000" loading="lazy"></a></div>
+        <h4><a href="p/3a/3a7cb0aa2a.html">Стабилизатор напряжения Энерготех UNIVERSAL 5000</a></h4>
+        <div class="meta">5 кВт · Энерготех (Россия)</div>
+        <div class="price">51 800 ₽</div>
+        <div class="acts-row"><a class="order" href="p/3a/3a7cb0aa2a.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/6f/6f5323d057.html"><img src="images/v2/c1a7e6642d438519.jpg" alt="Однофазный стабилизатор PS7500W-30" loading="lazy"></a></div>
+        <h4><a href="p/6f/6f5323d057.html">Однофазный стабилизатор PS7500W-30</a></h4>
+        <div class="meta">6 кВт · Lider (Россия)</div>
+        <div class="price">48 020 ₽</div>
+        <div class="acts-row"><a class="order" href="p/6f/6f5323d057.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/30/30ad173652.html"><img src="images/v2/3377604c7d810a00.jpg" alt="Стабилизатор напряжения Lider PS7500SQ-15" loading="lazy"></a></div>
+        <h4><a href="p/30/30ad173652.html">Стабилизатор напряжения Lider PS7500SQ-15</a></h4>
+        <div class="meta">6 кВт · Lider (Россия)</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/30/30ad173652.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/21/212488281d.html"><img src="images/v2/3377604c7d810a00.jpg" alt="Стабилизатор напряжения Lider PS7500SQ-40" loading="lazy"></a></div>
+        <h4><a href="p/21/212488281d.html">Стабилизатор напряжения Lider PS7500SQ-40</a></h4>
+        <div class="meta">6 кВт · Lider (Россия)</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/21/212488281d.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/76/76bab35886.html"><img src="images/v2/73e2d18e42083522.jpg" alt="Стабилизатор напряжения Lider PS7500SQ-I-25" loading="lazy"></a></div>
+        <h4><a href="p/76/76bab35886.html">Стабилизатор напряжения Lider PS7500SQ-I-25</a></h4>
+        <div class="meta">6 кВт · Lider (Россия)</div>
+        <div class="price">108 780 ₽</div>
+        <div class="acts-row"><a class="order" href="p/76/76bab35886.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/e1/e1ef344123.html"><img src="images/v2/73e2d18e42083522.jpg" alt="Стабилизатор напряжения Лидер PS7500SQ-E" loading="lazy"></a></div>
+        <h4><a href="p/e1/e1ef344123.html">Стабилизатор напряжения Лидер PS7500SQ-E</a></h4>
+        <div class="meta">6 кВт · Lider (Россия)</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/e1/e1ef344123.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/c9/c911fa8fdc.html"><img src="images/v2/ecef0da55971f658.jpg" alt="Стабилизатор напряжения Энерготех NORMA 7500 HV" loading="lazy"></a></div>
+        <h4><a href="p/c9/c911fa8fdc.html">Стабилизатор напряжения Энерготех NORMA 7500 HV</a></h4>
+        <div class="meta">6 кВт · Энерготех (Россия)</div>
+        <div class="price">41 900 ₽</div>
+        <div class="acts-row"><a class="order" href="p/c9/c911fa8fdc.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/b1/b152452eca.html"><img src="images/v2/1b97be34ce00b63a.jpg" alt="Стабилизатор напряжения Энерготех OPTIMUM+ 7500" loading="lazy"></a></div>
+        <h4><a href="p/b1/b152452eca.html">Стабилизатор напряжения Энерготех OPTIMUM+ 7500</a></h4>
+        <div class="meta">6 кВт · Энерготех (Россия)</div>
+        <div class="price">47 300 ₽</div>
+        <div class="acts-row"><a class="order" href="p/b1/b152452eca.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/63/63fe9d8f31.html"><img src="images/v2/73e2d18e42083522.jpg" alt="Стабилизатор напряжения релейный PS7500SQ-C-15" loading="lazy"></a></div>
+        <h4><a href="p/63/63fe9d8f31.html">Стабилизатор напряжения релейный PS7500SQ-C-15</a></h4>
+        <div class="meta">6 кВт · Lider (Россия)</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/63/63fe9d8f31.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/05/05e4e4e933.html"><img src="images/v2/9b2542709dc74864.jpg" alt="Стабилизатор напряжения PROGRESS 8000L" loading="lazy"></a></div>
+        <h4><a href="p/05/05e4e4e933.html">Стабилизатор напряжения PROGRESS 8000L</a></h4>
+        <div class="meta">6,4 кВт · Progress (Россия)</div>
+        <div class="price">85 000 ₽</div>
+        <div class="acts-row"><a class="order" href="p/05/05e4e4e933.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/e7/e7dc4fac9e.html"><img src="images/v2/1522f496f569cb4d.jpg" alt="Стабилизатор напряжения PROGRESS 8000Т-20" loading="lazy"></a></div>
+        <h4><a href="p/e7/e7dc4fac9e.html">Стабилизатор напряжения PROGRESS 8000Т-20</a></h4>
+        <div class="meta">6,4 кВт · Progress (Россия)</div>
+        <div class="price">47 880 ₽</div>
+        <div class="acts-row"><a class="order" href="p/e7/e7dc4fac9e.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/6e/6e145eb816.html"><img src="images/v2/a9590e97afad4d14.jpg" alt="Стабилизатор напряжения Ortea Vega 7-15 / 5-20" loading="lazy"></a></div>
+        <h4><a href="p/6e/6e145eb816.html">Стабилизатор напряжения Ortea Vega 7-15 / 5-20</a></h4>
+        <div class="meta">7 кВт · Ortea (Италия)</div>
+        <div class="price">180 635 ₽</div>
+        <div class="acts-row"><a class="order" href="p/6e/6e145eb816.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/9e/9eff9b1738.html"><img src="images/v2/99544e5b41fbeeda.jpg" alt="Стабилизатор напряжения Lider PS9SQ-25" loading="lazy"></a></div>
+        <h4><a href="p/9e/9eff9b1738.html">Стабилизатор напряжения Lider PS9SQ-25</a></h4>
+        <div class="meta">7,2 кВт · Lider (Россия)</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/9e/9eff9b1738.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/33/33f69bd5ac.html"><img src="images/v2/99544e5b41fbeeda.jpg" alt="Стабилизатор напряжения Lider PS9SQ-C-15" loading="lazy"></a></div>
+        <h4><a href="p/33/33f69bd5ac.html">Стабилизатор напряжения Lider PS9SQ-C-15</a></h4>
+        <div class="meta">7,2 кВт · Lider (Россия)</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/33/33f69bd5ac.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/09/09ee5c1611.html"><img src="images/v2/99544e5b41fbeeda.jpg" alt="Стабилизатор напряжения Lider PS9SQ-C-40" loading="lazy"></a></div>
+        <h4><a href="p/09/09ee5c1611.html">Стабилизатор напряжения Lider PS9SQ-C-40</a></h4>
+        <div class="meta">7,2 кВт · Lider (Россия)</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/09/09ee5c1611.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/04/0497164bbc.html"><img src="images/v2/b72de55f3af26f42.jpg" alt="Стабилизатор напряжения Oberon Y9-25" loading="lazy"></a></div>
+        <h4><a href="p/04/0497164bbc.html">Стабилизатор напряжения Oberon Y9-25</a></h4>
+        <div class="meta">7,2 кВт · Oberon (Италия)</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/04/0497164bbc.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/70/70d979fbfc.html"><img src="images/v2/2bf5d3d3923c5712.jpg" alt="Стабилизатор напряжения Энерготех NORMA 9000" loading="lazy"></a></div>
+        <h4><a href="p/70/70d979fbfc.html">Стабилизатор напряжения Энерготех NORMA 9000</a></h4>
+        <div class="meta">7,2 кВт · Энерготех (Россия)</div>
+        <div class="price">45 100 ₽</div>
+        <div class="acts-row"><a class="order" href="p/70/70d979fbfc.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/0d/0db08b1b0b.html"><img src="images/v2/99544e5b41fbeeda.jpg" alt="Стабилизатор напряжения импульсный PS9W-30" loading="lazy"></a></div>
+        <h4><a href="p/0d/0db08b1b0b.html">Стабилизатор напряжения импульсный PS9W-30</a></h4>
+        <div class="meta">7,2 кВт · Lider (Россия)</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/0d/0db08b1b0b.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/b4/b4047c9aae.html"><img src="images/v2/37bfe801e331fe75.jpg" alt="Трехфазный стабилизатор напряжения PROGRESS 9000SL-3" loading="lazy"></a></div>
+        <h4><a href="p/b4/b4047c9aae.html">Трехфазный стабилизатор напряжения PROGRESS 9000SL-3</a></h4>
+        <div class="meta">7,2 кВт · Progress (Россия)</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/b4/b4047c9aae.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/40/40264c121d.html"><img src="images/v2/1834061bd4af3ffc.jpg" alt="Стабилизатор OPTIMUM+ 7500 (LV)" loading="lazy"></a></div>
+        <h4><a href="p/40/40264c121d.html">Стабилизатор OPTIMUM+ 7500 (LV)</a></h4>
+        <div class="meta">7,5 кВт · 230В · Энерготех (Россия)</div>
+        <div class="price">47 300 ₽</div>
+        <div class="acts-row"><a class="order" href="p/40/40264c121d.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/9c/9cf1418ebf.html"><img src="images/v2/e4da705ce50e12be.jpg" alt="Стабилизатор UNIVERSAL 7500 (LV)" loading="lazy"></a></div>
+        <h4><a href="p/9c/9cf1418ebf.html">Стабилизатор UNIVERSAL 7500 (LV)</a></h4>
+        <div class="meta">7,5 кВт · Энерготех (Россия)</div>
+        <div class="price">59 500 ₽</div>
+        <div class="acts-row"><a class="order" href="p/9c/9cf1418ebf.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/d4/d43430fa23.html"><img src="images/v2/4a4fb8b134b0f9af.jpg" alt="Стабилизатор напряжения Энерготех INFINITY 7500" loading="lazy"></a></div>
+        <h4><a href="p/d4/d43430fa23.html">Стабилизатор напряжения Энерготех INFINITY 7500</a></h4>
+        <div class="meta">7,5 кВт · Энерготех (Россия)</div>
+        <div class="price">54 800 ₽</div>
+        <div class="acts-row"><a class="order" href="p/d4/d43430fa23.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/97/9737a95853.html"><img src="images/v2/f4f3785c10bb95b7.jpg" alt="Стабилизатор напряжения Энерготех STANDARD 7500 HV" loading="lazy"></a></div>
+        <h4><a href="p/97/9737a95853.html">Стабилизатор напряжения Энерготех STANDARD 7500 HV</a></h4>
+        <div class="meta">7,5 кВт · Энерготех (Россия)</div>
+        <div class="price">54 900 ₽</div>
+        <div class="acts-row"><a class="order" href="p/97/9737a95853.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/d4/d4e91a72bf.html"><img src="images/v2/a31a5c6b53f1d15c.jpg" alt="Стабилизатор напряжения Энерготех UNIVERSAL 7500 HV" loading="lazy"></a></div>
+        <h4><a href="p/d4/d4e91a72bf.html">Стабилизатор напряжения Энерготех UNIVERSAL 7500 HV</a></h4>
+        <div class="meta">7,5 кВт · Энерготех (Россия)</div>
+        <div class="price">62 500 ₽</div>
+        <div class="acts-row"><a class="order" href="p/d4/d4e91a72bf.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/1c/1c2007794e.html"><img src="images/v2/6561786fce6d4411.jpg" alt="Однофазный стабилизатор напряжения PROGRESS 10000Т-20" loading="lazy"></a></div>
+        <h4><a href="p/1c/1c2007794e.html">Однофазный стабилизатор напряжения PROGRESS 10000Т-20</a></h4>
+        <div class="meta">8 кВт · Progress (Россия)</div>
+        <div class="price">52 080 ₽</div>
+        <div class="acts-row"><a class="order" href="p/1c/1c2007794e.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/6b/6b012ee83f.html"><img src="images/v2/3377604c7d810a00.jpg" alt="Стабилизатор напряжения Lider PS10000SQ-15" loading="lazy"></a></div>
+        <h4><a href="p/6b/6b012ee83f.html">Стабилизатор напряжения Lider PS10000SQ-15</a></h4>
+        <div class="meta">8 кВт · Lider (Россия)</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/6b/6b012ee83f.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/b0/b03bdd8727.html"><img src="images/v2/73e2d18e42083522.jpg" alt="Стабилизатор напряжения Lider PS10000SQ-I-15" loading="lazy"></a></div>
+        <h4><a href="p/b0/b03bdd8727.html">Стабилизатор напряжения Lider PS10000SQ-I-15</a></h4>
+        <div class="meta">8 кВт · Lider (Россия)</div>
+        <div class="price">106 330 ₽</div>
+        <div class="acts-row"><a class="order" href="p/b0/b03bdd8727.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/76/7675ce417b.html"><img src="images/v2/73e2d18e42083522.jpg" alt="Стабилизатор напряжения Lider PS10000SQ-I-40" loading="lazy"></a></div>
+        <h4><a href="p/76/7675ce417b.html">Стабилизатор напряжения Lider PS10000SQ-I-40</a></h4>
+        <div class="meta">8 кВт · Lider (Россия)</div>
+        <div class="price">121 618 ₽</div>
+        <div class="acts-row"><a class="order" href="p/76/7675ce417b.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/c6/c6727d5acf.html"><img src="images/v2/b72de55f3af26f42.jpg" alt="Стабилизатор напряжения Oberon Y10-10" loading="lazy"></a></div>
+        <h4><a href="p/c6/c6727d5acf.html">Стабилизатор напряжения Oberon Y10-10</a></h4>
+        <div class="meta">8 кВт · Oberon (Италия)</div>
+        <div class="price">367 521 ₽</div>
+        <div class="acts-row"><a class="order" href="p/c6/c6727d5acf.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
     </div>
     <div class="pager">
@@ -1019,11 +1041,6 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
     <a href="cat-stab-3.html">3</a>
     <a href="cat-stab-4.html">4</a>
     <a href="cat-stab-5.html">5</a>
-    <a href="cat-stab-6.html">6</a>
-    <a href="cat-stab-7.html">7</a>
-    <a href="cat-stab-8.html">8</a>
-    <a href="cat-stab-9.html">9</a>
-    <a href="cat-stab-10.html">10</a>
     <a href="cat-stab-2.html">Вперёд →</a>
     </div>
   </div>
@@ -1050,7 +1067,7 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
         <a href="index.html#contact">Заявка</a>
       </div>
     </div>
-    <div class="copy">© 2027 Энергорешение. Все права защищены. · <a href="login.html" style="color:inherit;text-decoration:underline">Вход для клиентов</a> Сайт-заглушка: телефон, email и адрес — временные.</div>
+    <div class="copy">© 2027 Энергорешение. Все права защищены. Сайт-заглушка: телефон, email и адрес — временные.</div>
   </div>
 </footer>
 <script>
@@ -1059,6 +1076,5 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
   });
 </script>
 <script src="ui.js" defer></script>
-<script src="kp.js" defer></script>
 </body>
 </html>

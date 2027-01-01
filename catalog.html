@@ -26,11 +26,11 @@
   /* header */
   header{background:var(--black);color:var(--white);position:sticky;top:0;z-index:50;border-bottom:3px solid var(--yellow)}
   .head{display:flex;align-items:center;justify-content:space-between;height:76px;position:relative}
-  .logo{font-weight:900;font-size:30px;letter-spacing:.5px;text-transform:uppercase}
+  .logo{font-weight:900;font-size:26px;letter-spacing:.5px;text-transform:uppercase}
   .logo span{color:var(--yellow)}
-  nav a{margin-left:16px;font-size:15px;font-weight:600;opacity:.9;white-space:nowrap}
+  nav a{margin-left:26px;font-size:15px;font-weight:600;opacity:.9}
   nav a:hover{color:var(--yellow);opacity:1}
-  .phone{background:var(--yellow);color:var(--black);padding:10px 18px;font-weight:800;border-radius:4px;white-space:nowrap;margin-left:16px;flex:0 0 auto}
+  .phone{background:var(--yellow);color:var(--black);padding:10px 18px;font-weight:800;border-radius:4px;white-space:nowrap}
   .nav-toggle{position:absolute;opacity:0;pointer-events:none}
   .burger{display:none;align-items:center;justify-content:center;width:42px;height:42px;border:2px solid var(--yellow);border-radius:4px;color:var(--yellow);cursor:pointer;flex:0 0 auto;margin-left:12px}
   .burger b,.burger b:before,.burger b:after{display:block;width:20px;height:2px;background:currentColor;position:relative;content:""}
@@ -92,8 +92,6 @@
   .item h4{font-size:18px;overflow-wrap:break-word}
   .item .meta{color:var(--grey);font-size:14px}
   .item .price{font-weight:900;font-size:20px;margin-top:auto}
-.price a[data-modal]{color:inherit;text-decoration:underline dotted;text-underline-offset:3px;cursor:pointer}
-.price a[data-modal]:hover{color:#000;text-decoration-color:#000}
   .item .price small{font-size:12px;color:var(--grey);font-weight:600;display:block}
   .item .order{background:var(--black);color:var(--yellow);text-align:center;padding:10px;font-weight:800;font-size:14px}
   .note{margin-top:28px;font-size:14px;color:var(--grey)}
@@ -162,16 +160,16 @@
     .adv div{padding:28px 22px}
     /* шапка: логотип + бургер в первой строке, телефон — во второй */
     .head{height:auto;padding-top:10px;padding-bottom:10px;flex-wrap:wrap;row-gap:10px}
-    .logo{font-size:24px}
+    .logo{font-size:21px}
     .burger{margin-left:auto}
-    .phone{order:10;flex:1 0 100%;text-align:center;font-size:15px;padding:11px;margin-left:0}
+    .phone{order:10;flex:1 0 100%;text-align:center;font-size:15px;padding:11px}
     section[id],#top{scroll-margin-top:120px}
     .cat-title,.item{scroll-margin-top:130px}
   }
   @media (max-width:380px){
     .card{padding:24px 18px}
     .card h3{font-size:22px;overflow-wrap:break-word}
-    .logo{font-size:20px}
+    .logo{font-size:18px}
     .chips a,.chips span{font-size:13px;padding:5px 10px}
   }
 
@@ -527,6 +525,63 @@ nav a:hover::after{transform:scaleX(1)}
   .rv{opacity:1;transform:none}
 }
 
+/* переносы заголовков: не оставлять одно слово на строке */
+h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
+
+/* всплывающая форма заявки */
+.mbg{position:fixed;inset:0;background:rgba(10,10,10,.72);display:flex;align-items:center;justify-content:center;padding:20px;z-index:200;opacity:0;pointer-events:none;transition:opacity .2s ease}
+.mbg.show{opacity:1;pointer-events:auto}
+.mdl{background:#fff;color:#111;width:min(520px,100%);max-height:92vh;overflow:auto;border-radius:8px;position:relative;padding:34px 34px 24px;box-shadow:0 30px 80px rgba(0,0,0,.45);transform:translateY(18px) scale(.98);transition:transform .22s ease}
+.mbg.show .mdl{transform:none}
+.mdl h3{font-size:26px;font-weight:900;margin:0 0 6px;line-height:1.15;padding-right:34px}
+.mdl .msub{font-size:15px;color:#555;margin:0 0 18px}
+.mdl .mx{position:absolute;right:14px;top:14px;width:36px;height:36px;border:0;border-radius:50%;background:#f1f1f1;color:#111;font-size:20px;line-height:1;cursor:pointer}
+.mdl .mx:hover{background:#ffc700}
+.mdl form{background:transparent;color:#111;padding:0;display:flex;flex-direction:column;gap:10px}
+.mdl .mbrow{display:flex;flex-direction:column;gap:10px}
+.mdl input,.mdl select,.mdl textarea{width:100%;box-sizing:border-box;border:2px solid #e4e4e4;border-radius:4px;padding:13px 14px;font:inherit;font-size:15px;background:#fff;color:#111}
+.mdl input:focus,.mdl select:focus,.mdl textarea:focus{outline:none;border-color:#ffc700}
+.mdl button[type=submit]{background:#ffc700;color:#111;border:0;border-radius:4px;padding:15px;font-weight:800;font-size:16px;cursor:pointer;font-family:inherit}
+.mdl button[type=submit]:hover{filter:brightness(.95)}
+.mdl .ok{display:none;color:#1a7f37;font-weight:700;font-size:14px}
+.mdl .fine{font-size:12px;color:#888}
+@media (max-width:560px){.mdl{padding:26px 18px 18px}.mdl h3{font-size:22px}}
+
+/* мобильная всплывающая форма: нижняя шторка, крупные поля */
+@media (max-width:560px){
+  .mbg{align-items:flex-end;padding:0}
+  .mdl{width:100%;max-height:92vh;border-radius:16px 16px 0 0;padding:26px 18px calc(18px + env(safe-area-inset-bottom,0px));transform:translateY(40px)}
+  .mdl input,.mdl select,.mdl textarea{min-height:48px;font-size:16px}
+  .mdl .mx{width:40px;height:40px;font-size:22px;right:12px;top:12px}
+  .mdl .fine{font-size:13px}
+}
+
+/* фильтры каталога (v8): топливо, охлаждение, исполнение, АВР, запуск */
+.filts{border:1px solid #e5e2d6;background:var(--off);padding:14px 16px;margin:0 0 22px}
+.filts .frow{display:flex;align-items:flex-start;gap:10px;margin:7px 0}
+.filts .flab{flex:0 0 110px;font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--grey);padding-top:9px}
+.filts .fchips{display:flex;flex-wrap:wrap;gap:7px}
+.filts .fch{border:1px solid #cfc9b5;background:#fff;padding:6px 12px;font-size:14px;font-weight:600;font-family:inherit;color:var(--black);cursor:pointer;line-height:1.3}
+.filts .fch span{color:var(--grey);font-weight:600;font-size:12px;margin-left:2px}
+.filts .fch:hover{border-color:var(--black)}
+.filts .fch.on{background:var(--yellow);border-color:var(--yellow)}
+.filts .fch.on span{color:#3a3000}
+.filts .fstat{justify-content:space-between;align-items:center;margin-top:2px}
+.filts .fcount{font-size:13px;color:var(--grey)}
+.filts .fcount b{color:var(--black)}
+.filts .freset{border:0;background:none;text-decoration:underline;font-size:13px;font-family:inherit;color:var(--grey);cursor:pointer;padding:6px 0}
+.filts .freset:hover{color:var(--black)}
+.fmore{margin:22px 0 0}
+.fmore-btn{display:inline-block;border:2px solid var(--black);background:#fff;color:var(--black);padding:11px 26px;font-weight:800;font-size:15px;font-family:inherit;cursor:pointer}
+.fmore-btn:hover{background:var(--yellow);border-color:var(--yellow)}
+.fempty{padding:26px 0;color:var(--grey);font-size:15px}
+@media(max-width:760px){
+  .filts{padding:12px}
+  .filts .frow{flex-direction:column;gap:6px;margin:10px 0}
+  .filts .flab{flex:none;padding-top:0}
+  .filts .fstat{flex-direction:row}
+}
+
 </style>
 </head>
 <body>
@@ -540,7 +595,6 @@ nav a:hover::after{transform:scaleX(1)}
       <a href="search.html">Поиск</a>
       <a href="index.html#advantages">Преимущества</a>
       <a href="index.html#process">Этапы</a>
-      <a href="index.html#delivery">Доставка</a>
       <a href="index.html#contact">Контакты</a>
     </nav>
     <a class="phone" href="tel:+700****0000">+7 (000) 000-00-00</a>
@@ -552,13 +606,13 @@ nav a:hover::after{transform:scaleX(1)}
   <div class="wrap">
     <div class="crumbs"><a href="index.html">Главная</a> / Каталог</div>
     <h1>Каталог <em>генераторов</em></h1>
-    <p>Разделы каталога: 44 998 позиций с характеристиками и ценами по каталогу поставщика. Выберите раздел — внутри подборка по мощности и пагинация.</p>
+    <p>Разделы каталога: 6 128 позиций с характеристиками и ценами по каталогу поставщика. Выберите раздел — внутри подборка по мощности и пагинация.</p>
   </div>
 </section>
 <section class="alt">
   <div class="wrap">
     <form class="findbox" action="search.html" method="get">
-      <input type="search" name="q" placeholder="Поиск по 44 998 позициям: «дизельный генератор 100 кВт», «АВР», «Kipor»…" aria-label="Поиск по каталогу">
+      <input type="search" name="q" placeholder="Поиск по 6 128 позициям: «дизельный генератор 100 кВт», «АВР», «Kipor»…" aria-label="Поиск по каталогу">
       <button type="submit">Найти</button>
     </form>
     <h3 class="cat-title" id="sections">Разделы</h3>
@@ -566,32 +620,32 @@ nav a:hover::after{transform:scaleX(1)}
       <div class="sec-card">
         <h3><a href="cat-dizel.html">Дизельные электростанции</a></h3>
         <p>ДГУ и ДЭС от компактных станций для дома до контейнерных установок для производств. Открытое исполнение, кожух, контейнер, автозапуск (АВР).</p>
-        <b>39479 позиций</b> · <a href="cat-dizel.html">смотреть →</a>
+        <b>3600 позиций</b> · <a href="cat-dizel.html">смотреть →</a>
       </div>
       <div class="sec-card">
         <h3><a href="cat-benzin.html">Бензиновые генераторы</a></h3>
         <p>Для дач, стройки и резервного питания: от 1 до 30 кВт, ручной и электрический запуск, открытое исполнение и кожух.</p>
-        <b>1745 позиций</b> · <a href="cat-benzin.html">смотреть →</a>
+        <b>760 позиций</b> · <a href="cat-benzin.html">смотреть →</a>
       </div>
       <div class="sec-card">
         <h3><a href="cat-gaz.html">Газовые генераторы</a></h3>
         <p>Газовые электростанции на природном и сжиженном газе: когенерация, бесперебойное питание объектов с постоянной нагрузкой.</p>
-        <b>1250 позиций</b> · <a href="cat-gaz.html">смотреть →</a>
+        <b>560 позиций</b> · <a href="cat-gaz.html">смотреть →</a>
       </div>
       <div class="sec-card">
         <h3><a href="cat-svarka.html">Сварочные генераторы</a></h3>
         <p>Сварочные агрегаты с дизельным и бензиновым приводом: сварочный ток, напряжение, режимы.</p>
-        <b>195 позиций</b> · <a href="cat-svarka.html">смотреть →</a>
+        <b>100 позиций</b> · <a href="cat-svarka.html">смотреть →</a>
       </div>
       <div class="sec-card">
         <h3><a href="cat-stab.html">Стабилизаторы напряжения</a></h3>
         <p>Однофазные и трёхфазные стабилизаторы напряжения: входное и выходное напряжение, мощность.</p>
-        <b>595 позиций</b> · <a href="cat-stab.html">смотреть →</a>
+        <b>260 позиций</b> · <a href="cat-stab.html">смотреть →</a>
       </div>
       <div class="sec-card">
         <h3><a href="cat-vv.html">Высоковольтные генераторы</a></h3>
         <p>Установки на высокое напряжение: 500, 600, 800 кВт и выше, для промышленных объектов.</p>
-        <b>120 позиций</b> · <a href="cat-vv.html">смотреть →</a>
+        <b>100 позиций</b> · <a href="cat-vv.html">смотреть →</a>
       </div>
       <div class="sec-card">
         <h3><a href="cat-gibrid.html">Гибридные генераторы</a></h3>
@@ -601,12 +655,12 @@ nav a:hover::after{transform:scaleX(1)}
       <div class="sec-card">
         <h3><a href="cat-ibp.html">ИБП</a></h3>
         <p>Источники бесперебойного питания: напольные и универсальные, с встроенными АКБ и bypass.</p>
-        <b>1306 позиций</b> · <a href="cat-ibp.html">смотреть →</a>
+        <b>560 позиций</b> · <a href="cat-ibp.html">смотреть →</a>
       </div>
       <div class="sec-card">
         <h3><a href="cat-machy.html">Осветительные мачты</a></h3>
         <p>Осветительные установки для стройки, дорожных работ и аварийного освещения.</p>
-        <b>220 позиций</b> · <a href="cat-machy.html">смотреть →</a>
+        <b>100 позиций</b> · <a href="cat-machy.html">смотреть →</a>
       </div>
       <div class="sec-card">
         <h3><a href="cat-pompy.html">Мотопомпы</a></h3>
@@ -638,7 +692,7 @@ nav a:hover::after{transform:scaleX(1)}
         <a href="index.html#contact">Заявка</a>
       </div>
     </div>
-    <div class="copy">© 2027 Энергорешение. Все права защищены. · <a href="login.html" style="color:inherit;text-decoration:underline">Вход для клиентов</a> Сайт-заглушка: телефон, email и адрес — временные.</div>
+    <div class="copy">© 2027 Энергорешение. Все права защищены. Сайт-заглушка: телефон, email и адрес — временные.</div>
   </div>
 </footer>
 <script>
@@ -647,6 +701,5 @@ nav a:hover::after{transform:scaleX(1)}
   });
 </script>
 <script src="ui.js" defer></script>
-<script src="kp.js" defer></script>
 </body>
 </html>

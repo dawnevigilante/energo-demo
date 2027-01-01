@@ -26,11 +26,11 @@
   /* header */
   header{background:var(--black);color:var(--white);position:sticky;top:0;z-index:50;border-bottom:3px solid var(--yellow)}
   .head{display:flex;align-items:center;justify-content:space-between;height:76px;position:relative}
-  .logo{font-weight:900;font-size:30px;letter-spacing:.5px;text-transform:uppercase}
+  .logo{font-weight:900;font-size:26px;letter-spacing:.5px;text-transform:uppercase}
   .logo span{color:var(--yellow)}
-  nav a{margin-left:16px;font-size:15px;font-weight:600;opacity:.9;white-space:nowrap}
+  nav a{margin-left:26px;font-size:15px;font-weight:600;opacity:.9}
   nav a:hover{color:var(--yellow);opacity:1}
-  .phone{background:var(--yellow);color:var(--black);padding:10px 18px;font-weight:800;border-radius:4px;white-space:nowrap;margin-left:16px;flex:0 0 auto}
+  .phone{background:var(--yellow);color:var(--black);padding:10px 18px;font-weight:800;border-radius:4px;white-space:nowrap}
   .nav-toggle{position:absolute;opacity:0;pointer-events:none}
   .burger{display:none;align-items:center;justify-content:center;width:42px;height:42px;border:2px solid var(--yellow);border-radius:4px;color:var(--yellow);cursor:pointer;flex:0 0 auto;margin-left:12px}
   .burger b,.burger b:before,.burger b:after{display:block;width:20px;height:2px;background:currentColor;position:relative;content:""}
@@ -92,8 +92,6 @@
   .item h4{font-size:18px;overflow-wrap:break-word}
   .item .meta{color:var(--grey);font-size:14px}
   .item .price{font-weight:900;font-size:20px;margin-top:auto}
-.price a[data-modal]{color:inherit;text-decoration:underline dotted;text-underline-offset:3px;cursor:pointer}
-.price a[data-modal]:hover{color:#000;text-decoration-color:#000}
   .item .price small{font-size:12px;color:var(--grey);font-weight:600;display:block}
   .item .order{background:var(--black);color:var(--yellow);text-align:center;padding:10px;font-weight:800;font-size:14px}
   .note{margin-top:28px;font-size:14px;color:var(--grey)}
@@ -162,16 +160,16 @@
     .adv div{padding:28px 22px}
     /* шапка: логотип + бургер в первой строке, телефон — во второй */
     .head{height:auto;padding-top:10px;padding-bottom:10px;flex-wrap:wrap;row-gap:10px}
-    .logo{font-size:24px}
+    .logo{font-size:21px}
     .burger{margin-left:auto}
-    .phone{order:10;flex:1 0 100%;text-align:center;font-size:15px;padding:11px;margin-left:0}
+    .phone{order:10;flex:1 0 100%;text-align:center;font-size:15px;padding:11px}
     section[id],#top{scroll-margin-top:120px}
     .cat-title,.item{scroll-margin-top:130px}
   }
   @media (max-width:380px){
     .card{padding:24px 18px}
     .card h3{font-size:22px;overflow-wrap:break-word}
-    .logo{font-size:20px}
+    .logo{font-size:18px}
     .chips a,.chips span{font-size:13px;padding:5px 10px}
   }
 
@@ -558,6 +556,31 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
   .mdl .fine{font-size:13px}
 }
 
+/* фильтры каталога (v8): топливо, охлаждение, исполнение, АВР, запуск */
+.filts{border:1px solid #e5e2d6;background:var(--off);padding:14px 16px;margin:0 0 22px}
+.filts .frow{display:flex;align-items:flex-start;gap:10px;margin:7px 0}
+.filts .flab{flex:0 0 110px;font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--grey);padding-top:9px}
+.filts .fchips{display:flex;flex-wrap:wrap;gap:7px}
+.filts .fch{border:1px solid #cfc9b5;background:#fff;padding:6px 12px;font-size:14px;font-weight:600;font-family:inherit;color:var(--black);cursor:pointer;line-height:1.3}
+.filts .fch span{color:var(--grey);font-weight:600;font-size:12px;margin-left:2px}
+.filts .fch:hover{border-color:var(--black)}
+.filts .fch.on{background:var(--yellow);border-color:var(--yellow)}
+.filts .fch.on span{color:#3a3000}
+.filts .fstat{justify-content:space-between;align-items:center;margin-top:2px}
+.filts .fcount{font-size:13px;color:var(--grey)}
+.filts .fcount b{color:var(--black)}
+.filts .freset{border:0;background:none;text-decoration:underline;font-size:13px;font-family:inherit;color:var(--grey);cursor:pointer;padding:6px 0}
+.filts .freset:hover{color:var(--black)}
+.fmore{margin:22px 0 0}
+.fmore-btn{display:inline-block;border:2px solid var(--black);background:#fff;color:var(--black);padding:11px 26px;font-weight:800;font-size:15px;font-family:inherit;cursor:pointer}
+.fmore-btn:hover{background:var(--yellow);border-color:var(--yellow)}
+.fempty{padding:26px 0;color:var(--grey);font-size:15px}
+@media(max-width:760px){
+  .filts{padding:12px}
+  .filts .frow{flex-direction:column;gap:6px;margin:10px 0}
+  .filts .flab{flex:none;padding-top:0}
+  .filts .fstat{flex-direction:row}
+}
 
 </style>
 </head>
@@ -572,7 +595,6 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
       <a href="search.html">Поиск</a>
       <a href="index.html#advantages">Преимущества</a>
       <a href="index.html#process">Этапы</a>
-      <a href="index.html#delivery">Доставка</a>
       <a href="index.html#contact">Контакты</a>
     </nav>
     <a class="phone" href="tel:+700****0000">+7 (000) 000-00-00</a>
@@ -584,420 +606,23 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
   <div class="wrap">
     <div class="crumbs"><a href="index.html">Главная</a> / <a href="catalog.html">Каталог</a> / Сварочные генераторы</div>
     <h1>Сварочные генераторы</h1>
-    <p>Сварочные агрегаты с дизельным и бензиновым приводом: сварочный ток, напряжение, режимы. 195 позиций · страница 2 из 4<br>Нужна консультация и подбор? <a href="index.html#contact">Оставьте заявку</a> — с вами свяжутся наши инженеры.</p>
+    <p>Сварочные агрегаты с дизельным и бензиновым приводом: сварочный ток, напряжение, режимы. 100 позиций · страница 2 из 2<br>Нужна консультация и подбор? <a href="index.html#contact">Оставьте заявку</a> — с вами свяжутся наши инженеры.</p>
   </div>
 </section>
 <section class="alt">
   <div class="wrap">
     
-        
+        <div class="filts" id="filts" data-src="f-svarka.js">
+      <div class="frow"><span class="flab">Топливо</span><div class="fchips"><button type="button" class="fch" data-grp="fuel" data-b="1">дизель</button><button type="button" class="fch" data-grp="fuel" data-b="2">бензин</button><button type="button" class="fch" data-grp="fuel" data-b="4">газ</button></div></div>
+      <div class="frow"><span class="flab">Охлаждение</span><div class="fchips"><button type="button" class="fch" data-grp="cool" data-b="8">жидкостное</button><button type="button" class="fch" data-grp="cool" data-b="16">воздушное</button></div></div>
+      <div class="frow"><span class="flab">Исполнение</span><div class="fchips"><button type="button" class="fch" data-grp="enc" data-b="32">в кожухе</button><button type="button" class="fch" data-grp="enc" data-b="64">без кожуха</button><button type="button" class="fch" data-grp="enc" data-b="128">контейнер</button></div></div>
+      <div class="frow"><span class="flab">АВР</span><div class="fchips"><button type="button" class="fch" data-grp="avr" data-b="1024">с АВР</button><button type="button" class="fch" data-grp="avr" data-b="2048">без АВР</button></div></div>
+      <div class="frow"><span class="flab">Запуск</span><div class="fchips"><button type="button" class="fch" data-grp="start" data-b="256">электростартер</button><button type="button" class="fch" data-grp="start" data-b="512">ручной</button></div></div>
+      <div class="frow fstat"><span class="fcount" id="fcount"></span><button type="button" class="freset" id="freset">Сбросить фильтры</button></div>
+    </div>
+    <div class="fmore" id="fmorewrap" hidden><button type="button" class="fmore-btn" id="fmore">Показать ещё</button></div>
+    <script src="filters.js" defer></script>
     <div class="catalog">
-      <div class="item">
-        <div class="thumb"><a href="p/2c/2c1b48ee49.html"><img src="images/v2/f002186e3e8cb2f7.jpg" alt="Сварочный бензиновый генератор ТСС Многофункциональный мобильный агрегат 4 в 1 WALGG 5.0/200E" loading="lazy"></a></div>
-        <h4><a href="p/2c/2c1b48ee49.html">Сварочный бензиновый генератор ТСС Многофункциональный мобильный агрегат 4 в 1 WALGG 5.0/200E</a></h4>
-        <div class="meta">5 кВт · Senci · Тип запуска: электростарт</div>
-        <div class="price">332 844 ₽</div>
-        <div class="acts-row"><a class="order" href="p/2c/2c1b48ee49.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/76/76c54d0394.html"><img src="images/v2/bfaad754f95a6a25.jpg" alt="Сварочный дизельный генератор Energo ED 6.0/230-W220MDC-Y" loading="lazy"></a></div>
-        <h4><a href="p/76/76c54d0394.html">Сварочный дизельный генератор Energo ED 6.0/230-W220MDC-Y</a></h4>
-        <div class="meta">5 кВт · Yanmar (Япония) · Тип запуска: ручной</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/76/76c54d0394.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/72/722e755b76.html"><img src="images/v2/31608a4753bee249.jpg" alt="Сварочный дизельный генератор Energo ED 6.0/230-W220MDC-YE" loading="lazy"></a></div>
-        <h4><a href="p/72/722e755b76.html">Сварочный дизельный генератор Energo ED 6.0/230-W220MDC-YE</a></h4>
-        <div class="meta">5 кВт · Yanmar (Япония) · Тип запуска: электростарт</div>
-        <div class="price">318 580 ₽</div>
-        <div class="acts-row"><a class="order" href="p/72/722e755b76.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/e9/e9a87f2e11.html"><img src="images/v2/0aa478cb407d2209.jpg" alt="Сварочный дизельный генератор Energo ED 6.0/230-W220MR" loading="lazy"></a></div>
-        <h4><a href="p/e9/e9a87f2e11.html">Сварочный дизельный генератор Energo ED 6.0/230-W220MR</a></h4>
-        <div class="meta">5 кВт · Subaru (Япония) · Тип запуска: ручной</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/e9/e9a87f2e11.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/fe/fe80b3deaf.html"><img src="images/v2/3ea96642953b9eab.jpg" alt="Сварочный дизельный генератор Energo ED 6.0/230-W220MRE" loading="lazy"></a></div>
-        <h4><a href="p/fe/fe80b3deaf.html">Сварочный дизельный генератор Energo ED 6.0/230-W220MRE</a></h4>
-        <div class="meta">5 кВт · Subaru (Япония) · Тип запуска: электростарт</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/fe/fe80b3deaf.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/58/58c34ff093.html"><img src="images/v2/1b289642885c72b0.jpg" alt="Сварочный дизельный генератор Genmac COMBIFLASH RG181KEO" loading="lazy"></a></div>
-        <h4><a href="p/58/58c34ff093.html">Сварочный дизельный генератор Genmac COMBIFLASH RG181KEO</a></h4>
-        <div class="meta">5 кВт · Kohler (Франция) · Тип запуска: ручной</div>
-        <div class="price">396 396 ₽</div>
-        <div class="acts-row"><a class="order" href="p/58/58c34ff093.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/b5/b53365c5c7.html"><img src="images/v2/0626a2c79d447d14.jpg" alt="Сварочный дизельный генератор ТСС DGW 5.0/200E" loading="lazy"></a></div>
-        <h4><a href="p/b5/b53365c5c7.html">Сварочный дизельный генератор ТСС DGW 5.0/200E</a></h4>
-        <div class="meta">5 кВт · ТСС (Россия) · Тип запуска: электростарт</div>
-        <div class="price">168 000 ₽</div>
-        <div class="acts-row"><a class="order" href="p/b5/b53365c5c7.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/9a/9a50d04831.html"><img src="images/v2/e1e4938f8c35c529.jpg" alt="Сварочный бензиновый генератор EUROPOWER EP 200 Х DC" loading="lazy"></a></div>
-        <h4><a href="p/9a/9a50d04831.html">Сварочный бензиновый генератор EUROPOWER EP 200 Х DC</a></h4>
-        <div class="meta">5,2 кВт · Honda (Япония) · Тип запуска: ручной</div>
-        <div class="price">329 990 ₽</div>
-        <div class="acts-row"><a class="order" href="p/9a/9a50d04831.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/31/3198c2f759.html"><img src="images/v2/d2da852decd30f40.jpg" alt="Сварочный бензиновый генератор EUROPOWER EP 200 Х DC 3X230V для ж/д" loading="lazy"></a></div>
-        <h4><a href="p/31/3198c2f759.html">Сварочный бензиновый генератор EUROPOWER EP 200 Х DC 3X230V для ж/д</a></h4>
-        <div class="meta">5,2 кВт · Honda (Япония) · Тип запуска: ручной</div>
-        <div class="price">339 990 ₽</div>
-        <div class="acts-row"><a class="order" href="p/31/3198c2f759.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/7f/7f8174c391.html"><img src="images/v2/ff93acb7b4161cb4.jpg" alt="Сварочный бензиновый генератор EUROPOWER EP 200 Х/25 DC" loading="lazy"></a></div>
-        <h4><a href="p/7f/7f8174c391.html">Сварочный бензиновый генератор EUROPOWER EP 200 Х/25 DC</a></h4>
-        <div class="meta">5,2 кВт · Honda (Япония) · Тип запуска: ручной</div>
-        <div class="price">449 990 ₽</div>
-        <div class="acts-row"><a class="order" href="p/7f/7f8174c391.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/6c/6cd312275b.html"><img src="images/v2/031289fcb99a11b2.jpg" alt="Сварочный бензиновый генератор Energo EB 6.5/400-W220DC-H" loading="lazy"></a></div>
-        <h4><a href="p/6c/6cd312275b.html">Сварочный бензиновый генератор Energo EB 6.5/400-W220DC-H</a></h4>
-        <div class="meta">5,2 кВт · Honda (Япония) · Тип запуска: ручной</div>
-        <div class="price">196 982 ₽</div>
-        <div class="acts-row"><a class="order" href="p/6c/6cd312275b.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/cc/cc4b61da25.html"><img src="images/v2/1d4bd954e04f5c0e.jpg" alt="Сварочный бензиновый генератор Energo EB 6.5/400-W220DC-R" loading="lazy"></a></div>
-        <h4><a href="p/cc/cc4b61da25.html">Сварочный бензиновый генератор Energo EB 6.5/400-W220DC-R</a></h4>
-        <div class="meta">5,2 кВт · Subaru (Япония) · Тип запуска: ручной</div>
-        <div class="price">189 686 ₽</div>
-        <div class="acts-row"><a class="order" href="p/cc/cc4b61da25.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/40/40aac79e4a.html"><img src="images/v2/687fc42e4f908676.jpg" alt="Сварочный бензиновый генератор Energo EB 6.5/400-W220DC-RE" loading="lazy"></a></div>
-        <h4><a href="p/40/40aac79e4a.html">Сварочный бензиновый генератор Energo EB 6.5/400-W220DC-RE</a></h4>
-        <div class="meta">5,2 кВт · Subaru (Япония) · Тип запуска: электростарт</div>
-        <div class="price">204 277 ₽</div>
-        <div class="acts-row"><a class="order" href="p/40/40aac79e4a.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/0e/0e99203c13.html"><img src="images/v2/cc351e05f8c12850.jpg" alt="Сварочный бензиновый генератор Energo EB 6.5/400-W220DC-Y" loading="lazy"></a></div>
-        <h4><a href="p/0e/0e99203c13.html">Сварочный бензиновый генератор Energo EB 6.5/400-W220DC-Y</a></h4>
-        <div class="meta">5,2 кВт · 400В · Yamaha (Япония)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/0e/0e99203c13.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/65/65424c93c3.html"><img src="images/v2/2053c21c4d698c48.jpg" alt="Сварочный бензиновый генератор Energo EB 6.5/400-W220DC-YE" loading="lazy"></a></div>
-        <h4><a href="p/65/65424c93c3.html">Сварочный бензиновый генератор Energo EB 6.5/400-W220DC-YE</a></h4>
-        <div class="meta">5,2 кВт · 400В · Yamaha (Япония)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/65/65424c93c3.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/af/afaa1264ce.html"><img src="images/v2/ae25e9a59ec67485.jpg" alt="Сварочный бензиновый генератор Energo EB 6.5/400-W220DCK-R" loading="lazy"></a></div>
-        <h4><a href="p/af/afaa1264ce.html">Сварочный бензиновый генератор Energo EB 6.5/400-W220DCK-R</a></h4>
-        <div class="meta">5,2 кВт · Robin (Япония) · Тип запуска: ручной</div>
-        <div class="price">196 982 ₽</div>
-        <div class="acts-row"><a class="order" href="p/af/afaa1264ce.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/3f/3f925ed554.html"><img src="images/v2/284036219cd7e2c6.jpg" alt="Сварочный бензиновый генератор Energo EB 6.5/400-W220DCK-RE" loading="lazy"></a></div>
-        <h4><a href="p/3f/3f925ed554.html">Сварочный бензиновый генератор Energo EB 6.5/400-W220DCK-RE</a></h4>
-        <div class="meta">5,2 кВт · Robin (Япония) · Тип запуска: электростарт</div>
-        <div class="price">218 472 ₽</div>
-        <div class="acts-row"><a class="order" href="p/3f/3f925ed554.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/50/503a29b939.html"><img src="images/v2/db8645f81e49e32d.jpg" alt="Сварочный бензиновый генератор Energo EB 6.5/400-W220DCK-Y" loading="lazy"></a></div>
-        <h4><a href="p/50/503a29b939.html">Сварочный бензиновый генератор Energo EB 6.5/400-W220DCK-Y</a></h4>
-        <div class="meta">5,2 кВт · 400В · Yamaha (Япония)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/50/503a29b939.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/0d/0d08add9db.html"><img src="images/v2/bddb48b74ae8e633.jpg" alt="Сварочный бензиновый генератор Energo EB 6.5/400-W220DCK-YE" loading="lazy"></a></div>
-        <h4><a href="p/0d/0d08add9db.html">Сварочный бензиновый генератор Energo EB 6.5/400-W220DCK-YE</a></h4>
-        <div class="meta">5,2 кВт · 400В · Yamaha (Япония)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/0d/0d08add9db.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/0f/0fe45f97d7.html"><img src="images/v2/75d91438a1661e86.jpg" alt="Сварочный бензиновый генератор Gesan GS 210 DC V" loading="lazy"></a></div>
-        <h4><a href="p/0f/0fe45f97d7.html">Сварочный бензиновый генератор Gesan GS 210 DC V</a></h4>
-        <div class="meta">5,2 кВт · Briggs&amp;Stratton (США) · Тип запуска: ручной</div>
-        <div class="price">161 945 ₽</div>
-        <div class="acts-row"><a class="order" href="p/0f/0fe45f97d7.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/fb/fb9106d005.html"><img src="images/v2/75d91438a1661e86.jpg" alt="Сварочный бензиновый генератор Gesan GS 210 DC Н" loading="lazy"></a></div>
-        <h4><a href="p/fb/fb9106d005.html">Сварочный бензиновый генератор Gesan GS 210 DC Н</a></h4>
-        <div class="meta">5,2 кВт · Honda (Япония) · Тип запуска: ручной, электростарт</div>
-        <div class="price">172 505 ₽</div>
-        <div class="acts-row"><a class="order" href="p/fb/fb9106d005.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/8b/8be2a0285d.html"><img src="images/v2/e86bed7630f71b7e.jpg" alt="Сварочный бензиновый генератор Вепрь АСПБВ 220-6,5/3,5-Т400/230 ВХ" loading="lazy"></a></div>
-        <h4><a href="p/8b/8be2a0285d.html">Сварочный бензиновый генератор Вепрь АСПБВ 220-6,5/3,5-Т400/230 ВХ</a></h4>
-        <div class="meta">5,2 кВт · Honda (Япония) · Тип запуска: ручной</div>
-        <div class="price">169 883 ₽</div>
-        <div class="acts-row"><a class="order" href="p/8b/8be2a0285d.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/e0/e0490a2886.html"><img src="images/v2/94e8ed16dc7ebb7e.jpg" alt="Сварочный бензиновый генератор Вепрь АСПБВ 220-6,5/3,5-Т400/230 ВХ-БГ" loading="lazy"></a></div>
-        <h4><a href="p/e0/e0490a2886.html">Сварочный бензиновый генератор Вепрь АСПБВ 220-6,5/3,5-Т400/230 ВХ-БГ</a></h4>
-        <div class="meta">5,2 кВт · Honda (Япония) · Тип запуска: ручной</div>
-        <div class="price">201 762 ₽</div>
-        <div class="acts-row"><a class="order" href="p/e0/e0490a2886.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/83/83a1d5f031.html"><img src="images/v2/d2ad7a94d3fd23b7.jpg" alt="Сварочный дизельный генератор Energo ED 6.5/400-W220DC-Y" loading="lazy"></a></div>
-        <h4><a href="p/83/83a1d5f031.html">Сварочный дизельный генератор Energo ED 6.5/400-W220DC-Y</a></h4>
-        <div class="meta">5,2 кВт · Yanmar (Япония) · Тип запуска: ручной</div>
-        <div class="price">318 750 ₽</div>
-        <div class="acts-row"><a class="order" href="p/83/83a1d5f031.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/42/42cd11919e.html"><img src="images/v2/6f84d334803eae36.jpg" alt="Сварочный дизельный генератор Energo ED 6.5/400-W220DC-YE" loading="lazy"></a></div>
-        <h4><a href="p/42/42cd11919e.html">Сварочный дизельный генератор Energo ED 6.5/400-W220DC-YE</a></h4>
-        <div class="meta">5,2 кВт · Yanmar (Япония) · Тип запуска: электростарт</div>
-        <div class="price">327 930 ₽</div>
-        <div class="acts-row"><a class="order" href="p/42/42cd11919e.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/8b/8bcc140159.html"><img src="images/v2/5872d9797dd51bf7.jpg" alt="Сварочный дизельный генератор Energo ED 6.5/400-W220R" loading="lazy"></a></div>
-        <h4><a href="p/8b/8bcc140159.html">Сварочный дизельный генератор Energo ED 6.5/400-W220R</a></h4>
-        <div class="meta">5,2 кВт · Subaru (Япония) · Тип запуска: ручной</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/8b/8bcc140159.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/92/9295bff0ca.html"><img src="images/v2/687fc42e4f908676.jpg" alt="Сварочный дизельный генератор Energo ED 6.5/400-W220RE" loading="lazy"></a></div>
-        <h4><a href="p/92/9295bff0ca.html">Сварочный дизельный генератор Energo ED 6.5/400-W220RE</a></h4>
-        <div class="meta">5,2 кВт · Subaru (Япония) · Тип запуска: электростарт</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/92/9295bff0ca.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/ff/ffc634cdd3.html"><img src="images/v2/5fc51d29f0551704.jpg" alt="Сварочный дизельный генератор Mosa TS 250 KD/EL" loading="lazy"></a></div>
-        <h4><a href="p/ff/ffc634cdd3.html">Сварочный дизельный генератор Mosa TS 250 KD/EL</a></h4>
-        <div class="meta">5,2 кВт · Ruggerini (Италия) · Тип запуска: электростарт</div>
-        <div class="price">1 346 920 ₽</div>
-        <div class="acts-row"><a class="order" href="p/ff/ffc634cdd3.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/75/75c3113434.html"><img src="images/v2/6eaedaffec4b3afd.jpg" alt="Сварочный дизельный генератор Вепрь АСПДВ 220-6,5/3,5-Т400/230 ВЛ-С" loading="lazy"></a></div>
-        <h4><a href="p/75/75c3113434.html">Сварочный дизельный генератор Вепрь АСПДВ 220-6,5/3,5-Т400/230 ВЛ-С</a></h4>
-        <div class="meta">5,2 кВт · Lombardini (Италия) · Тип запуска: электростарт</div>
-        <div class="price">351 614 ₽</div>
-        <div class="acts-row"><a class="order" href="p/75/75c3113434.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/88/88d1c1fe91.html"><img src="images/v2/246abdcafcaf30ab.jpg" alt="Сварочный бензиновый генератор EUROPOWER EP 200 Х1 AC" loading="lazy"></a></div>
-        <h4><a href="p/88/88d1c1fe91.html">Сварочный бензиновый генератор EUROPOWER EP 200 Х1 AC</a></h4>
-        <div class="meta">5,4 кВт · Honda (Япония) · Тип запуска: ручной</div>
-        <div class="price">289 990 ₽</div>
-        <div class="acts-row"><a class="order" href="p/88/88d1c1fe91.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/d7/d716357d1d.html"><img src="images/v2/c0bd159783f76fb8.jpg" alt="Сварочный дизельный генератор EUROPOWER EP 200 DX1 AC" loading="lazy"></a></div>
-        <h4><a href="p/d7/d716357d1d.html">Сварочный дизельный генератор EUROPOWER EP 200 DX1 AC</a></h4>
-        <div class="meta">5,4 кВт · Hatz (Германия) · Тип запуска: ручной</div>
-        <div class="price">579 990 ₽</div>
-        <div class="acts-row"><a class="order" href="p/d7/d716357d1d.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/4b/4be7e0e705.html"><img src="images/v2/b9d3c72053bb5834.jpg" alt="Сварочный бензиновый генератор Амперос LTW200AR" loading="lazy"></a></div>
-        <h4><a href="p/4b/4be7e0e705.html">Сварочный бензиновый генератор Амперос LTW200AR</a></h4>
-        <div class="meta">5,5 кВт · Leega · Тип запуска: ручной</div>
-        <div class="price">60 000 ₽</div>
-        <div class="acts-row"><a class="order" href="p/4b/4be7e0e705.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/e6/e6ff1ff17f.html"><img src="images/v2/17d405db61830982.jpg" alt="Сварочный дизельный генератор Genmac CLICKFLASH RG181KO" loading="lazy"></a></div>
-        <h4><a href="p/e6/e6ff1ff17f.html">Сварочный дизельный генератор Genmac CLICKFLASH RG181KO</a></h4>
-        <div class="meta">5,5 кВт · Kohler (Франция) · Тип запуска: ручной</div>
-        <div class="price">254 800 ₽</div>
-        <div class="acts-row"><a class="order" href="p/e6/e6ff1ff17f.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/11/1183a7367d.html"><img src="images/v2/3e5986059a883f44.jpg" alt="Сварочный дизельный генератор Вепрь АСПДT 200-6/230 ВЛ-С" loading="lazy"></a></div>
-        <h4><a href="p/11/1183a7367d.html">Сварочный дизельный генератор Вепрь АСПДT 200-6/230 ВЛ-С</a></h4>
-        <div class="meta">5,5 кВт · Lombardini (Италия) · Тип запуска: электростарт</div>
-        <div class="price">316 148 ₽</div>
-        <div class="acts-row"><a class="order" href="p/11/1183a7367d.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/0f/0f0fbe8090.html"><img src="images/v2/056e21ebdf70422e.jpg" alt="Сварочный дизельный генератор Вепрь АСПДТ 200-6/230 ВЛ-С" loading="lazy"></a></div>
-        <h4><a href="p/0f/0f0fbe8090.html">Сварочный дизельный генератор Вепрь АСПДТ 200-6/230 ВЛ-С</a></h4>
-        <div class="meta">5,5 кВт · Lombardini (Италия) · Тип запуска: электростарт</div>
-        <div class="price">316 148 ₽</div>
-        <div class="acts-row"><a class="order" href="p/0f/0f0fbe8090.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/70/706d60c247.html"><img src="images/v2/e704a7ee86297dcc.jpg" alt="Сварочный дизельный генератор ТСС DGW 6.0/200D-R" loading="lazy"></a></div>
-        <h4><a href="p/70/706d60c247.html">Сварочный дизельный генератор ТСС DGW 6.0/200D-R</a></h4>
-        <div class="meta">5,5 кВт · TSS (Россия) · Тип запуска: ручной</div>
-        <div class="price">156 211 ₽</div>
-        <div class="acts-row"><a class="order" href="p/70/706d60c247.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/1a/1abb9c2046.html"><img src="images/v2/840d14802213629e.jpg" alt="Сварочный дизельный генератор ТСС DGW 6.0/200ED-R" loading="lazy"></a></div>
-        <h4><a href="p/1a/1abb9c2046.html">Сварочный дизельный генератор ТСС DGW 6.0/200ED-R</a></h4>
-        <div class="meta">5,5 кВт · TSS (Россия) · Тип запуска: электростарт</div>
-        <div class="price">161 402 ₽</div>
-        <div class="acts-row"><a class="order" href="p/1a/1abb9c2046.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/c9/c99faa1536.html"><img src="images/v2/9bc0ed885772cd8e.jpg" alt="Сварочный дизельный генератор ТСС DGW 6.0/200ED-R3" loading="lazy"></a></div>
-        <h4><a href="p/c9/c99faa1536.html">Сварочный дизельный генератор ТСС DGW 6.0/200ED-R3</a></h4>
-        <div class="meta">5,5 кВт · TSS (Россия) · Тип запуска: электростарт</div>
-        <div class="price">149 000 ₽</div>
-        <div class="acts-row"><a class="order" href="p/c9/c99faa1536.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/d4/d4c5e98fc9.html"><img src="images/v2/b242164bfba7da5b.jpg" alt="Сварочный бензиновый генератор Fubag WHS 210 DDC" loading="lazy"></a></div>
-        <h4><a href="p/d4/d4c5e98fc9.html">Сварочный бензиновый генератор Fubag WHS 210 DDC</a></h4>
-        <div class="meta">5,6 кВт · Honda · Тип запуска: ручной</div>
-        <div class="price">246 540 ₽</div>
-        <div class="acts-row"><a class="order" href="p/d4/d4c5e98fc9.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/66/66d2161145.html"><img src="images/v2/48636f51c362546b.jpg" alt="Сварочный дизельный генератор Mosa TS 2x280 EVO MULTI4 в кожухе" loading="lazy"></a></div>
-        <h4><a href="p/66/66d2161145.html">Сварочный дизельный генератор Mosa TS 2x280 EVO MULTI4 в кожухе</a></h4>
-        <div class="meta">5,6 кВт · Kubota (Япония) · Тип запуска: электростарт</div>
-        <div class="price">3 470 975 ₽</div>
-        <div class="acts-row"><a class="order" href="p/66/66d2161145.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/35/35691e7f36.html"><img src="images/v2/70d0cd8b2e79d496.jpg" alt="Сварочный бензиновый генератор Genmac CLICKFLASH G221HO" loading="lazy"></a></div>
-        <h4><a href="p/35/35691e7f36.html">Сварочный бензиновый генератор Genmac CLICKFLASH G221HO</a></h4>
-        <div class="meta">5,7 кВт · Honda (Япония) · Тип запуска: ручной</div>
-        <div class="price">195 020 ₽</div>
-        <div class="acts-row"><a class="order" href="p/35/35691e7f36.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/52/52495a3661.html"><img src="images/v2/c2516adc18cb5333.jpg" alt="Сварочный бензиновый генератор KOHLER-SDMO WELDARC 220 T C" loading="lazy"></a></div>
-        <h4><a href="p/52/52495a3661.html">Сварочный бензиновый генератор KOHLER-SDMO WELDARC 220 T C</a></h4>
-        <div class="meta">5,7 кВт · Kohler (Франция) · Тип запуска: ручной</div>
-        <div class="price">209 695 ₽</div>
-        <div class="acts-row"><a class="order" href="p/52/52495a3661.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/2c/2cace09e09.html"><img src="images/v2/bd15eaa060894943.jpg" alt="Сварочный бензиновый генератор KOHLER-SDMO WELDARC VX 220/7,5 C5" loading="lazy"></a></div>
-        <h4><a href="p/2c/2cace09e09.html">Сварочный бензиновый генератор KOHLER-SDMO WELDARC VX 220/7,5 C5</a></h4>
-        <div class="meta">5,7 кВт · Honda (Япония) · Тип запуска: ручной</div>
-        <div class="price">243 185 ₽</div>
-        <div class="acts-row"><a class="order" href="p/2c/2cace09e09.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/d3/d39610333e.html"><img src="images/v2/987d0a42ee3ccc73.jpg" alt="Сварочный бензиновый генератор Geko 6410 EDW-A/HHBA" loading="lazy"></a></div>
-        <h4><a href="p/d3/d39610333e.html">Сварочный бензиновый генератор Geko 6410 EDW-A/HHBA</a></h4>
-        <div class="meta">5,9 кВт · Honda (Япония) · Тип запуска: ручной</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/d3/d39610333e.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/45/4572396843.html"><img src="images/v2/987d0a42ee3ccc73.jpg" alt="Сварочный дизельный генератор Geko 6410 EDW-A/ZEDA" loading="lazy"></a></div>
-        <h4><a href="p/45/4572396843.html">Сварочный дизельный генератор Geko 6410 EDW-A/ZEDA</a></h4>
-        <div class="meta">5,9 кВт · Hatz (Германия) · Тип запуска: электростарт</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/45/4572396843.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/6f/6f775b9ae8.html"><img src="images/v2/1e1ba85ac85d8d90.jpg" alt="Сварочный бензиновый генератор Fubag WS 230 DC ES" loading="lazy"></a></div>
-        <h4><a href="p/6f/6f775b9ae8.html">Сварочный бензиновый генератор Fubag WS 230 DC ES</a></h4>
-        <div class="meta">6 кВт · Fubag · Тип запуска: электростарт</div>
-        <div class="price">146 750 ₽</div>
-        <div class="acts-row"><a class="order" href="p/6f/6f775b9ae8.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/99/996aaf002e.html"><img src="images/v2/3e5986059a883f44.jpg" alt="Сварочный бензиновый генератор Вепрь АСПБТ 200-6/230 ВХ" loading="lazy"></a></div>
-        <h4><a href="p/99/996aaf002e.html">Сварочный бензиновый генератор Вепрь АСПБТ 200-6/230 ВХ</a></h4>
-        <div class="meta">6 кВт · Honda (Япония) · Тип запуска: ручной</div>
-        <div class="price">149 058 ₽</div>
-        <div class="acts-row"><a class="order" href="p/99/996aaf002e.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/9a/9a2472ef5c.html"><img src="images/v2/0ddab57a83705a81.jpg" alt="Сварочный бензиновый генератор ТСС GGW 6.0/200E" loading="lazy"></a></div>
-        <h4><a href="p/9a/9a2472ef5c.html">Сварочный бензиновый генератор ТСС GGW 6.0/200E</a></h4>
-        <div class="meta">6 кВт · Senci · Тип запуска: электростарт</div>
-        <div class="price">190 077 ₽</div>
-        <div class="acts-row"><a class="order" href="p/9a/9a2472ef5c.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/d8/d81ffcbf2f.html"><img src="images/v2/574d9866ad9f11fc.jpg" alt="Сварочный бензиновый генератор ТСС GGW 6.0/250D-R" loading="lazy"></a></div>
-        <h4><a href="p/d8/d81ffcbf2f.html">Сварочный бензиновый генератор ТСС GGW 6.0/250D-R</a></h4>
-        <div class="meta">6 кВт · TSS (Россия) · Тип запуска: ручной</div>
-        <div class="price">165 096 ₽</div>
-        <div class="acts-row"><a class="order" href="p/d8/d81ffcbf2f.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/92/92b7846d78.html"><img src="images/v2/c8ecbb99c8112077.jpg" alt="Сварочный бензиновый генератор ТСС GGW 6.0/250ED-R" loading="lazy"></a></div>
-        <h4><a href="p/92/92b7846d78.html">Сварочный бензиновый генератор ТСС GGW 6.0/250ED-R</a></h4>
-        <div class="meta">6 кВт · TSS (Россия) · Тип запуска: электростарт</div>
-        <div class="price">164 399 ₽</div>
-        <div class="acts-row"><a class="order" href="p/92/92b7846d78.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/a8/a87cf4c978.html"><img src="images/v2/fd7ef86cfd105e83.jpg" alt="Сварочный бензиновый генератор ТСС GGW 6.0/250ED-R3" loading="lazy"></a></div>
-        <h4><a href="p/a8/a87cf4c978.html">Сварочный бензиновый генератор ТСС GGW 6.0/250ED-R3</a></h4>
-        <div class="meta">6 кВт · TSS (Россия) · Тип запуска: электростарт</div>
-        <div class="price">170 000 ₽</div>
-        <div class="acts-row"><a class="order" href="p/a8/a87cf4c978.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/2a/2a59b42e8d.html"><img src="images/v2/987d0a42ee3ccc73.jpg" alt="Сварочный бензиновый генератор Geko 6400 EDW-S/HEBA" loading="lazy"></a></div>
-        <h4><a href="p/2a/2a59b42e8d.html">Сварочный бензиновый генератор Geko 6400 EDW-S/HEBA</a></h4>
-        <div class="meta">6,2 кВт · Honda (Япония) · Тип запуска: электростарт</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/2a/2a59b42e8d.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/8d/8d66e103b1.html"><img src="images/v2/987d0a42ee3ccc73.jpg" alt="Сварочный бензиновый генератор Geko 6400 EDW-S/HHBA" loading="lazy"></a></div>
-        <h4><a href="p/8d/8d66e103b1.html">Сварочный бензиновый генератор Geko 6400 EDW-S/HHBA</a></h4>
-        <div class="meta">6,2 кВт · Honda (Япония) · Тип запуска: ручной</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/8d/8d66e103b1.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/53/53df71f358.html"><img src="images/v2/cbf4b1ec3c167575.jpg" alt="Сварочный дизельный генератор EUROPOWER EP 200 DX1E AC" loading="lazy"></a></div>
-        <h4><a href="p/53/53df71f358.html">Сварочный дизельный генератор EUROPOWER EP 200 DX1E AC</a></h4>
-        <div class="meta">6,2 кВт · Hatz (Германия) · Тип запуска: электростарт</div>
-        <div class="price">699 990 ₽</div>
-        <div class="acts-row"><a class="order" href="p/53/53df71f358.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/44/4469731561.html"><img src="images/v2/9aea33bb29b7003c.jpg" alt="Сварочный дизельный генератор EUROPOWER EP 200 DX2 DC" loading="lazy"></a></div>
-        <h4><a href="p/44/4469731561.html">Сварочный дизельный генератор EUROPOWER EP 200 DX2 DC</a></h4>
-        <div class="meta">6,2 кВт · Hatz (Германия) · Тип запуска: ручной</div>
-        <div class="price">599 990 ₽</div>
-        <div class="acts-row"><a class="order" href="p/44/4469731561.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/86/866cfd6ff2.html"><img src="images/v2/4b3a92c0a96c38be.jpg" alt="Сварочный дизельный генератор EUROPOWER EP 200 DX2E DC" loading="lazy"></a></div>
-        <h4><a href="p/86/866cfd6ff2.html">Сварочный дизельный генератор EUROPOWER EP 200 DX2E DC</a></h4>
-        <div class="meta">6,2 кВт · Hatz (Германия) · Тип запуска: электростарт</div>
-        <div class="price">719 990 ₽</div>
-        <div class="acts-row"><a class="order" href="p/86/866cfd6ff2.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/dd/ddfded9bdb.html"><img src="images/v2/4a6be1fca2d3a4aa.jpg" alt="Сварочный дизельный генератор EUROPOWER EP 220 DX" loading="lazy"></a></div>
-        <h4><a href="p/dd/ddfded9bdb.html">Сварочный дизельный генератор EUROPOWER EP 220 DX</a></h4>
-        <div class="meta">6,2 кВт · Hatz (Германия) · Тип запуска: ручной</div>
-        <div class="price">609 990 ₽</div>
-        <div class="acts-row"><a class="order" href="p/dd/ddfded9bdb.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/5d/5dd85bc97c.html"><img src="images/v2/cb13fcbbf112588f.jpg" alt="Сварочный дизельный генератор EUROPOWER EP 220 DXE" loading="lazy"></a></div>
-        <h4><a href="p/5d/5dd85bc97c.html">Сварочный дизельный генератор EUROPOWER EP 220 DXE</a></h4>
-        <div class="meta">6,2 кВт · Hatz (Германия) · Тип запуска: электростарт</div>
-        <div class="price">729 990 ₽</div>
-        <div class="acts-row"><a class="order" href="p/5d/5dd85bc97c.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
       <div class="item">
         <div class="thumb"><a href="p/2f/2f3ade1ef7.html"><img src="images/v2/7292ae02b1c9d20c.jpg" alt="Сварочный бензиновый генератор EUROPOWER EP 250 ХЕ DC" loading="lazy"></a></div>
         <h4><a href="p/2f/2f3ade1ef7.html">Сварочный бензиновый генератор EUROPOWER EP 250 ХЕ DC</a></h4>
@@ -1006,20 +631,283 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
         <div class="acts-row"><a class="order" href="p/2f/2f3ade1ef7.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/fc/fc2b55c132.html"><img src="images/v2/f1c3b8fbd87443ba.jpg" alt="Сварочный бензиновый генератор EUROPOWER EP 300 ХЕ DC" loading="lazy"></a></div>
-        <h4><a href="p/fc/fc2b55c132.html">Сварочный бензиновый генератор EUROPOWER EP 300 ХЕ DC</a></h4>
-        <div class="meta">6,4 кВт · Honda (Япония) · Тип запуска: электростарт</div>
-        <div class="price">899 990 ₽</div>
-        <div class="acts-row"><a class="order" href="p/fc/fc2b55c132.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/e7/e75b24c9c8.html"><img src="images/v2/9264212f78f155a9.jpg" alt="Сварочный бензиновый генератор Genmac CLICKFLASH RG201HO" loading="lazy"></a></div>
+        <h4><a href="p/e7/e75b24c9c8.html">Сварочный бензиновый генератор Genmac CLICKFLASH RG201HO</a></h4>
+        <div class="meta">6,4 кВт · Honda (Япония) · Тип запуска: ручной</div>
+        <div class="price">167 000 ₽</div>
+        <div class="acts-row"><a class="order" href="p/e7/e75b24c9c8.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/09/09b4303cfc.html"><img src="images/v2/1e9816d11349f582.jpg" alt="Сварочный бензиновый генератор Genmac COMBIFLASH RG201HO" loading="lazy"></a></div>
+        <h4><a href="p/09/09b4303cfc.html">Сварочный бензиновый генератор Genmac COMBIFLASH RG201HO</a></h4>
+        <div class="meta">6,4 кВт · Honda (Япония) · Тип запуска: ручной</div>
+        <div class="price">179 013 ₽</div>
+        <div class="acts-row"><a class="order" href="p/09/09b4303cfc.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/ea/eaf5890a66.html"><img src="images/v2/3e5986059a883f44.jpg" alt="Сварочный дизельный генератор Вепрь АСПДВ 250-8/3-Т400/230 ВЛ-БС" loading="lazy"></a></div>
+        <h4><a href="p/ea/eaf5890a66.html">Сварочный дизельный генератор Вепрь АСПДВ 250-8/3-Т400/230 ВЛ-БС</a></h4>
+        <div class="meta">6,4 кВт · Lombardini (Италия) · Тип запуска: электростарт</div>
+        <div class="price">593 018 ₽</div>
+        <div class="acts-row"><a class="order" href="p/ea/eaf5890a66.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/7e/7e45d32db6.html"><img src="images/v2/6c149da697ac6d68.jpg" alt="Сварочный дизельный генератор CTG WD230TE" loading="lazy"></a></div>
+        <h4><a href="p/7e/7e45d32db6.html">Сварочный дизельный генератор CTG WD230TE</a></h4>
+        <div class="meta">6,5 кВт · Lifan · Тип запуска: электростарт</div>
+        <div class="price">151 686 ₽</div>
+        <div class="acts-row"><a class="order" href="p/7e/7e45d32db6.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/03/0384e4d3e7.html"><img src="images/v2/4bef7ffa4f20d97e.jpg" alt="Сварочный дизельный генератор EUROPOWER EP 180 DX2 DC" loading="lazy"></a></div>
+        <h4><a href="p/03/0384e4d3e7.html">Сварочный дизельный генератор EUROPOWER EP 180 DX2 DC</a></h4>
+        <div class="meta">6,5 кВт · YANMAR (Япония) · Тип запуска: ручной</div>
+        <div class="price">449 990 ₽</div>
+        <div class="acts-row"><a class="order" href="p/03/0384e4d3e7.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/1a/1a935d182e.html"><img src="images/v2/6055b719784741fe.jpg" alt="Сварочный дизельный генератор EUROPOWER EP 180 DXE" loading="lazy"></a></div>
+        <h4><a href="p/1a/1a935d182e.html">Сварочный дизельный генератор EUROPOWER EP 180 DXE</a></h4>
+        <div class="meta">6,5 кВт · YANMAR (Япония) · Тип запуска: электростарт</div>
+        <div class="price">529 990 ₽</div>
+        <div class="acts-row"><a class="order" href="p/1a/1a935d182e.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/c4/c45a38b2a4.html"><img src="images/v2/c53d117250850f08.jpg" alt="Сварочный дизельный генератор ТСС DGW 7.0/250ED-R" loading="lazy"></a></div>
+        <h4><a href="p/c4/c45a38b2a4.html">Сварочный дизельный генератор ТСС DGW 7.0/250ED-R</a></h4>
+        <div class="meta">6,5 кВт · TSS (Россия) · Тип запуска: электростарт</div>
+        <div class="price">180 000 ₽</div>
+        <div class="acts-row"><a class="order" href="p/c4/c45a38b2a4.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/65/651fdda058.html"><img src="images/v2/5c876d87e8a18288.jpg" alt="Сварочный дизельный генератор ТСС DGW 7.0/250EDS-R" loading="lazy"></a></div>
+        <h4><a href="p/65/651fdda058.html">Сварочный дизельный генератор ТСС DGW 7.0/250EDS-R</a></h4>
+        <div class="meta">6,5 кВт · TSS (Россия) · Тип запуска: электростарт</div>
+        <div class="price">200 000 ₽</div>
+        <div class="acts-row"><a class="order" href="p/65/651fdda058.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/27/27207f95e1.html"><img src="images/v2/dabfcbab2fce1cb7.jpg" alt="Сварочный бензиновый генератор Energo EB 10/400-W300RE" loading="lazy"></a></div>
+        <h4><a href="p/27/27207f95e1.html">Сварочный бензиновый генератор Energo EB 10/400-W300RE</a></h4>
+        <div class="meta">6,8 кВт · Subaru (Япония) · Тип запуска: электростарт</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/27/27207f95e1.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/89/89affa1dfc.html"><img src="images/v2/03fc2388afd6159c.jpg" alt="Сварочный бензиновый генератор Energo EB 7.0/230-W200AC-YE" loading="lazy"></a></div>
+        <h4><a href="p/89/89affa1dfc.html">Сварочный бензиновый генератор Energo EB 7.0/230-W200AC-YE</a></h4>
+        <div class="meta">7 кВт · Yamaha (Япония) · Тип запуска: электростарт</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/89/89affa1dfc.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/4c/4cf4520b21.html"><img src="images/v2/04efc6b69c211999.jpg" alt="Сварочный бензиновый генератор Energo EB 7.0/230-W220AC-HE" loading="lazy"></a></div>
+        <h4><a href="p/4c/4cf4520b21.html">Сварочный бензиновый генератор Energo EB 7.0/230-W220AC-HE</a></h4>
+        <div class="meta">7 кВт · Honda (Япония) · Тип запуска: электростарт</div>
+        <div class="price">204 277 ₽</div>
+        <div class="acts-row"><a class="order" href="p/4c/4cf4520b21.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/ea/eabe75b227.html"><img src="images/v2/687fc42e4f908676.jpg" alt="Сварочный бензиновый генератор Energo EB 7.0/230-W220AC-RE" loading="lazy"></a></div>
+        <h4><a href="p/ea/eabe75b227.html">Сварочный бензиновый генератор Energo EB 7.0/230-W220AC-RE</a></h4>
+        <div class="meta">7 кВт · Subaru (Япония) · Тип запуска: электростарт</div>
+        <div class="price">204 277 ₽</div>
+        <div class="acts-row"><a class="order" href="p/ea/eabe75b227.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/b9/b9864bea38.html"><img src="images/v2/2bd67968dd998111.jpg" alt="Сварочный бензиновый генератор Energo EB 7.0/230-W220АC-Y" loading="lazy"></a></div>
+        <h4><a href="p/b9/b9864bea38.html">Сварочный бензиновый генератор Energo EB 7.0/230-W220АC-Y</a></h4>
+        <div class="meta">7 кВт · Yamaha (Япония) · Тип запуска: ручной</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/b9/b9864bea38.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/b1/b171daba93.html"><img src="images/v2/3ef8d461f8c252d1.jpg" alt="Сварочный бензиновый генератор Fubag WS 230 DDC ES" loading="lazy"></a></div>
+        <h4><a href="p/b1/b171daba93.html">Сварочный бензиновый генератор Fubag WS 230 DDC ES</a></h4>
+        <div class="meta">7 кВт · Fubag · Тип запуска: электростарт</div>
+        <div class="price">153 130 ₽</div>
+        <div class="acts-row"><a class="order" href="p/b1/b171daba93.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/57/57f6105f4e.html"><img src="images/v2/69f9212a99d68a3f.jpg" alt="Сварочный бензиновый генератор KOHLER-SDMO WELDARC 300 TE XL C5" loading="lazy"></a></div>
+        <h4><a href="p/57/57f6105f4e.html">Сварочный бензиновый генератор KOHLER-SDMO WELDARC 300 TE XL C5</a></h4>
+        <div class="meta">7 кВт · Kohler (Франция) · Тип запуска: электростарт</div>
+        <div class="price">494 020 ₽</div>
+        <div class="acts-row"><a class="order" href="p/57/57f6105f4e.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/fb/fbe8213698.html"><img src="images/v2/0aae8319317df1d4.jpg" alt="Сварочный дизельный генератор Energo ED 7.0/230-W200AC-Y" loading="lazy"></a></div>
+        <h4><a href="p/fb/fbe8213698.html">Сварочный дизельный генератор Energo ED 7.0/230-W200AC-Y</a></h4>
+        <div class="meta">7 кВт · Yanmar (Япония) · Тип запуска: ручной</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/fb/fbe8213698.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/98/985c433ecc.html"><img src="images/v2/7b0627007c96e100.jpg" alt="Сварочный дизельный генератор Energo ED 7.0/230-W220AC-Y" loading="lazy"></a></div>
+        <h4><a href="p/98/985c433ecc.html">Сварочный дизельный генератор Energo ED 7.0/230-W220AC-Y</a></h4>
+        <div class="meta">7 кВт · Yanmar (Япония) · Тип запуска: ручной</div>
+        <div class="price">325 125 ₽</div>
+        <div class="acts-row"><a class="order" href="p/98/985c433ecc.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/c1/c15464b0a8.html"><img src="images/v2/0aa478cb407d2209.jpg" alt="Сварочный дизельный генератор Energo ED 7.0/230-W220R" loading="lazy"></a></div>
+        <h4><a href="p/c1/c15464b0a8.html">Сварочный дизельный генератор Energo ED 7.0/230-W220R</a></h4>
+        <div class="meta">7 кВт · Subaru (Япония) · Тип запуска: ручной</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/c1/c15464b0a8.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/82/8260d03a38.html"><img src="images/v2/01e3ab44dbed4194.jpg" alt="Сварочный дизельный генератор Genmac COMBIFLASH G250KEO" loading="lazy"></a></div>
+        <h4><a href="p/82/8260d03a38.html">Сварочный дизельный генератор Genmac COMBIFLASH G250KEO</a></h4>
+        <div class="meta">7 кВт · Kohler (Франция) · Тип запуска: ручной</div>
+        <div class="price">538 000 ₽</div>
+        <div class="acts-row"><a class="order" href="p/82/8260d03a38.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/ef/efcc129ac8.html"><img src="images/v2/07fa000e52329484.jpg" alt="Сварочный дизельный генератор Denyo DLW-300LS в кожухе" loading="lazy"></a></div>
+        <h4><a href="p/ef/efcc129ac8.html">Сварочный дизельный генератор Denyo DLW-300LS в кожухе</a></h4>
+        <div class="meta">7,9 кВт · Yanmar (Япония) · Тип запуска: электростарт</div>
+        <div class="price">1 720 000 ₽</div>
+        <div class="acts-row"><a class="order" href="p/ef/efcc129ac8.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/81/81994396b9.html"><img src="images/v2/508b6d499d20bc17.jpg" alt="Сварочный бензиновый генератор EUROPOWER EP 400 ХЕ DC" loading="lazy"></a></div>
+        <h4><a href="p/81/81994396b9.html">Сварочный бензиновый генератор EUROPOWER EP 400 ХЕ DC</a></h4>
+        <div class="meta">8 кВт · Briggs&amp;Stratton (США) · Тип запуска: электростарт</div>
+        <div class="price">1 199 990 ₽</div>
+        <div class="acts-row"><a class="order" href="p/81/81994396b9.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/6c/6c92cc0627.html"><img src="images/v2/349ca1ecbcac4566.jpg" alt="Сварочный дизельный генератор Gesan DS 300 L" loading="lazy"></a></div>
+        <h4><a href="p/6c/6c92cc0627.html">Сварочный дизельный генератор Gesan DS 300 L</a></h4>
+        <div class="meta">8 кВт · Lombardini (Италия) · Тип запуска: электростарт</div>
+        <div class="price">510 906 ₽</div>
+        <div class="acts-row"><a class="order" href="p/6c/6c92cc0627.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/ac/ac800e37ee.html"><img src="images/v2/0b09351eb8fc8423.jpg" alt="Сварочный дизельный генератор Mosa TS 300 KSX/EL в кожухе" loading="lazy"></a></div>
+        <h4><a href="p/ac/ac800e37ee.html">Сварочный дизельный генератор Mosa TS 300 KSX/EL в кожухе</a></h4>
+        <div class="meta">8 кВт · Ruggerini (Италия) · Тип запуска: электростарт</div>
+        <div class="price">1 900 370 ₽</div>
+        <div class="acts-row"><a class="order" href="p/ac/ac800e37ee.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/05/0553c2c076.html"><img src="images/v2/625babead29bda9f.jpg" alt="Сварочный дизельный генератор Вепрь АСПДВ 350-10/4-Т400/230 ВЛ-БС" loading="lazy"></a></div>
+        <h4><a href="p/05/0553c2c076.html">Сварочный дизельный генератор Вепрь АСПДВ 350-10/4-Т400/230 ВЛ-БС</a></h4>
+        <div class="meta">8 кВт · Lombardini (Италия) · Тип запуска: электростарт</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/05/0553c2c076.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/c8/c86a9e6800.html"><img src="images/v2/3e5986059a883f44.jpg" alt="Сварочный дизельный генератор Вепрь АСПДВ 400-10/4-Т400/230 РЛ4 в кожухе" loading="lazy"></a></div>
+        <h4><a href="p/c8/c86a9e6800.html">Сварочный дизельный генератор Вепрь АСПДВ 400-10/4-Т400/230 РЛ4 в кожухе</a></h4>
+        <div class="meta">8 кВт · Lombardini (Италия) · Тип запуска: электростарт</div>
+        <div class="price">951 404 ₽</div>
+        <div class="acts-row"><a class="order" href="p/c8/c86a9e6800.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/f7/f7806c939c.html"><img src="images/v2/c2885d058b3e55f7.jpg" alt="Сварочный дизельный генератор Mosa TS 350 YSX-BC в кожухе" loading="lazy"></a></div>
+        <h4><a href="p/f7/f7806c939c.html">Сварочный дизельный генератор Mosa TS 350 YSX-BC в кожухе</a></h4>
+        <div class="meta">9,6 кВт · Yanmar (Япония) · Тип запуска: электростарт</div>
+        <div class="price">1 928 420 ₽</div>
+        <div class="acts-row"><a class="order" href="p/f7/f7806c939c.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/4b/4baaf6c9d0.html"><img src="images/v2/8861365c0c9eccc1.jpg" alt="Сварочный дизельный генератор Shindaiwa DGW 400 DMK в кожухе" loading="lazy"></a></div>
+        <h4><a href="p/4b/4baaf6c9d0.html">Сварочный дизельный генератор Shindaiwa DGW 400 DMK в кожухе</a></h4>
+        <div class="meta">9,6 кВт · Kubota (Япония) · Тип запуска: электростарт</div>
+        <div class="price">1 715 500 ₽</div>
+        <div class="acts-row"><a class="order" href="p/4b/4baaf6c9d0.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/70/705f82a516.html"><img src="images/v2/cf4e348c26004db5.jpg" alt="Сварочный дизельный генератор EUROPOWER EPS 230 DXE DC в кожухе" loading="lazy"></a></div>
+        <h4><a href="p/70/705f82a516.html">Сварочный дизельный генератор EUROPOWER EPS 230 DXE DC в кожухе</a></h4>
+        <div class="meta">10,3 кВт · Kubota (Япония) · Тип запуска: электростарт</div>
+        <div class="price">1 599 990 ₽</div>
+        <div class="acts-row"><a class="order" href="p/70/705f82a516.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/9b/9bf7b4e30e.html"><img src="images/v2/2ad2af9ef2c59cd2.jpg" alt="Сварочный дизельный генератор Mosa TS 400 KSX/EL в кожухе" loading="lazy"></a></div>
+        <h4><a href="p/9b/9bf7b4e30e.html">Сварочный дизельный генератор Mosa TS 400 KSX/EL в кожухе</a></h4>
+        <div class="meta">10,4 кВт · Lombardini (Италия) · Тип запуска: электростарт</div>
+        <div class="price">1 858 025 ₽</div>
+        <div class="acts-row"><a class="order" href="p/9b/9bf7b4e30e.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/22/223736ac25.html"><img src="images/v2/7788092084650576.jpg" alt="Сварочный дизельный генератор ТСС DWG-300 в кожухе" loading="lazy"></a></div>
+        <h4><a href="p/22/223736ac25.html">Сварочный дизельный генератор ТСС DWG-300 в кожухе</a></h4>
+        <div class="meta">11,2 кВт · Koop · Тип запуска: электростарт</div>
+        <div class="price">888 000 ₽</div>
+        <div class="acts-row"><a class="order" href="p/22/223736ac25.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/c1/c13d163cfd.html"><img src="images/v2/d05ecd52b09b1111.jpg" alt="Сварочный дизельный генератор Denyo DLW-400LSW в кожухе" loading="lazy"></a></div>
+        <h4><a href="p/c1/c13d163cfd.html">Сварочный дизельный генератор Denyo DLW-400LSW в кожухе</a></h4>
+        <div class="meta">12 кВт · Kubota (Япония) · Тип запуска: электростарт</div>
+        <div class="price">2 290 000 ₽</div>
+        <div class="acts-row"><a class="order" href="p/c1/c13d163cfd.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/53/5330b830ae.html"><img src="images/v2/dbce201e24380aa1.jpg" alt="Сварочный дизельный генератор TWS TWS480A в кожухе" loading="lazy"></a></div>
+        <h4><a href="p/53/5330b830ae.html">Сварочный дизельный генератор TWS TWS480A в кожухе</a></h4>
+        <div class="meta">12 кВт · Kubota (Япония) · Тип запуска: электростарт</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/53/5330b830ae.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/12/12ac31977e.html"><img src="images/v2/f0407c1f585833ea.jpg" alt="Сварочный дизельный генератор Mosa TS 400 PS-BC в кожухе" loading="lazy"></a></div>
+        <h4><a href="p/12/12ac31977e.html">Сварочный дизельный генератор Mosa TS 400 PS-BC в кожухе</a></h4>
+        <div class="meta">12,8 кВт · Perkins (Великобритания) · Тип запуска: электростарт</div>
+        <div class="price">2 620 780 ₽</div>
+        <div class="acts-row"><a class="order" href="p/12/12ac31977e.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/98/984df86217.html"><img src="images/v2/9afe86150f38a2d0.jpg" alt="Сварочный дизельный генератор EUROPOWER EPS 300 DXE DC в кожухе" loading="lazy"></a></div>
+        <h4><a href="p/98/984df86217.html">Сварочный дизельный генератор EUROPOWER EPS 300 DXE DC в кожухе</a></h4>
+        <div class="meta">16,4 кВт · Kubota (Япония) · Тип запуска: электростарт</div>
+        <div class="price">1 999 990 ₽</div>
+        <div class="acts-row"><a class="order" href="p/98/984df86217.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/58/581657d5d8.html"><img src="images/v2/24ed509188ab7667.jpg" alt="Сварочный дизельный генератор Mosa TS 400 YS в кожухе" loading="lazy"></a></div>
+        <h4><a href="p/58/581657d5d8.html">Сварочный дизельный генератор Mosa TS 400 YS в кожухе</a></h4>
+        <div class="meta">18 кВт · Yanmar (Япония) · Тип запуска: электростарт</div>
+        <div class="price">2 437 000 ₽</div>
+        <div class="acts-row"><a class="order" href="p/58/581657d5d8.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/b8/b850ac703d.html"><img src="images/v2/dbce201e24380aa1.jpg" alt="Сварочный дизельный генератор TWS TWS500A в кожухе" loading="lazy"></a></div>
+        <h4><a href="p/b8/b850ac703d.html">Сварочный дизельный генератор TWS TWS500A в кожухе</a></h4>
+        <div class="meta">20 кВт · Kubota (Япония) · Тип запуска: электростарт</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/b8/b850ac703d.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/59/59d23bf16e.html"><img src="images/v2/87aea2766909b2d1.jpg" alt="Сварочный дизельный генератор EUROPOWER EPS 400 DXE DC в кожухе" loading="lazy"></a></div>
+        <h4><a href="p/59/59d23bf16e.html">Сварочный дизельный генератор EUROPOWER EPS 400 DXE DC в кожухе</a></h4>
+        <div class="meta">21,6 кВт · Kubota (Япония) · Тип запуска: электростарт</div>
+        <div class="price">2 499 990 ₽</div>
+        <div class="acts-row"><a class="order" href="p/59/59d23bf16e.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/05/054b209198.html"><img src="images/v2/160a039a0d19a3c6.jpg" alt="Сварочный дизельный генератор Mosa DSP 600 PS в кожухе" loading="lazy"></a></div>
+        <h4><a href="p/05/054b209198.html">Сварочный дизельный генератор Mosa DSP 600 PS в кожухе</a></h4>
+        <div class="meta">24 кВт · Perkins (Великобритания) · Тип запуска: электростарт</div>
+        <div class="price">3 217 160 ₽</div>
+        <div class="acts-row"><a class="order" href="p/05/054b209198.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/81/8178da2b61.html"><img src="images/v2/1afc6727312debb2.jpg" alt="Сварочный дизельный генератор Mosa TS 600 PS-BC в кожухе" loading="lazy"></a></div>
+        <h4><a href="p/81/8178da2b61.html">Сварочный дизельный генератор Mosa TS 600 PS-BC в кожухе</a></h4>
+        <div class="meta">32 кВт · Perkins (Великобритания) · Тип запуска: электростарт</div>
+        <div class="price">2 540 457 ₽</div>
+        <div class="acts-row"><a class="order" href="p/81/8178da2b61.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
     </div>
     <div class="pager">
     <a href="cat-svarka.html">← Назад</a>
     <a href="cat-svarka.html">1</a>
     <span class="on">2</span>
-    <a href="cat-svarka-3.html">3</a>
-    <a href="cat-svarka-4.html">4</a>
-    <a href="cat-svarka-3.html">Вперёд →</a>
     </div>
   </div>
 </section>
@@ -1045,7 +933,7 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
         <a href="index.html#contact">Заявка</a>
       </div>
     </div>
-    <div class="copy">© 2027 Энергорешение. Все права защищены. · <a href="login.html" style="color:inherit;text-decoration:underline">Вход для клиентов</a> Сайт-заглушка: телефон, email и адрес — временные.</div>
+    <div class="copy">© 2027 Энергорешение. Все права защищены. Сайт-заглушка: телефон, email и адрес — временные.</div>
   </div>
 </footer>
 <script>
@@ -1054,6 +942,5 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
   });
 </script>
 <script src="ui.js" defer></script>
-<script src="kp.js" defer></script>
 </body>
 </html>

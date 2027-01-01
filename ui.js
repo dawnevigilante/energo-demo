@@ -72,7 +72,7 @@
     mbg = document.createElement('div');
     mbg.id = 'mdlBg'; mbg.className = 'mbg'; mbg.setAttribute('role','dialog'); mbg.setAttribute('aria-modal','true');
     mbg.innerHTML = '<div class="mdl"><button class="mx" type="button" aria-label="Закрыть">×</button>'+
-      '<h3>Получить расчёт</h3><p class="msub">Оставьте контакты — менеджер подберёт оборудование под задачу и рассчитает доставку.</p>'+
+      '<h3>Получить расчёт</h3><p class="msub">Нужна консультация и подбор? Оставьте заявку — с вами свяжутся наши инженеры: подберут оборудование под задачу и рассчитают доставку.</p>'+
       '<form><input type="text" name="name" placeholder="Ваше имя" aria-label="Ваше имя" required>'+
       '<input type="tel" name="phone" placeholder="Телефон" aria-label="Телефон" required>'+
       '<input type="email" name="email" placeholder="Email" aria-label="Email">'+

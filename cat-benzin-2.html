@@ -26,11 +26,11 @@
   /* header */
   header{background:var(--black);color:var(--white);position:sticky;top:0;z-index:50;border-bottom:3px solid var(--yellow)}
   .head{display:flex;align-items:center;justify-content:space-between;height:76px;position:relative}
-  .logo{font-weight:900;font-size:30px;letter-spacing:.5px;text-transform:uppercase}
+  .logo{font-weight:900;font-size:26px;letter-spacing:.5px;text-transform:uppercase}
   .logo span{color:var(--yellow)}
-  nav a{margin-left:16px;font-size:15px;font-weight:600;opacity:.9;white-space:nowrap}
+  nav a{margin-left:26px;font-size:15px;font-weight:600;opacity:.9}
   nav a:hover{color:var(--yellow);opacity:1}
-  .phone{background:var(--yellow);color:var(--black);padding:10px 18px;font-weight:800;border-radius:4px;white-space:nowrap;margin-left:16px;flex:0 0 auto}
+  .phone{background:var(--yellow);color:var(--black);padding:10px 18px;font-weight:800;border-radius:4px;white-space:nowrap}
   .nav-toggle{position:absolute;opacity:0;pointer-events:none}
   .burger{display:none;align-items:center;justify-content:center;width:42px;height:42px;border:2px solid var(--yellow);border-radius:4px;color:var(--yellow);cursor:pointer;flex:0 0 auto;margin-left:12px}
   .burger b,.burger b:before,.burger b:after{display:block;width:20px;height:2px;background:currentColor;position:relative;content:""}
@@ -92,8 +92,6 @@
   .item h4{font-size:18px;overflow-wrap:break-word}
   .item .meta{color:var(--grey);font-size:14px}
   .item .price{font-weight:900;font-size:20px;margin-top:auto}
-.price a[data-modal]{color:inherit;text-decoration:underline dotted;text-underline-offset:3px;cursor:pointer}
-.price a[data-modal]:hover{color:#000;text-decoration-color:#000}
   .item .price small{font-size:12px;color:var(--grey);font-weight:600;display:block}
   .item .order{background:var(--black);color:var(--yellow);text-align:center;padding:10px;font-weight:800;font-size:14px}
   .note{margin-top:28px;font-size:14px;color:var(--grey)}
@@ -162,16 +160,16 @@
     .adv div{padding:28px 22px}
     /* шапка: логотип + бургер в первой строке, телефон — во второй */
     .head{height:auto;padding-top:10px;padding-bottom:10px;flex-wrap:wrap;row-gap:10px}
-    .logo{font-size:24px}
+    .logo{font-size:21px}
     .burger{margin-left:auto}
-    .phone{order:10;flex:1 0 100%;text-align:center;font-size:15px;padding:11px;margin-left:0}
+    .phone{order:10;flex:1 0 100%;text-align:center;font-size:15px;padding:11px}
     section[id],#top{scroll-margin-top:120px}
     .cat-title,.item{scroll-margin-top:130px}
   }
   @media (max-width:380px){
     .card{padding:24px 18px}
     .card h3{font-size:22px;overflow-wrap:break-word}
-    .logo{font-size:20px}
+    .logo{font-size:18px}
     .chips a,.chips span{font-size:13px;padding:5px 10px}
   }
 
@@ -558,6 +556,31 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
   .mdl .fine{font-size:13px}
 }
 
+/* фильтры каталога (v8): топливо, охлаждение, исполнение, АВР, запуск */
+.filts{border:1px solid #e5e2d6;background:var(--off);padding:14px 16px;margin:0 0 22px}
+.filts .frow{display:flex;align-items:flex-start;gap:10px;margin:7px 0}
+.filts .flab{flex:0 0 110px;font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--grey);padding-top:9px}
+.filts .fchips{display:flex;flex-wrap:wrap;gap:7px}
+.filts .fch{border:1px solid #cfc9b5;background:#fff;padding:6px 12px;font-size:14px;font-weight:600;font-family:inherit;color:var(--black);cursor:pointer;line-height:1.3}
+.filts .fch span{color:var(--grey);font-weight:600;font-size:12px;margin-left:2px}
+.filts .fch:hover{border-color:var(--black)}
+.filts .fch.on{background:var(--yellow);border-color:var(--yellow)}
+.filts .fch.on span{color:#3a3000}
+.filts .fstat{justify-content:space-between;align-items:center;margin-top:2px}
+.filts .fcount{font-size:13px;color:var(--grey)}
+.filts .fcount b{color:var(--black)}
+.filts .freset{border:0;background:none;text-decoration:underline;font-size:13px;font-family:inherit;color:var(--grey);cursor:pointer;padding:6px 0}
+.filts .freset:hover{color:var(--black)}
+.fmore{margin:22px 0 0}
+.fmore-btn{display:inline-block;border:2px solid var(--black);background:#fff;color:var(--black);padding:11px 26px;font-weight:800;font-size:15px;font-family:inherit;cursor:pointer}
+.fmore-btn:hover{background:var(--yellow);border-color:var(--yellow)}
+.fempty{padding:26px 0;color:var(--grey);font-size:15px}
+@media(max-width:760px){
+  .filts{padding:12px}
+  .filts .frow{flex-direction:column;gap:6px;margin:10px 0}
+  .filts .flab{flex:none;padding-top:0}
+  .filts .fstat{flex-direction:row}
+}
 
 </style>
 </head>
@@ -572,7 +595,6 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
       <a href="search.html">Поиск</a>
       <a href="index.html#advantages">Преимущества</a>
       <a href="index.html#process">Этапы</a>
-      <a href="index.html#delivery">Доставка</a>
       <a href="index.html#contact">Контакты</a>
     </nav>
     <a class="phone" href="tel:+700****0000">+7 (000) 000-00-00</a>
@@ -584,433 +606,442 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
   <div class="wrap">
     <div class="crumbs"><a href="index.html">Главная</a> / <a href="catalog.html">Каталог</a> / Бензиновые генераторы</div>
     <h1>Бензиновые генераторы</h1>
-    <p>Для дач, стройки и резервного питания: от 1 до 30 кВт, ручной и электрический запуск, открытое исполнение и кожух. 1745 позиций · страница 2 из 30<br>Нужна консультация и подбор? <a href="index.html#contact">Оставьте заявку</a> — с вами свяжутся наши инженеры.</p>
+    <p>Для дач, стройки и резервного питания: от 1 до 30 кВт, ручной и электрический запуск, открытое исполнение и кожух. 760 позиций · страница 2 из 13<br>Нужна консультация и подбор? <a href="index.html#contact">Оставьте заявку</a> — с вами свяжутся наши инженеры.</p>
   </div>
 </section>
 <section class="alt">
   <div class="wrap">
     <div class="chips kwbar"><a href="cat-benzin-kw-3.html">3 кВт</a> <a href="cat-benzin-kw-5.html">5 кВт</a> <a href="cat-benzin-kw-6.html">6 кВт</a> <a href="cat-benzin-kw-8.html">8 кВт</a> <a href="cat-benzin-kw-10.html">10 кВт</a> <a href="cat-benzin-kw-12.html">12 кВт</a> <a href="cat-benzin-kw-15.html">15 кВт</a> <a href="cat-benzin-kw-20.html">20 кВт</a></div>
-        
+        <div class="filts" id="filts" data-src="f-benzin.js">
+      <div class="frow"><span class="flab">Топливо</span><div class="fchips"><button type="button" class="fch" data-grp="fuel" data-b="1">дизель</button><button type="button" class="fch" data-grp="fuel" data-b="2">бензин</button><button type="button" class="fch" data-grp="fuel" data-b="4">газ</button></div></div>
+      <div class="frow"><span class="flab">Охлаждение</span><div class="fchips"><button type="button" class="fch" data-grp="cool" data-b="8">жидкостное</button><button type="button" class="fch" data-grp="cool" data-b="16">воздушное</button></div></div>
+      <div class="frow"><span class="flab">Исполнение</span><div class="fchips"><button type="button" class="fch" data-grp="enc" data-b="32">в кожухе</button><button type="button" class="fch" data-grp="enc" data-b="64">без кожуха</button><button type="button" class="fch" data-grp="enc" data-b="128">контейнер</button></div></div>
+      <div class="frow"><span class="flab">АВР</span><div class="fchips"><button type="button" class="fch" data-grp="avr" data-b="1024">с АВР</button><button type="button" class="fch" data-grp="avr" data-b="2048">без АВР</button></div></div>
+      <div class="frow"><span class="flab">Запуск</span><div class="fchips"><button type="button" class="fch" data-grp="start" data-b="256">электростартер</button><button type="button" class="fch" data-grp="start" data-b="512">ручной</button></div></div>
+      <div class="frow fstat"><span class="fcount" id="fcount"></span><button type="button" class="freset" id="freset">Сбросить фильтры</button></div>
+    </div>
+    <div class="fmore" id="fmorewrap" hidden><button type="button" class="fmore-btn" id="fmore">Показать ещё</button></div>
+    <script src="filters.js" defer></script>
     <div class="catalog">
       <div class="item">
-        <div class="thumb"><a href="p/da/dac5d46328.html"><img src="images/v2/1194006ce4857717.jpg" alt="Бензогенератор Pramac ES3000" loading="lazy"></a></div>
-        <h4><a href="p/da/dac5d46328.html">Бензогенератор Pramac ES3000</a></h4>
-        <div class="meta">2,6 кВт · Honda (Япония) · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/da/dac5d46328.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/2f/2f100f3a3b.html"><img src="images/v2/c1e4f49b56b75303.jpg" alt="Генератор бензиновый Амперос LT 3800CL" loading="lazy"></a></div>
+        <h4><a href="p/2f/2f100f3a3b.html">Генератор бензиновый Амперос LT 3800CL</a></h4>
+        <div class="meta">3,3 кВт · Амперос · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
+        <div class="price">34 000 ₽</div>
+        <div class="acts-row"><a class="order" href="p/2f/2f100f3a3b.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/f5/f5c3cf20e9.html"><img src="images/v2/7360775216246b85.jpg" alt="Генератор Genmac CLICK RG3000HO" loading="lazy"></a></div>
-        <h4><a href="p/f5/f5c3cf20e9.html">Генератор Genmac CLICK RG3000HO</a></h4>
-        <div class="meta">2,6 кВт · Honda (Япония) · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/f5/f5c3cf20e9.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/af/aff4e230c1.html"><img src="images/v2/86195db9a7952d56.jpg" alt="Бензиновый генератор Energo EB 3.5/230-YL" loading="lazy"></a></div>
+        <h4><a href="p/af/aff4e230c1.html">Бензиновый генератор Energo EB 3.5/230-YL</a></h4>
+        <div class="meta">3,5 кВт · Yamaha (Япония) · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/af/aff4e230c1.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/03/0338710cd8.html"><img src="images/v2/e9a45d6ceaeea749.jpg" alt="Генератор бензиновый Atlas Copco QEP 3" loading="lazy"></a></div>
-        <h4><a href="p/03/0338710cd8.html">Генератор бензиновый Atlas Copco QEP 3</a></h4>
-        <div class="meta">2,6 кВт · Honda (Япония) · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/03/0338710cd8.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/91/916f0d45df.html"><img src="images/v2/017a625569ee24f7.jpg" alt="Бензиновый генератор ТСС SGG 3200EN Duplex" loading="lazy"></a></div>
+        <h4><a href="p/91/916f0d45df.html">Бензиновый генератор ТСС SGG 3200EN Duplex</a></h4>
+        <div class="meta">3,5 кВт · TSS (Россия) · Тип запуска: электростарт, АВР; Исполнение: открытое; Вид: на раме</div>
+        <div class="price">48 480 ₽</div>
+        <div class="acts-row"><a class="order" href="p/91/916f0d45df.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/31/31cd907a63.html"><img src="images/v2/e81458b51e92c530.jpg" alt="Бензогенератор Pramac PX4000" loading="lazy"></a></div>
-        <h4><a href="p/31/31cd907a63.html">Бензогенератор Pramac PX4000</a></h4>
-        <div class="meta">2,7 кВт · Pramac (Италия) · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/31/31cd907a63.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/f2/f28a902c52.html"><img src="images/v2/0af3515ca5a763f5.jpg" alt="Бензиновый генератор ТСС SGG 3200EN Duplex с АВР" loading="lazy"></a></div>
+        <h4><a href="p/f2/f28a902c52.html">Бензиновый генератор ТСС SGG 3200EN Duplex с АВР</a></h4>
+        <div class="meta">3,5 кВт · 230В · TSS (Россия) · Тип запуска: АВР</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/f2/f28a902c52.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/78/78ef818a6a.html"><img src="images/v2/1c95c9c65c423867.jpg" alt="Генератор Вепрь АБП 2,7-230 ВХ" loading="lazy"></a></div>
-        <h4><a href="p/78/78ef818a6a.html">Генератор Вепрь АБП 2,7-230 ВХ</a></h4>
-        <div class="meta">2,7 кВт · Honda (Япония) · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/78/78ef818a6a.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/97/9748ef1f12.html"><img src="images/v2/1a302040d3c1cebb.jpg" alt="Бензогенератор Zongshen BQH 3500 в кожухе" loading="lazy"></a></div>
+        <h4><a href="p/97/9748ef1f12.html">Бензогенератор Zongshen BQH 3500 в кожухе</a></h4>
+        <div class="meta">3,5 кВт · Zongshen · Тип запуска: ручной; Исполнение: кожух; Вид: на раме</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/97/9748ef1f12.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/c3/c395b0775c.html"><img src="images/v2/efecc617a4a0a618.jpg" alt="Генератор Вепрь АБП 2,7-230 ВХ-Б" loading="lazy"></a></div>
-        <h4><a href="p/c3/c395b0775c.html">Генератор Вепрь АБП 2,7-230 ВХ-Б</a></h4>
-        <div class="meta">2,7 кВт · Honda (Япония) · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/c3/c395b0775c.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/c9/c937dd281b.html"><img src="images/v2/1b193124b4ddd0ce.jpg" alt="Бензиновая электростанция Вепрь АБП 4,2-230 ВX-БГ" loading="lazy"></a></div>
+        <h4><a href="p/c9/c937dd281b.html">Бензиновая электростанция Вепрь АБП 4,2-230 ВX-БГ</a></h4>
+        <div class="meta">3,6 кВт · Firman · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/c9/c937dd281b.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/ef/effb3ca90b.html"><img src="images/v2/ea1969116a4c59f3.jpg" alt="Генератор бензиновый KOHLER-SDMO HXC 3000 C5" loading="lazy"></a></div>
-        <h4><a href="p/ef/effb3ca90b.html">Генератор бензиновый KOHLER-SDMO HXC 3000 C5</a></h4>
-        <div class="meta">2,7 кВт · Honda (Япония) · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
-        <div class="price">269 750 ₽</div>
-        <div class="acts-row"><a class="order" href="p/ef/effb3ca90b.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/dd/dd37127d1d.html"><img src="images/v2/9e858c06fa741a48.jpg" alt="Бензиновый генератор Briggs &amp; Stratton 3750 A" loading="lazy"></a></div>
+        <h4><a href="p/dd/dd37127d1d.html">Бензиновый генератор Briggs &amp; Stratton 3750 A</a></h4>
+        <div class="meta">3,75 кВт · Briggs&amp;Stratton (США) · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/dd/dd37127d1d.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/f5/f5426f1201.html"><img src="images/v2/1e6724922d58af59.jpg" alt="Бензиновый генератор GMGen GMH3500" loading="lazy"></a></div>
-        <h4><a href="p/f5/f5426f1201.html">Бензиновый генератор GMGen GMH3500</a></h4>
-        <div class="meta">2,72 кВт · Honda (Япония) · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/f5/f5426f1201.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/b2/b2469db59d.html"><img src="images/v2/62ec54beb48de29e.jpg" alt="Бензиновый генератор Hyundai HHY 4050Si" loading="lazy"></a></div>
+        <h4><a href="p/b2/b2469db59d.html">Бензиновый генератор Hyundai HHY 4050Si</a></h4>
+        <div class="meta">3,8 кВт · Hyundai · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
+        <div class="price">54 190 ₽</div>
+        <div class="acts-row"><a class="order" href="p/b2/b2469db59d.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/d1/d1d60055ab.html"><img src="images/v2/776f63de89b1d949.jpg" alt="Бензиновый генератор Energo EB 2.5/230-SH в контейнере" loading="lazy"></a></div>
-        <h4><a href="p/d1/d1d60055ab.html">Бензиновый генератор Energo EB 2.5/230-SH в контейнере</a></h4>
-        <div class="meta">2,75 кВт · Honda (Япония) · Тип запуска: ручной; Исполнение: открытое, контейнер; Вид: на раме</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/d1/d1d60055ab.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/1f/1f9b9f5b4f.html"><img src="images/v2/0f29aba30bab8c5e.jpg" alt="Бензиновый генератор Zongshen BPB 4000" loading="lazy"></a></div>
+        <h4><a href="p/1f/1f9b9f5b4f.html">Бензиновый генератор Zongshen BPB 4000</a></h4>
+        <div class="meta">3,8 кВт · Zongshen · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
+        <div class="price">64 990 ₽</div>
+        <div class="acts-row"><a class="order" href="p/1f/1f9b9f5b4f.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/f7/f7fbbc0c5d.html"><img src="images/v2/07e2ca21919ed03d.jpg" alt="Генератор бензиновый Energo EB 2.5/230-SH" loading="lazy"></a></div>
-        <h4><a href="p/f7/f7fbbc0c5d.html">Генератор бензиновый Energo EB 2.5/230-SH</a></h4>
-        <div class="meta">2,75 кВт · Honda (Япония) · Тип запуска: ручной; Исполнение: открытое, контейнер; Вид: на раме</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/f7/f7fbbc0c5d.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/51/5162116829.html"><img src="images/v2/3d3effbcf73171d5.jpg" alt="Бензиновый генератор Zongshen BQH 4000 E в кожухе с АВР" loading="lazy"></a></div>
+        <h4><a href="p/51/5162116829.html">Бензиновый генератор Zongshen BQH 4000 E в кожухе с АВР</a></h4>
+        <div class="meta">3,8 кВт · 230В · Zongshen · Тип запуска: АВР</div>
+        <div class="price">164 990 ₽</div>
+        <div class="acts-row"><a class="order" href="p/51/5162116829.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/12/12b68df451.html"><img src="images/v2/58d1f02c4e3552ec.jpg" alt="Бензиновый генератор Honda EQ 3000 CX" loading="lazy"></a></div>
-        <h4><a href="p/12/12b68df451.html">Бензиновый генератор Honda EQ 3000 CX</a></h4>
-        <div class="meta">2,8 кВт · Honda (Япония) · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
-        <div class="price">99 900 ₽</div>
-        <div class="acts-row"><a class="order" href="p/12/12b68df451.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/d0/d0af4c19a5.html"><img src="images/v2/773759adc42bcc52.jpg" alt="Бензиновый генератор KOHLER-SDMO Perform 3000 C5" loading="lazy"></a></div>
-        <h4><a href="p/d0/d0af4c19a5.html">Бензиновый генератор KOHLER-SDMO Perform 3000 C5</a></h4>
-        <div class="meta">2,8 кВт · Kohler (Франция) · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
-        <div class="price">257 243 ₽</div>
-        <div class="acts-row"><a class="order" href="p/d0/d0af4c19a5.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/ab/abd1040842.html"><img src="images/v2/0d4ae832ddb8aac2.jpg" alt="Бензиновый генератор Амперос LT 3500CLE с АВР" loading="lazy"></a></div>
-        <h4><a href="p/ab/abd1040842.html">Бензиновый генератор Амперос LT 3500CLE с АВР</a></h4>
-        <div class="meta">2,8 кВт · 230В · Амперос · Тип запуска: АВР</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/ab/abd1040842.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/df/df8292f3c7.html"><img src="images/v2/7523fafb7b0a5112.jpg" alt="Бензогенератор Pramac EM2800" loading="lazy"></a></div>
-        <h4><a href="p/df/df8292f3c7.html">Бензогенератор Pramac EM2800</a></h4>
-        <div class="meta">2,8 кВт · PowerMate (Италия) · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/df/df8292f3c7.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/58/58a86260a3.html"><img src="images/v2/3b9a33a4b6337806.jpg" alt="Генератор Амперос LT 3500CLE" loading="lazy"></a></div>
-        <h4><a href="p/58/58a86260a3.html">Генератор Амперос LT 3500CLE</a></h4>
-        <div class="meta">2,8 кВт · Амперос · Тип запуска: электростарт, АВР; Исполнение: открытое; Вид: на раме</div>
-        <div class="price">30 200 ₽</div>
-        <div class="acts-row"><a class="order" href="p/58/58a86260a3.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/c0/c0d1e90507.html"><img src="images/v2/96fcb18f6a79d494.jpg" alt="Генератор бензиновый Geko P 3000 E–A/SHBA" loading="lazy"></a></div>
-        <h4><a href="p/c0/c0d1e90507.html">Генератор бензиновый Geko P 3000 E–A/SHBA</a></h4>
-        <div class="meta">2,8 кВт · Briggs&amp;Stratton (США) · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/c0/c0d1e90507.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/06/0657888106.html"><img src="images/v2/7ab50993f56b4e55.jpg" alt="Генератор бензиновый KOHLER-SDMO Perform 3000 XL C5" loading="lazy"></a></div>
-        <h4><a href="p/06/0657888106.html">Генератор бензиновый KOHLER-SDMO Perform 3000 XL C5</a></h4>
-        <div class="meta">2,8 кВт · Kohler (Франция) · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
-        <div class="price">278 816 ₽</div>
-        <div class="acts-row"><a class="order" href="p/06/0657888106.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/f2/f2853f7f29.html"><img src="images/v2/4cd474f1179f71e8.jpg" alt="Генератор бензиновый Амперос LT 3500CL" loading="lazy"></a></div>
-        <h4><a href="p/f2/f2853f7f29.html">Генератор бензиновый Амперос LT 3500CL</a></h4>
-        <div class="meta">2,8 кВт · Амперос · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
-        <div class="price">31 800 ₽</div>
-        <div class="acts-row"><a class="order" href="p/f2/f2853f7f29.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/31/3171512c63.html"><img src="images/v2/a8872429d46bbda4.jpg" alt="Генератор бензиновый Pramac WX3200" loading="lazy"></a></div>
-        <h4><a href="p/31/3171512c63.html">Генератор бензиновый Pramac WX3200</a></h4>
-        <div class="meta">2,85 кВт · PowerMate (Италия) · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/31/3171512c63.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/a3/a3bc998484.html"><img src="images/v2/a58dce2d3ab146ad.jpg" alt="Бензиновый генератор Zongshen BQH 3300 E в кожухе" loading="lazy"></a></div>
-        <h4><a href="p/a3/a3bc998484.html">Бензиновый генератор Zongshen BQH 3300 E в кожухе</a></h4>
-        <div class="meta">2,9 кВт · Zongshen · Тип запуска: электростарт, АВР; Исполнение: кожух; Вид: на раме</div>
-        <div class="price">84 990 ₽</div>
-        <div class="acts-row"><a class="order" href="p/a3/a3bc998484.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/39/39a3b6334f.html"><img src="images/v2/f4920475198a95c0.jpg" alt="Бензиновый генератор Zongshen BQH 3300 E в кожухе с АВР" loading="lazy"></a></div>
-        <h4><a href="p/39/39a3b6334f.html">Бензиновый генератор Zongshen BQH 3300 E в кожухе с АВР</a></h4>
-        <div class="meta">2,9 кВт · 230В · Zongshen · Тип запуска: АВР</div>
-        <div class="price">144 990 ₽</div>
-        <div class="acts-row"><a class="order" href="p/39/39a3b6334f.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/0c/0c4b7fc254.html"><img src="images/v2/c601faff006ec38a.jpg" alt="Бензиновый генератор Zongshen BQH 3300 в кожухе" loading="lazy"></a></div>
-        <h4><a href="p/0c/0c4b7fc254.html">Бензиновый генератор Zongshen BQH 3300 в кожухе</a></h4>
-        <div class="meta">2,9 кВт · Zongshen · Тип запуска: ручной; Исполнение: кожух; Вид: на раме</div>
-        <div class="price">74 990 ₽</div>
-        <div class="acts-row"><a class="order" href="p/0c/0c4b7fc254.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/83/8325d7f019.html"><img src="images/v2/4b3e1cb444e912e5.jpg" alt="Бензиновая электростанция Zongshen KB 3300 E" loading="lazy"></a></div>
-        <h4><a href="p/83/8325d7f019.html">Бензиновая электростанция Zongshen KB 3300 E</a></h4>
-        <div class="meta">3 кВт · Zongshen · Тип запуска: электростарт, АВР; Исполнение: открытое; Вид: на раме</div>
-        <div class="price">53 990 ₽</div>
-        <div class="acts-row"><a class="order" href="p/83/8325d7f019.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/3e/3e064d2e5d.html"><img src="images/v2/3210ba8b8ec454c6.jpg" alt="Бензиновая электростанция Zongshen PB 3300" loading="lazy"></a></div>
-        <h4><a href="p/3e/3e064d2e5d.html">Бензиновая электростанция Zongshen PB 3300</a></h4>
-        <div class="meta">3 кВт · Zongshen · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
-        <div class="price">38 990 ₽</div>
-        <div class="acts-row"><a class="order" href="p/3e/3e064d2e5d.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/ab/ab426968c6.html"><img src="images/v2/94912c9a81e80c9e.jpg" alt="Бензиновая электростанция Zongshen PB 3300 E" loading="lazy"></a></div>
-        <h4><a href="p/ab/ab426968c6.html">Бензиновая электростанция Zongshen PB 3300 E</a></h4>
-        <div class="meta">3 кВт · Zongshen · Тип запуска: электростарт, АВР; Исполнение: открытое; Вид: на раме</div>
-        <div class="price">47 990 ₽</div>
-        <div class="acts-row"><a class="order" href="p/ab/ab426968c6.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/4a/4a1e0ab496.html"><img src="images/v2/bee4910c4934ad8a.jpg" alt="Бензиновый генератор Briggs &amp; Stratton P 3000 Inverter в кожухе" loading="lazy"></a></div>
-        <h4><a href="p/4a/4a1e0ab496.html">Бензиновый генератор Briggs &amp; Stratton P 3000 Inverter в кожухе</a></h4>
-        <div class="meta">3 кВт · Briggs&amp;Stratton (США) · Тип запуска: ручной; Исполнение: кожух; Вид: на раме</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/4a/4a1e0ab496.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/af/af4c4cde37.html"><img src="images/v2/a80e29f5d6b38250.jpg" alt="Бензиновый генератор EUROPOWER EP 3300" loading="lazy"></a></div>
-        <h4><a href="p/af/af4c4cde37.html">Бензиновый генератор EUROPOWER EP 3300</a></h4>
-        <div class="meta">3 кВт · Honda (Япония) · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
-        <div class="price">119 990 ₽</div>
-        <div class="acts-row"><a class="order" href="p/af/af4c4cde37.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/e6/e6798ac983.html"><img src="images/v2/d35d86396af9c94f.jpg" alt="Бензиновый генератор EUROPOWER EP 3300/11" loading="lazy"></a></div>
-        <h4><a href="p/e6/e6798ac983.html">Бензиновый генератор EUROPOWER EP 3300/11</a></h4>
-        <div class="meta">3 кВт · Honda (Япония) · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/e6/e6798ac983.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/e8/e841189352.html"><img src="images/v2/b5cb915f36b2605a.jpg" alt="Бензиновый генератор Energo EB 3.0/230-R" loading="lazy"></a></div>
-        <h4><a href="p/e8/e841189352.html">Бензиновый генератор Energo EB 3.0/230-R</a></h4>
-        <div class="meta">3 кВт · Robin-Subaru (Япония) · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
-        <div class="price">67 802 ₽</div>
-        <div class="acts-row"><a class="order" href="p/e8/e841189352.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/f3/f34dff7966.html"><img src="images/v2/b843167c27f2e383.jpg" alt="Бензиновый генератор Energo EB 3.0/230-S" loading="lazy"></a></div>
-        <h4><a href="p/f3/f34dff7966.html">Бензиновый генератор Energo EB 3.0/230-S</a></h4>
-        <div class="meta">3 кВт · Robin-Subaru (Япония) · Тип запуска: ручной; Исполнение: открытое, контейнер; Вид: на раме</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/f3/f34dff7966.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/50/500fcbc2cd.html"><img src="images/v2/776f63de89b1d949.jpg" alt="Бензиновый генератор Energo EB 3.0/230-S в контейнере" loading="lazy"></a></div>
-        <h4><a href="p/50/500fcbc2cd.html">Бензиновый генератор Energo EB 3.0/230-S в контейнере</a></h4>
-        <div class="meta">3 кВт · Robin-Subaru (Япония) · Тип запуска: ручной; Исполнение: открытое, контейнер; Вид: на раме</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/50/500fcbc2cd.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/35/35b4929a7d.html"><img src="images/v2/02261439b1c1fd2d.jpg" alt="Бензиновый генератор Geko 3011 E–AA/HEBA SS в кожухе с АВР" loading="lazy"></a></div>
-        <h4><a href="p/35/35b4929a7d.html">Бензиновый генератор Geko 3011 E–AA/HEBA SS в кожухе с АВР</a></h4>
-        <div class="meta">3 кВт · 230В · Honda (Япония) · Тип запуска: АВР</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/35/35b4929a7d.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/d2/d2302f4910.html"><img src="images/v2/c347c2a8ad13bac3.jpg" alt="Бензиновый генератор Honda EU 30 is в кожухе с АВР" loading="lazy"></a></div>
-        <h4><a href="p/d2/d2302f4910.html">Бензиновый генератор Honda EU 30 is в кожухе с АВР</a></h4>
-        <div class="meta">3 кВт · 230В · Honda (Япония) · Тип запуска: АВР</div>
-        <div class="price">459 900 ₽</div>
-        <div class="acts-row"><a class="order" href="p/d2/d2302f4910.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/7a/7aba2c5d94.html"><img src="images/v2/22430c241154ed9a.jpg" alt="Бензиновый генератор Hyundai HHY 3050FE с АВР" loading="lazy"></a></div>
-        <h4><a href="p/7a/7aba2c5d94.html">Бензиновый генератор Hyundai HHY 3050FE с АВР</a></h4>
-        <div class="meta">3 кВт · 230В · Hyundai · Тип запуска: АВР</div>
-        <div class="price">73 140 ₽</div>
-        <div class="acts-row"><a class="order" href="p/7a/7aba2c5d94.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/7c/7ca7f58f57.html"><img src="images/v2/3f17b184c81d3f4a.jpg" alt="Бензиновый генератор KOHLER-SDMO Prestige 3000 C5" loading="lazy"></a></div>
-        <h4><a href="p/7c/7ca7f58f57.html">Бензиновый генератор KOHLER-SDMO Prestige 3000 C5</a></h4>
-        <div class="meta">3 кВт · Kohler (Франция) · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
-        <div class="price">158 585 ₽</div>
-        <div class="acts-row"><a class="order" href="p/7c/7ca7f58f57.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/70/7029b1c1bf.html"><img src="images/v2/95ce0bc1dc56664b.jpg" alt="Бензиновый генератор Zongshen KB 3300 E с АВР" loading="lazy"></a></div>
-        <h4><a href="p/70/7029b1c1bf.html">Бензиновый генератор Zongshen KB 3300 E с АВР</a></h4>
-        <div class="meta">3 кВт · 230В · Zongshen · Тип запуска: АВР</div>
-        <div class="price">113 990 ₽</div>
-        <div class="acts-row"><a class="order" href="p/70/7029b1c1bf.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/60/603f0e2536.html"><img src="images/v2/c16970b714f918a3.jpg" alt="Бензиновый генератор Zongshen PB 3300 E с АВР" loading="lazy"></a></div>
-        <h4><a href="p/60/603f0e2536.html">Бензиновый генератор Zongshen PB 3300 E с АВР</a></h4>
-        <div class="meta">3 кВт · 230В · Zongshen · Тип запуска: АВР</div>
+        <div class="thumb"><a href="p/e9/e98186a80d.html"><img src="images/v2/870e606d083b3551.jpg" alt="Бензогенератор Zongshen BQH 4000 E в кожухе" loading="lazy"></a></div>
+        <h4><a href="p/e9/e98186a80d.html">Бензогенератор Zongshen BQH 4000 E в кожухе</a></h4>
+        <div class="meta">3,8 кВт · Zongshen · Тип запуска: электростарт, АВР; Исполнение: кожух; Вид: на раме</div>
         <div class="price">104 990 ₽</div>
-        <div class="acts-row"><a class="order" href="p/60/603f0e2536.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/e9/e98186a80d.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/4d/4da1de96e1.html"><img src="images/v2/72c0bc9556438543.jpg" alt="Бензиновый генератор ТСС SGG 2800EN" loading="lazy"></a></div>
-        <h4><a href="p/4d/4da1de96e1.html">Бензиновый генератор ТСС SGG 2800EN</a></h4>
-        <div class="meta">3 кВт · TSS (Россия) · Тип запуска: электростарт, АВР; Исполнение: открытое; Вид: на раме</div>
-        <div class="price">30 589 ₽</div>
-        <div class="acts-row"><a class="order" href="p/4d/4da1de96e1.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/dc/dca827730b.html"><img src="images/v2/dfe38db8cca7cf6c.jpg" alt="Бензогенератор ТСС SGG 4000ESi в кожухе" loading="lazy"></a></div>
+        <h4><a href="p/dc/dca827730b.html">Бензогенератор ТСС SGG 4000ESi в кожухе</a></h4>
+        <div class="meta">3,85 кВт · TSS (Россия) · Тип запуска: электростарт, АВР; Исполнение: кожух; Вид: на раме</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/dc/dca827730b.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/13/13f3230cc5.html"><img src="images/v2/0fc0b5acf5e27648.jpg" alt="Бензиновый генератор ТСС SGG 2800EN в капоте" loading="lazy"></a></div>
-        <h4><a href="p/13/13f3230cc5.html">Бензиновый генератор ТСС SGG 2800EN в капоте</a></h4>
-        <div class="meta">3 кВт · 230В · TSS (Россия)</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/13/13f3230cc5.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/83/831b6d1621.html"><img src="images/v2/c8626ad4aaa1951e.jpg" alt="Бензиновая электростанция CTG CX5000Ei в кожухе" loading="lazy"></a></div>
+        <h4><a href="p/83/831b6d1621.html">Бензиновая электростанция CTG CX5000Ei в кожухе</a></h4>
+        <div class="meta">4 кВт · Lifan · Тип запуска: электростарт; Исполнение: кожух; Вид: на раме</div>
+        <div class="price">67 748 ₽</div>
+        <div class="acts-row"><a class="order" href="p/83/831b6d1621.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/e6/e617475bea.html"><img src="images/v2/0fc0b5acf5e27648.jpg" alt="Бензиновый генератор ТСС SGG 2800EN в капоте с АВР" loading="lazy"></a></div>
-        <h4><a href="p/e6/e617475bea.html">Бензиновый генератор ТСС SGG 2800EN в капоте с АВР</a></h4>
-        <div class="meta">3 кВт · 230В · TSS (Россия) · Тип запуска: АВР</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/e6/e617475bea.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/e7/e7bbbcef67.html"><img src="images/v2/f45ddc02ae57da64.jpg" alt="Бензиновый генератор EUROPOWER EP 4100 LN" loading="lazy"></a></div>
+        <h4><a href="p/e7/e7bbbcef67.html">Бензиновый генератор EUROPOWER EP 4100 LN</a></h4>
+        <div class="meta">4 кВт · Honda (Япония) · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/e7/e7bbbcef67.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/07/07064ca569.html"><img src="images/v2/505bbb8c48f938c4.jpg" alt="Бензиновый генератор ТСС SGG 2800EN с АВР" loading="lazy"></a></div>
-        <h4><a href="p/07/07064ca569.html">Бензиновый генератор ТСС SGG 2800EN с АВР</a></h4>
-        <div class="meta">3 кВт · 230В · TSS (Россия) · Тип запуска: АВР</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/07/07064ca569.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/41/416d4064de.html"><img src="images/v2/467ed13b37d53091.jpg" alt="Бензиновый генератор GMGen GMH5000" loading="lazy"></a></div>
+        <h4><a href="p/41/416d4064de.html">Бензиновый генератор GMGen GMH5000</a></h4>
+        <div class="meta">4 кВт · Honda (Япония) · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/41/416d4064de.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/98/98b8580d8f.html"><img src="images/v2/0fc0b5acf5e27648.jpg" alt="Бензиновый генератор ТСС SGG 2800N в капоте" loading="lazy"></a></div>
-        <h4><a href="p/98/98b8580d8f.html">Бензиновый генератор ТСС SGG 2800N в капоте</a></h4>
-        <div class="meta">3 кВт · 230В · TSS (Россия)</div>
-        <div class="price">21 300 ₽</div>
-        <div class="acts-row"><a class="order" href="p/98/98b8580d8f.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/65/6518b18436.html"><img src="images/v2/af48845052dbfe8f.jpg" alt="Бензиновый генератор GMGen GMH5000E с АВР" loading="lazy"></a></div>
+        <h4><a href="p/65/6518b18436.html">Бензиновый генератор GMGen GMH5000E с АВР</a></h4>
+        <div class="meta">4 кВт · 230В · Honda (Япония) · Тип запуска: АВР</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/65/6518b18436.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/83/83e61eb4f9.html"><img src="images/v2/67c212abda2c4941.jpg" alt="Бензиновый генератор ТСС SGG 3000ESi в кожухе" loading="lazy"></a></div>
-        <h4><a href="p/83/83e61eb4f9.html">Бензиновый генератор ТСС SGG 3000ESi в кожухе</a></h4>
-        <div class="meta">3 кВт · TSS (Россия) · Тип запуска: электростарт, АВР; Исполнение: кожух; Вид: на раме</div>
-        <div class="price">63 840 ₽</div>
-        <div class="acts-row"><a class="order" href="p/83/83e61eb4f9.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/20/2012e0c202.html"><img src="images/v2/799aad463dd53c16.jpg" alt="Бензиновый генератор GMGen GMH5000LX" loading="lazy"></a></div>
+        <h4><a href="p/20/2012e0c202.html">Бензиновый генератор GMGen GMH5000LX</a></h4>
+        <div class="meta">4 кВт · Honda (Япония) · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/20/2012e0c202.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/55/5529f8b9dd.html"><img src="images/v2/ff9683bf0818dad2.jpg" alt="Бензиновый генератор ТСС SGG 3000Si в кожухе" loading="lazy"></a></div>
-        <h4><a href="p/55/5529f8b9dd.html">Бензиновый генератор ТСС SGG 3000Si в кожухе</a></h4>
-        <div class="meta">3 кВт · TSS (Россия) · Тип запуска: ручной; Исполнение: кожух; Вид: на раме</div>
-        <div class="price">53 360 ₽</div>
-        <div class="acts-row"><a class="order" href="p/55/5529f8b9dd.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/41/41394f61d9.html"><img src="images/v2/0fc0b5acf5e27648.jpg" alt="Бензиновый генератор ТСС SGG 3000N в капоте с АВР" loading="lazy"></a></div>
+        <h4><a href="p/41/41394f61d9.html">Бензиновый генератор ТСС SGG 3000N в капоте с АВР</a></h4>
+        <div class="meta">4 кВт · 230В · TSS (Россия) · Тип запуска: АВР</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/41/41394f61d9.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/54/5417e98159.html"><img src="images/v2/b08e24f81436047e.jpg" alt="Бензогенератор Honda EU 30 is в кожухе" loading="lazy"></a></div>
-        <h4><a href="p/54/5417e98159.html">Бензогенератор Honda EU 30 is в кожухе</a></h4>
-        <div class="meta">3 кВт · Honda (Япония) · Тип запуска: электростарт, АВР; Исполнение: кожух; Вид: на раме</div>
-        <div class="price">379 900 ₽</div>
-        <div class="acts-row"><a class="order" href="p/54/5417e98159.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/88/88a11359d1.html"><img src="images/v2/f405cf5571b1b2b7.jpg" alt="Бензиновый генератор ТСС SGG 4000ESi в кожухе с АВР" loading="lazy"></a></div>
+        <h4><a href="p/88/88a11359d1.html">Бензиновый генератор ТСС SGG 4000ESi в кожухе с АВР</a></h4>
+        <div class="meta">4 кВт · 230В · TSS (Россия) · Тип запуска: АВР</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/88/88a11359d1.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/91/91f330875a.html"><img src="images/v2/82af81447d0509cb.jpg" alt="Бензогенератор Hyundai HHY 3050FE" loading="lazy"></a></div>
-        <h4><a href="p/91/91f330875a.html">Бензогенератор Hyundai HHY 3050FE</a></h4>
-        <div class="meta">3 кВт · Hyundai · Тип запуска: электростарт, АВР; Исполнение: открытое; Вид: на раме</div>
-        <div class="price">50 890 ₽</div>
-        <div class="acts-row"><a class="order" href="p/91/91f330875a.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/db/db8bb3a11d.html"><img src="images/v2/0fc0b5acf5e27648.jpg" alt="Бензиновый генератор ТСС SGG 4200Ei в капоте с АВР" loading="lazy"></a></div>
+        <h4><a href="p/db/db8bb3a11d.html">Бензиновый генератор ТСС SGG 4200Ei в капоте с АВР</a></h4>
+        <div class="meta">4 кВт · 230В · TSS (Россия) · Тип запуска: АВР</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/db/db8bb3a11d.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/7b/7b201d60eb.html"><img src="images/v2/5a2c03dabbb612bc.jpg" alt="Генератор Geko 3011 E–AA/HEBA SS в кожухе" loading="lazy"></a></div>
-        <h4><a href="p/7b/7b201d60eb.html">Генератор Geko 3011 E–AA/HEBA SS в кожухе</a></h4>
-        <div class="meta">3 кВт · 230В · Honda (Япония) · Тип запуска: электростарт, АВР; Исполнение: кожух; Вид: на раме</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/7b/7b201d60eb.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/a8/a8b8c7fee7.html"><img src="images/v2/38b68d20ebbc080d.jpg" alt="Бензиновый генератор ТСС SGG 4200i с АВР" loading="lazy"></a></div>
+        <h4><a href="p/a8/a8b8c7fee7.html">Бензиновый генератор ТСС SGG 4200i с АВР</a></h4>
+        <div class="meta">4 кВт · 230В · TSS (Россия) · Тип запуска: АВР</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/a8/a8b8c7fee7.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/2a/2afff76a81.html"><img src="images/v2/8de2a6ceb33a6507.jpg" alt="Генератор Zongshen KB 3300" loading="lazy"></a></div>
-        <h4><a href="p/2a/2afff76a81.html">Генератор Zongshen KB 3300</a></h4>
-        <div class="meta">3 кВт · Zongshen · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
-        <div class="price">44 990 ₽</div>
-        <div class="acts-row"><a class="order" href="p/2a/2afff76a81.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/e1/e10162dcb4.html"><img src="images/v2/d99dfd0e2fcbd903.jpg" alt="Бензогенератор Elemax SH 4600 EX-R" loading="lazy"></a></div>
+        <h4><a href="p/e1/e10162dcb4.html">Бензогенератор Elemax SH 4600 EX-R</a></h4>
+        <div class="meta">4 кВт · Honda (Япония) · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/e1/e10162dcb4.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/6b/6b24bdbbf9.html"><img src="images/v2/9a1fdc8abea44ce1.jpg" alt="Генератор бензиновый Hyundai HHY 3050F" loading="lazy"></a></div>
-        <h4><a href="p/6b/6b24bdbbf9.html">Генератор бензиновый Hyundai HHY 3050F</a></h4>
-        <div class="meta">3 кВт · Hyundai · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
-        <div class="price">43 090 ₽</div>
-        <div class="acts-row"><a class="order" href="p/6b/6b24bdbbf9.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/d2/d2862be95d.html"><img src="images/v2/951dad3e3cb07591.jpg" alt="Бензогенератор KOHLER-SDMO Perform 4500 C5" loading="lazy"></a></div>
+        <h4><a href="p/d2/d2862be95d.html">Бензогенератор KOHLER-SDMO Perform 4500 C5</a></h4>
+        <div class="meta">4 кВт · Kohler (Франция) · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
+        <div class="price">290 750 ₽</div>
+        <div class="acts-row"><a class="order" href="p/d2/d2862be95d.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/d1/d183e67e1f.html"><img src="images/v2/83b3d8a46ea31ba3.jpg" alt="Генератор бензиновый Pramac PMi3000 inverter" loading="lazy"></a></div>
-        <h4><a href="p/d1/d183e67e1f.html">Генератор бензиновый Pramac PMi3000 inverter</a></h4>
-        <div class="meta">3 кВт · PowerMate (Италия) · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/d1/d183e67e1f.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/70/7063769ba4.html"><img src="images/v2/935ec8c02ab88ef0.jpg" alt="Генератор бензиновый EUROPOWER EP 5000 T 3X230V для ж/д" loading="lazy"></a></div>
+        <h4><a href="p/70/7063769ba4.html">Генератор бензиновый EUROPOWER EP 5000 T 3X230V для ж/д</a></h4>
+        <div class="meta">4 кВт · Honda (Япония) · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
+        <div class="price">219 990 ₽</div>
+        <div class="acts-row"><a class="order" href="p/70/7063769ba4.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/e7/e73aafb72a.html"><img src="images/v2/45699e7b801e30cf.jpg" alt="Генератор бензиновый ТСС SGG 2800N" loading="lazy"></a></div>
-        <h4><a href="p/e7/e73aafb72a.html">Генератор бензиновый ТСС SGG 2800N</a></h4>
-        <div class="meta">3 кВт · TSS (Россия) · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
-        <div class="price">21 300 ₽</div>
-        <div class="acts-row"><a class="order" href="p/e7/e73aafb72a.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/2f/2f1084384f.html"><img src="images/v2/51a8bcedd7a49754.jpg" alt="Бензиновая электростанция Geko 4401 E–AA/HЕBA" loading="lazy"></a></div>
+        <h4><a href="p/2f/2f1084384f.html">Бензиновая электростанция Geko 4401 E–AA/HЕBA</a></h4>
+        <div class="meta">4,1 кВт · Honda (Япония) · Тип запуска: электростарт, АВР; Исполнение: открытое, кожух; Вид: на раме</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/2f/2f1084384f.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/2d/2d6de524a1.html"><img src="images/v2/d75ed6b8960c3cde.jpg" alt="Бензиновый генератор Fubag BS 3500 Duplex" loading="lazy"></a></div>
-        <h4><a href="p/2d/2d6de524a1.html">Бензиновый генератор Fubag BS 3500 Duplex</a></h4>
-        <div class="meta">3,1 кВт · Fubag · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
-        <div class="price">38 990 ₽</div>
-        <div class="acts-row"><a class="order" href="p/2d/2d6de524a1.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/64/64fd44ffb2.html"><img src="images/v2/d29a5edcd6609062.jpg" alt="Бензиновый генератор Geko 4411 E-AA/HEBA SS в кожухе" loading="lazy"></a></div>
+        <h4><a href="p/64/64fd44ffb2.html">Бензиновый генератор Geko 4411 E-AA/HEBA SS в кожухе</a></h4>
+        <div class="meta">4,1 кВт · 230В · Honda (Япония)</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/64/64fd44ffb2.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/ad/ad642af838.html"><img src="images/v2/3134505452afadfa.jpg" alt="Бензиновый генератор Genmac CLICK RG4000HO" loading="lazy"></a></div>
-        <h4><a href="p/ad/ad642af838.html">Бензиновый генератор Genmac CLICK RG4000HO</a></h4>
-        <div class="meta">3,1 кВт · Honda (Япония) · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/ad/ad642af838.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/c6/c66d17c092.html"><img src="images/v2/1f4dd53447fa914f.jpg" alt="Бензогенератор ТСС SGG 4200Ei" loading="lazy"></a></div>
+        <h4><a href="p/c6/c66d17c092.html">Бензогенератор ТСС SGG 4200Ei</a></h4>
+        <div class="meta">4,18 кВт · TSS (Россия) · Тип запуска: электростарт, АВР; Исполнение: открытое; Вид: на раме</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/c6/c66d17c092.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/c3/c34da8cc82.html"><img src="images/v2/6474c966e2d45eca.jpg" alt="Бензиновый генератор Hyundai HHY 3020F" loading="lazy"></a></div>
-        <h4><a href="p/c3/c34da8cc82.html">Бензиновый генератор Hyundai HHY 3020F</a></h4>
-        <div class="meta">3,1 кВт · Hyundai · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
-        <div class="price">42 490 ₽</div>
-        <div class="acts-row"><a class="order" href="p/c3/c34da8cc82.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/22/22d55d5d75.html"><img src="images/v2/a33d3d094d82c9be.jpg" alt="Бензиновая электростанция Energo EB 4.0/230-S" loading="lazy"></a></div>
+        <h4><a href="p/22/22d55d5d75.html">Бензиновая электростанция Energo EB 4.0/230-S</a></h4>
+        <div class="meta">4,2 кВт · Robin-Subaru (Япония) · Тип запуска: ручной; Исполнение: открытое, контейнер; Вид: на раме</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/22/22d55d5d75.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/9c/9c88b43934.html"><img src="images/v2/7ddabd446f1e9b55.jpg" alt="Бензиновый генератор Hyundai HHY 3020FE с АВР" loading="lazy"></a></div>
-        <h4><a href="p/9c/9c88b43934.html">Бензиновый генератор Hyundai HHY 3020FE с АВР</a></h4>
-        <div class="meta">3,1 кВт · 230В · Hyundai · Тип запуска: АВР</div>
-        <div class="price">98 590 ₽</div>
-        <div class="acts-row"><a class="order" href="p/9c/9c88b43934.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/55/55b6be34b8.html"><img src="images/v2/776f63de89b1d949.jpg" alt="Бензиновый генератор Energo EB 4.0/230-S в контейнере" loading="lazy"></a></div>
+        <h4><a href="p/55/55b6be34b8.html">Бензиновый генератор Energo EB 4.0/230-S в контейнере</a></h4>
+        <div class="meta">4,2 кВт · Robin-Subaru (Япония) · Тип запуска: ручной; Исполнение: открытое, контейнер; Вид: на раме</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/55/55b6be34b8.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/85/85137c7ef1.html"><img src="images/v2/f770bdb3edf70a0a.jpg" alt="Бензогенератор Atlas Copco QEP 3.5" loading="lazy"></a></div>
-        <h4><a href="p/85/85137c7ef1.html">Бензогенератор Atlas Copco QEP 3.5</a></h4>
-        <div class="meta">3,1 кВт · Honda (Япония) · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/85/85137c7ef1.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/79/79b280888e.html"><img src="images/v2/eec3cbc5cc2c8ef4.jpg" alt="Бензиновый генератор Energo EB 4.0/230-SE в контейнере с АВР" loading="lazy"></a></div>
+        <h4><a href="p/79/79b280888e.html">Бензиновый генератор Energo EB 4.0/230-SE в контейнере с АВР</a></h4>
+        <div class="meta">4,2 кВт · 230В · Robin-Subaru (Япония) · Тип запуска: АВР</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/79/79b280888e.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/7c/7c55b5bb9a.html"><img src="images/v2/56a9065279de15fb.jpg" alt="Бензогенератор Pramac ES4000" loading="lazy"></a></div>
-        <h4><a href="p/7c/7c55b5bb9a.html">Бензогенератор Pramac ES4000</a></h4>
-        <div class="meta">3,1 кВт · Honda (Япония) · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/7c/7c55b5bb9a.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/29/298734f582.html"><img src="images/v2/776f63de89b1d949.jpg" alt="Бензиновый генератор Energo EB 4.0/230-SL в контейнере" loading="lazy"></a></div>
+        <h4><a href="p/29/298734f582.html">Бензиновый генератор Energo EB 4.0/230-SL в контейнере</a></h4>
+        <div class="meta">4,2 кВт · Robin-Subaru (Япония) · Тип запуска: ручной; Исполнение: открытое, контейнер; Вид: на раме</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/29/298734f582.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/ff/ff2a7aa13c.html"><img src="images/v2/f449bc23a312f800.jpg" alt="Генератор бензиновый Hyundai HHY 3020FE" loading="lazy"></a></div>
-        <h4><a href="p/ff/ff2a7aa13c.html">Генератор бензиновый Hyundai HHY 3020FE</a></h4>
-        <div class="meta">3,1 кВт · Hyundai · Тип запуска: электростарт, АВР; Исполнение: открытое; Вид: на раме</div>
-        <div class="price">48 590 ₽</div>
-        <div class="acts-row"><a class="order" href="p/ff/ff2a7aa13c.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/89/897aa1a6d5.html"><img src="images/v2/eec3cbc5cc2c8ef4.jpg" alt="Бензиновый генератор Energo EB 4.0/230-SLE в контейнере с АВР" loading="lazy"></a></div>
+        <h4><a href="p/89/897aa1a6d5.html">Бензиновый генератор Energo EB 4.0/230-SLE в контейнере с АВР</a></h4>
+        <div class="meta">4,2 кВт · 230В · Robin-Subaru (Япония) · Тип запуска: АВР</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/89/897aa1a6d5.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/24/24d646ed71.html"><img src="images/v2/08548259a9ee7390.jpg" alt="Генератор бензиновый Hyundai HHY 3020FG" loading="lazy"></a></div>
-        <h4><a href="p/24/24d646ed71.html">Генератор бензиновый Hyundai HHY 3020FG</a></h4>
-        <div class="meta">3,1 кВт · Hyundai · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
-        <div class="price">60 390 ₽</div>
-        <div class="acts-row"><a class="order" href="p/24/24d646ed71.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/cc/cc1578d506.html"><img src="images/v2/f35e87f739693201.jpg" alt="Бензиновый генератор Energo EB 4.0/230-Y" loading="lazy"></a></div>
+        <h4><a href="p/cc/cc1578d506.html">Бензиновый генератор Energo EB 4.0/230-Y</a></h4>
+        <div class="meta">4,2 кВт · Yamaha (Япония) · Тип запуска: ручной; Исполнение: открытое, контейнер; Вид: на раме</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/cc/cc1578d506.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/ea/ea3d2f19c3.html"><img src="images/v2/ea6f3ec8352253e6.jpg" alt="Генератор бензиновый Pramac E4000" loading="lazy"></a></div>
-        <h4><a href="p/ea/ea3d2f19c3.html">Генератор бензиновый Pramac E4000</a></h4>
-        <div class="meta">3,1 кВт · Honda (Япония) · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/ea/ea3d2f19c3.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/b1/b144d4ae6d.html"><img src="images/v2/0749de977b0e6dc2.jpg" alt="Генератор бензиновый Energo EB 4.0/230-SL" loading="lazy"></a></div>
+        <h4><a href="p/b1/b144d4ae6d.html">Генератор бензиновый Energo EB 4.0/230-SL</a></h4>
+        <div class="meta">4,2 кВт · Robin-Subaru (Япония) · Тип запуска: ручной; Исполнение: открытое, контейнер; Вид: на раме</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/b1/b144d4ae6d.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/d1/d1f75584ed.html"><img src="images/v2/99244bde2982e152.jpg" alt="Генератор бензиновый Вепрь АБП 4,2-230 ВX" loading="lazy"></a></div>
+        <h4><a href="p/d1/d1f75584ed.html">Генератор бензиновый Вепрь АБП 4,2-230 ВX</a></h4>
+        <div class="meta">4,2 кВт · Honda (Япония) · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/d1/d1f75584ed.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/36/367c3cf35f.html"><img src="images/v2/e8d3d2d579ae9395.jpg" alt="Бензиновая электростанция Gesan G 5000 H L" loading="lazy"></a></div>
+        <h4><a href="p/36/367c3cf35f.html">Бензиновая электростанция Gesan G 5000 H L</a></h4>
+        <div class="meta">4,4 кВт · Honda (Япония) · Тип запуска: электростарт, АВР; Исполнение: открытое; Вид: на раме</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/36/367c3cf35f.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/c4/c44f6a9d70.html"><img src="images/v2/0e9bfc45bed898c9.jpg" alt="Бензиновый генератор Geko 5411 ED–AA/HEBA SS в кожухе" loading="lazy"></a></div>
+        <h4><a href="p/c4/c44f6a9d70.html">Бензиновый генератор Geko 5411 ED–AA/HEBA SS в кожухе</a></h4>
+        <div class="meta">4,4 кВт · 400В · Honda (Япония)</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/c4/c44f6a9d70.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/66/66ed753a72.html"><img src="images/v2/0e9bfc45bed898c9.jpg" alt="Бензиновый генератор Geko 5411 ED–AA/HHBA SS в кожухе" loading="lazy"></a></div>
+        <h4><a href="p/66/66ed753a72.html">Бензиновый генератор Geko 5411 ED–AA/HHBA SS в кожухе</a></h4>
+        <div class="meta">4,4 кВт · 400В · Honda (Япония)</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/66/66ed753a72.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/8d/8dcd09d425.html"><img src="images/v2/414314a2078b3771.jpg" alt="Бензиновый генератор Gesan G 5 TF H с АВР" loading="lazy"></a></div>
+        <h4><a href="p/8d/8dcd09d425.html">Бензиновый генератор Gesan G 5 TF H с АВР</a></h4>
+        <div class="meta">4,4 кВт · 400В · Honda (Япония) · Тип запуска: АВР</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/8d/8dcd09d425.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/1c/1c86f14b3f.html"><img src="images/v2/12b9a61febd1a080.jpg" alt="Бензиновый генератор Gesan G 5000 H с АВР" loading="lazy"></a></div>
+        <h4><a href="p/1c/1c86f14b3f.html">Бензиновый генератор Gesan G 5000 H с АВР</a></h4>
+        <div class="meta">4,4 кВт · 230В · Honda (Япония) · Тип запуска: АВР</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/1c/1c86f14b3f.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/e8/e8eb2fa619.html"><img src="images/v2/429b17528d1328bd.jpg" alt="Бензиновый генератор Вепрь АБП 7/4-Т400/230 ВХ-С" loading="lazy"></a></div>
+        <h4><a href="p/e8/e8eb2fa619.html">Бензиновый генератор Вепрь АБП 7/4-Т400/230 ВХ-С</a></h4>
+        <div class="meta">4,4 кВт · Honda · Тип запуска: электростарт, АВР; Исполнение: открытое; Вид: на раме</div>
+        <div class="price">293 490 ₽</div>
+        <div class="acts-row"><a class="order" href="p/e8/e8eb2fa619.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/e3/e32d3301a4.html"><img src="images/v2/99bb102cb501f0a0.jpg" alt="Бензогенератор Gesan G 5 TF H L" loading="lazy"></a></div>
+        <h4><a href="p/e3/e32d3301a4.html">Бензогенератор Gesan G 5 TF H L</a></h4>
+        <div class="meta">4,4 кВт · Honda (Япония) · Тип запуска: ручной, АВР; Исполнение: открытое; Вид: на раме</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/e3/e32d3301a4.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/9d/9dea349e58.html"><img src="images/v2/e8d3d2d579ae9395.jpg" alt="Генератор Gesan G 5000 H L" loading="lazy"></a></div>
+        <h4><a href="p/9d/9dea349e58.html">Генератор Gesan G 5000 H L</a></h4>
+        <div class="meta">4,4 кВт · Honda (Япония) · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/9d/9dea349e58.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/2a/2a5b2403cf.html"><img src="images/v2/c0a24198002b5bb3.jpg" alt="Бензиновая электростанция Geko 4400 ED–A/HЕBA" loading="lazy"></a></div>
+        <h4><a href="p/2a/2a5b2403cf.html">Бензиновая электростанция Geko 4400 ED–A/HЕBA</a></h4>
+        <div class="meta">4,5 кВт · Honda (Япония) · Тип запуска: электростарт, АВР; Исполнение: открытое; Вид: на раме</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/2a/2a5b2403cf.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/8c/8c5a11e249.html"><img src="images/v2/9663c98dda5a6806.jpg" alt="Бензиновая электростанция Zongshen KB 5000 E" loading="lazy"></a></div>
+        <h4><a href="p/8c/8c5a11e249.html">Бензиновая электростанция Zongshen KB 5000 E</a></h4>
+        <div class="meta">4,5 кВт · Zongshen · Тип запуска: электростарт, АВР; Исполнение: открытое; Вид: на раме</div>
+        <div class="price">73 990 ₽</div>
+        <div class="acts-row"><a class="order" href="p/8c/8c5a11e249.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/f7/f768dbc618.html"><img src="images/v2/dfb19d512a087c80.jpg" alt="Бензиновый генератор Briggs &amp; Stratton P 4500 Inverter в кожухе" loading="lazy"></a></div>
+        <h4><a href="p/f7/f768dbc618.html">Бензиновый генератор Briggs &amp; Stratton P 4500 Inverter в кожухе</a></h4>
+        <div class="meta">4,5 кВт · Briggs&amp;Stratton (США) · Тип запуска: электростарт, АВР; Исполнение: кожух; Вид: на раме</div>
+        <div class="price">299 990 ₽</div>
+        <div class="acts-row"><a class="order" href="p/f7/f768dbc618.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/d7/d74f036028.html"><img src="images/v2/9e069bd47f943d49.jpg" alt="Бензиновый генератор Geko 5401 ED–AA/HЕBA" loading="lazy"></a></div>
+        <h4><a href="p/d7/d74f036028.html">Бензиновый генератор Geko 5401 ED–AA/HЕBA</a></h4>
+        <div class="meta">4,5 кВт · Honda (Япония) · Тип запуска: электростарт, АВР; Исполнение: открытое, кожух; Вид: на раме</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/d7/d74f036028.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/ed/edd5f7f872.html"><img src="images/v2/acf1b7a3bb20696d.jpg" alt="Бензиновый генератор Geko 5401 ED–AA/HНBA" loading="lazy"></a></div>
+        <h4><a href="p/ed/edd5f7f872.html">Бензиновый генератор Geko 5401 ED–AA/HНBA</a></h4>
+        <div class="meta">4,5 кВт · Honda (Япония) · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/ed/edd5f7f872.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/4d/4d8f3ff09b.html"><img src="images/v2/9715463f9fdf161b.jpg" alt="Бензиновый генератор Honda EG 5000 CX" loading="lazy"></a></div>
+        <h4><a href="p/4d/4d8f3ff09b.html">Бензиновый генератор Honda EG 5000 CX</a></h4>
+        <div class="meta">4,5 кВт · Honda (Япония) · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
+        <div class="price">185 900 ₽</div>
+        <div class="acts-row"><a class="order" href="p/4d/4d8f3ff09b.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/33/33d7f4d741.html"><img src="images/v2/e598512d0892fae3.jpg" alt="Бензиновый генератор Zongshen KB 5000 E с АВР" loading="lazy"></a></div>
+        <h4><a href="p/33/33d7f4d741.html">Бензиновый генератор Zongshen KB 5000 E с АВР</a></h4>
+        <div class="meta">4,5 кВт · 230В · Zongshen · Тип запуска: АВР</div>
+        <div class="price">133 990 ₽</div>
+        <div class="acts-row"><a class="order" href="p/33/33d7f4d741.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/0b/0b05e0d026.html"><img src="images/v2/fd2e66a798305ce6.jpg" alt="Бензиновый генератор Zongshen PB 5000 E с АВР" loading="lazy"></a></div>
+        <h4><a href="p/0b/0b05e0d026.html">Бензиновый генератор Zongshen PB 5000 E с АВР</a></h4>
+        <div class="meta">4,5 кВт · 230В · Zongshen · Тип запуска: АВР</div>
+        <div class="price">128 990 ₽</div>
+        <div class="acts-row"><a class="order" href="p/0b/0b05e0d026.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/97/97d89232e7.html"><img src="images/v2/ed56ec7d560966c2.jpg" alt="Бензиновый генератор ТСС SGG 4500ESi в кожухе" loading="lazy"></a></div>
+        <h4><a href="p/97/97d89232e7.html">Бензиновый генератор ТСС SGG 4500ESi в кожухе</a></h4>
+        <div class="meta">4,5 кВт · TSS (Россия) · Тип запуска: ручной; Исполнение: кожух; Вид: на раме</div>
+        <div class="price">88 832 ₽</div>
+        <div class="acts-row"><a class="order" href="p/97/97d89232e7.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/ac/aca2d04751.html"><img src="images/v2/97a5e289053f6e82.jpg" alt="Бензогенератор Hyundai HHY 5020FE" loading="lazy"></a></div>
+        <h4><a href="p/ac/aca2d04751.html">Бензогенератор Hyundai HHY 5020FE</a></h4>
+        <div class="meta">4,5 кВт · Hyundai · Тип запуска: электростарт, АВР; Исполнение: открытое; Вид: на раме</div>
+        <div class="price">82 890 ₽</div>
+        <div class="acts-row"><a class="order" href="p/ac/aca2d04751.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/79/7969e52777.html"><img src="images/v2/5b134ac8db73cefe.jpg" alt="Генератор бензиновый Амперос LT 5000CL" loading="lazy"></a></div>
+        <h4><a href="p/79/7969e52777.html">Генератор бензиновый Амперос LT 5000CL</a></h4>
+        <div class="meta">4,5 кВт · Амперос · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
+        <div class="price">39 000 ₽</div>
+        <div class="acts-row"><a class="order" href="p/79/7969e52777.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/51/51bc3b7161.html"><img src="images/v2/4cd33e46ed61ec78.jpg" alt="Бензиновая электростанция Pramac MES5000" loading="lazy"></a></div>
+        <h4><a href="p/51/51bc3b7161.html">Бензиновая электростанция Pramac MES5000</a></h4>
+        <div class="meta">4,6 кВт · Honda (Япония) · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
+        <div class="price">133 491 ₽</div>
+        <div class="acts-row"><a class="order" href="p/51/51bc3b7161.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/5c/5cf391bd4b.html"><img src="images/v2/38a94ab7766cf3e6.jpg" alt="Бензиновый генератор Zongshen BPB 4500 E" loading="lazy"></a></div>
+        <h4><a href="p/5c/5cf391bd4b.html">Бензиновый генератор Zongshen BPB 4500 E</a></h4>
+        <div class="meta">4,6 кВт · Zongshen · Тип запуска: электростарт, АВР; Исполнение: открытое; Вид: на раме</div>
+        <div class="price">94 990 ₽</div>
+        <div class="acts-row"><a class="order" href="p/5c/5cf391bd4b.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/01/013f90b27b.html"><img src="images/v2/2b06710eb8e9db2d.jpg" alt="Генератор Genmac CLICK RG5000HO" loading="lazy"></a></div>
+        <h4><a href="p/01/013f90b27b.html">Генератор Genmac CLICK RG5000HO</a></h4>
+        <div class="meta">4,6 кВт · Honda (Япония) · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/01/013f90b27b.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/e8/e89fd08b72.html"><img src="images/v2/abd672eeb16968b5.jpg" alt="Генератор Pramac ES5000" loading="lazy"></a></div>
+        <h4><a href="p/e8/e89fd08b72.html">Генератор Pramac ES5000</a></h4>
+        <div class="meta">4,6 кВт · Honda (Япония) · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
+        <div class="price">134 300 ₽</div>
+        <div class="acts-row"><a class="order" href="p/e8/e89fd08b72.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/8d/8df358a259.html"><img src="images/v2/bb57daf519893a5e.jpg" alt="Генератор Elemax SH 5300 EX-R" loading="lazy"></a></div>
+        <h4><a href="p/8d/8df358a259.html">Генератор Elemax SH 5300 EX-R</a></h4>
+        <div class="meta">4,7 кВт · Honda (Япония) · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/8d/8df358a259.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/a4/a45c6e4bb9.html"><img src="images/v2/37ac6e6038fbcdf7.jpg" alt="Бензиновый генератор Atlas Copco QEP R5 с АВР" loading="lazy"></a></div>
+        <h4><a href="p/a4/a45c6e4bb9.html">Бензиновый генератор Atlas Copco QEP R5 с АВР</a></h4>
+        <div class="meta">4,8 кВт · 230В · Honda (Япония) · Тип запуска: АВР</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/a4/a45c6e4bb9.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
     </div>
     <div class="pager">
@@ -1028,23 +1059,6 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
     <a href="cat-benzin-11.html">11</a>
     <a href="cat-benzin-12.html">12</a>
     <a href="cat-benzin-13.html">13</a>
-    <a href="cat-benzin-14.html">14</a>
-    <a href="cat-benzin-15.html">15</a>
-    <a href="cat-benzin-16.html">16</a>
-    <a href="cat-benzin-17.html">17</a>
-    <a href="cat-benzin-18.html">18</a>
-    <a href="cat-benzin-19.html">19</a>
-    <a href="cat-benzin-20.html">20</a>
-    <a href="cat-benzin-21.html">21</a>
-    <a href="cat-benzin-22.html">22</a>
-    <a href="cat-benzin-23.html">23</a>
-    <a href="cat-benzin-24.html">24</a>
-    <a href="cat-benzin-25.html">25</a>
-    <a href="cat-benzin-26.html">26</a>
-    <a href="cat-benzin-27.html">27</a>
-    <a href="cat-benzin-28.html">28</a>
-    <a href="cat-benzin-29.html">29</a>
-    <a href="cat-benzin-30.html">30</a>
     <a href="cat-benzin-3.html">Вперёд →</a>
     </div>
   </div>
@@ -1071,7 +1085,7 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
         <a href="index.html#contact">Заявка</a>
       </div>
     </div>
-    <div class="copy">© 2027 Энергорешение. Все права защищены. · <a href="login.html" style="color:inherit;text-decoration:underline">Вход для клиентов</a> Сайт-заглушка: телефон, email и адрес — временные.</div>
+    <div class="copy">© 2027 Энергорешение. Все права защищены. Сайт-заглушка: телефон, email и адрес — временные.</div>
   </div>
 </footer>
 <script>
@@ -1080,6 +1094,5 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
   });
 </script>
 <script src="ui.js" defer></script>
-<script src="kp.js" defer></script>
 </body>
 </html>

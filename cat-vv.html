@@ -26,11 +26,11 @@
   /* header */
   header{background:var(--black);color:var(--white);position:sticky;top:0;z-index:50;border-bottom:3px solid var(--yellow)}
   .head{display:flex;align-items:center;justify-content:space-between;height:76px;position:relative}
-  .logo{font-weight:900;font-size:30px;letter-spacing:.5px;text-transform:uppercase}
+  .logo{font-weight:900;font-size:26px;letter-spacing:.5px;text-transform:uppercase}
   .logo span{color:var(--yellow)}
-  nav a{margin-left:16px;font-size:15px;font-weight:600;opacity:.9;white-space:nowrap}
+  nav a{margin-left:26px;font-size:15px;font-weight:600;opacity:.9}
   nav a:hover{color:var(--yellow);opacity:1}
-  .phone{background:var(--yellow);color:var(--black);padding:10px 18px;font-weight:800;border-radius:4px;white-space:nowrap;margin-left:16px;flex:0 0 auto}
+  .phone{background:var(--yellow);color:var(--black);padding:10px 18px;font-weight:800;border-radius:4px;white-space:nowrap}
   .nav-toggle{position:absolute;opacity:0;pointer-events:none}
   .burger{display:none;align-items:center;justify-content:center;width:42px;height:42px;border:2px solid var(--yellow);border-radius:4px;color:var(--yellow);cursor:pointer;flex:0 0 auto;margin-left:12px}
   .burger b,.burger b:before,.burger b:after{display:block;width:20px;height:2px;background:currentColor;position:relative;content:""}
@@ -92,8 +92,6 @@
   .item h4{font-size:18px;overflow-wrap:break-word}
   .item .meta{color:var(--grey);font-size:14px}
   .item .price{font-weight:900;font-size:20px;margin-top:auto}
-.price a[data-modal]{color:inherit;text-decoration:underline dotted;text-underline-offset:3px;cursor:pointer}
-.price a[data-modal]:hover{color:#000;text-decoration-color:#000}
   .item .price small{font-size:12px;color:var(--grey);font-weight:600;display:block}
   .item .order{background:var(--black);color:var(--yellow);text-align:center;padding:10px;font-weight:800;font-size:14px}
   .note{margin-top:28px;font-size:14px;color:var(--grey)}
@@ -162,16 +160,16 @@
     .adv div{padding:28px 22px}
     /* шапка: логотип + бургер в первой строке, телефон — во второй */
     .head{height:auto;padding-top:10px;padding-bottom:10px;flex-wrap:wrap;row-gap:10px}
-    .logo{font-size:24px}
+    .logo{font-size:21px}
     .burger{margin-left:auto}
-    .phone{order:10;flex:1 0 100%;text-align:center;font-size:15px;padding:11px;margin-left:0}
+    .phone{order:10;flex:1 0 100%;text-align:center;font-size:15px;padding:11px}
     section[id],#top{scroll-margin-top:120px}
     .cat-title,.item{scroll-margin-top:130px}
   }
   @media (max-width:380px){
     .card{padding:24px 18px}
     .card h3{font-size:22px;overflow-wrap:break-word}
-    .logo{font-size:20px}
+    .logo{font-size:18px}
     .chips a,.chips span{font-size:13px;padding:5px 10px}
   }
 
@@ -558,6 +556,31 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
   .mdl .fine{font-size:13px}
 }
 
+/* фильтры каталога (v8): топливо, охлаждение, исполнение, АВР, запуск */
+.filts{border:1px solid #e5e2d6;background:var(--off);padding:14px 16px;margin:0 0 22px}
+.filts .frow{display:flex;align-items:flex-start;gap:10px;margin:7px 0}
+.filts .flab{flex:0 0 110px;font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--grey);padding-top:9px}
+.filts .fchips{display:flex;flex-wrap:wrap;gap:7px}
+.filts .fch{border:1px solid #cfc9b5;background:#fff;padding:6px 12px;font-size:14px;font-weight:600;font-family:inherit;color:var(--black);cursor:pointer;line-height:1.3}
+.filts .fch span{color:var(--grey);font-weight:600;font-size:12px;margin-left:2px}
+.filts .fch:hover{border-color:var(--black)}
+.filts .fch.on{background:var(--yellow);border-color:var(--yellow)}
+.filts .fch.on span{color:#3a3000}
+.filts .fstat{justify-content:space-between;align-items:center;margin-top:2px}
+.filts .fcount{font-size:13px;color:var(--grey)}
+.filts .fcount b{color:var(--black)}
+.filts .freset{border:0;background:none;text-decoration:underline;font-size:13px;font-family:inherit;color:var(--grey);cursor:pointer;padding:6px 0}
+.filts .freset:hover{color:var(--black)}
+.fmore{margin:22px 0 0}
+.fmore-btn{display:inline-block;border:2px solid var(--black);background:#fff;color:var(--black);padding:11px 26px;font-weight:800;font-size:15px;font-family:inherit;cursor:pointer}
+.fmore-btn:hover{background:var(--yellow);border-color:var(--yellow)}
+.fempty{padding:26px 0;color:var(--grey);font-size:15px}
+@media(max-width:760px){
+  .filts{padding:12px}
+  .filts .frow{flex-direction:column;gap:6px;margin:10px 0}
+  .filts .flab{flex:none;padding-top:0}
+  .filts .fstat{flex-direction:row}
+}
 
 </style>
 </head>
@@ -572,7 +595,6 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
       <a href="search.html">Поиск</a>
       <a href="index.html#advantages">Преимущества</a>
       <a href="index.html#process">Этапы</a>
-      <a href="index.html#delivery">Доставка</a>
       <a href="index.html#contact">Контакты</a>
     </nav>
     <a class="phone" href="tel:+700****0000">+7 (000) 000-00-00</a>
@@ -584,26 +606,35 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
   <div class="wrap">
     <div class="crumbs"><a href="index.html">Главная</a> / <a href="catalog.html">Каталог</a> / Высоковольтные генераторы</div>
     <h1>Высоковольтные генераторы</h1>
-    <p>Установки на высокое напряжение: 500, 600, 800 кВт и выше, для промышленных объектов. 120 позиций · страница 1 из 2<br>Нужна консультация и подбор? <a href="index.html#contact">Оставьте заявку</a> — с вами свяжутся наши инженеры.</p>
+    <p>Установки на высокое напряжение: 500, 600, 800 кВт и выше, для промышленных объектов. 100 позиций · страница 1 из 2<br>Нужна консультация и подбор? <a href="index.html#contact">Оставьте заявку</a> — с вами свяжутся наши инженеры.</p>
   </div>
 </section>
 <section class="alt">
   <div class="wrap">
     <div class="chips kwbar"><a href="cat-vv-kw-500.html">500 кВт</a> <a href="cat-vv-kw-600.html">600 кВт</a> <a href="cat-vv-kw-800.html">800 кВт</a></div>
-        
+        <div class="filts" id="filts" data-src="f-vv.js">
+      <div class="frow"><span class="flab">Топливо</span><div class="fchips"><button type="button" class="fch" data-grp="fuel" data-b="1">дизель</button><button type="button" class="fch" data-grp="fuel" data-b="2">бензин</button><button type="button" class="fch" data-grp="fuel" data-b="4">газ</button></div></div>
+      <div class="frow"><span class="flab">Охлаждение</span><div class="fchips"><button type="button" class="fch" data-grp="cool" data-b="8">жидкостное</button><button type="button" class="fch" data-grp="cool" data-b="16">воздушное</button></div></div>
+      <div class="frow"><span class="flab">Исполнение</span><div class="fchips"><button type="button" class="fch" data-grp="enc" data-b="32">в кожухе</button><button type="button" class="fch" data-grp="enc" data-b="64">без кожуха</button><button type="button" class="fch" data-grp="enc" data-b="128">контейнер</button></div></div>
+      <div class="frow"><span class="flab">АВР</span><div class="fchips"><button type="button" class="fch" data-grp="avr" data-b="1024">с АВР</button><button type="button" class="fch" data-grp="avr" data-b="2048">без АВР</button></div></div>
+      <div class="frow"><span class="flab">Запуск</span><div class="fchips"><button type="button" class="fch" data-grp="start" data-b="256">электростартер</button><button type="button" class="fch" data-grp="start" data-b="512">ручной</button></div></div>
+      <div class="frow fstat"><span class="fcount" id="fcount"></span><button type="button" class="freset" id="freset">Сбросить фильтры</button></div>
+    </div>
+    <div class="fmore" id="fmorewrap" hidden><button type="button" class="fmore-btn" id="fmore">Показать ещё</button></div>
+    <script src="filters.js" defer></script>
     <div class="catalog">
       <div class="item">
         <div class="thumb"><a href="p/a3/a3844f3aa0.html"><img src="images/v2/7b762c44f291921a.jpg" alt="Высоковольтный дизельный генератор MGE p400BN" loading="lazy"></a></div>
         <h4><a href="p/a3/a3844f3aa0.html">Высоковольтный дизельный генератор MGE p400BN</a></h4>
         <div class="meta">400 кВт · 400В · Baudouin (Франция) · Тип запуска: электростарт; Исполнение: открытое, контейнер; Вид: на раме, на шасси</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/a3/a3844f3aa0.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/cf/cfbb4b4aeb.html"><img src="images/v2/5ac893f496c94b47.jpg" alt="Высоковольтный дизельный генератор MGE p400BN в контейнере" loading="lazy"></a></div>
         <h4><a href="p/cf/cfbb4b4aeb.html">Высоковольтный дизельный генератор MGE p400BN в контейнере</a></h4>
         <div class="meta">400 кВт · 400В · Baudouin (Франция) · Тип запуска: электростарт; Исполнение: открытое, контейнер; Вид: на раме, на шасси</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/cf/cfbb4b4aeb.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
@@ -614,59 +645,45 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
         <div class="acts-row"><a class="order" href="p/8c/8c52807be7.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/30/308065fe6f.html"><img src="images/v2/5ac893f496c94b47.jpg" alt="Высоковольтный дизельный генератор XONOX XNU 400B-6300-O в контейнере" loading="lazy"></a></div>
-        <h4><a href="p/30/308065fe6f.html">Высоковольтный дизельный генератор XONOX XNU 400B-6300-O в контейнере</a></h4>
-        <div class="meta">400 кВт · 400В · Baudouin (Франция) · Тип запуска: электростарт; Исполнение: открытое, контейнер; Вид: на раме, на шасси</div>
-        <div class="price">5 517 818 ₽</div>
-        <div class="acts-row"><a class="order" href="p/30/308065fe6f.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
         <div class="thumb"><a href="p/6d/6d101243e1.html"><img src="images/v2/76134f0cefc5b546.jpg" alt="Генератор Высоковольтный XONOX XNU 400B-10500-O" loading="lazy"></a></div>
         <h4><a href="p/6d/6d101243e1.html">Генератор Высоковольтный XONOX XNU 400B-10500-O</a></h4>
         <div class="meta">400 кВт · 400В · Baudouin (Франция) · Тип запуска: электростарт; Исполнение: открытое, контейнер; Вид: на раме, на шасси</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/6d/6d101243e1.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/7b/7ba824d5bc.html"><img src="images/v2/76134f0cefc5b546.jpg" alt="Дизельная генераторная установка Высоковольтный XONOX XNU 400B-6300-O" loading="lazy"></a></div>
         <h4><a href="p/7b/7ba824d5bc.html">Дизельная генераторная установка Высоковольтный XONOX XNU 400B-6300-O</a></h4>
         <div class="meta">400 кВт · 400В · Baudouin (Франция) · Тип запуска: электростарт; Исполнение: открытое, контейнер; Вид: на раме, на шасси</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/7b/7ba824d5bc.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/55/5592c14aea.html"><img src="images/v2/7b762c44f291921a.jpg" alt="Дизельный генератор Высоковольтный MGE p400BN" loading="lazy"></a></div>
         <h4><a href="p/55/5592c14aea.html">Дизельный генератор Высоковольтный MGE p400BN</a></h4>
         <div class="meta">400 кВт · 400В · Baudouin (Франция) · Тип запуска: электростарт; Исполнение: открытое, контейнер; Вид: на раме, на шасси</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/55/5592c14aea.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/9a/9a9d792886.html"><img src="images/v2/7b05713d0e7323ed.jpg" alt="Высоковольтный дизельный генератор MGE p500CS" loading="lazy"></a></div>
         <h4><a href="p/9a/9a9d792886.html">Высоковольтный дизельный генератор MGE p500CS</a></h4>
         <div class="meta">500 кВт · Cummins (Индия) · Тип запуска: электростарт; Исполнение: открытое, контейнер; Вид: на раме, на шасси</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/9a/9a9d792886.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/9f/9fa4df0ca4.html"><img src="images/v2/e7f5c0445c9d0dc5.jpg" alt="Высоковольтный дизельный генератор MGE p500CS в контейнере" loading="lazy"></a></div>
         <h4><a href="p/9f/9fa4df0ca4.html">Высоковольтный дизельный генератор MGE p500CS в контейнере</a></h4>
         <div class="meta">500 кВт · Cummins (Индия) · Тип запуска: электростарт; Исполнение: открытое, контейнер; Вид: на раме, на шасси</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/9f/9fa4df0ca4.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/60/60998147f9.html"><img src="images/v2/f5878820210731d9.jpg" alt="Высоковольтный дизельный генератор MGE p500DN" loading="lazy"></a></div>
-        <h4><a href="p/60/60998147f9.html">Высоковольтный дизельный генератор MGE p500DN</a></h4>
-        <div class="meta">500 кВт · Hyundai/Doosan (Южная Корея) · Тип запуска: электростарт; Исполнение: открытое, контейнер; Вид: на раме, на шасси</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/60/60998147f9.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/ae/ae0af3e98d.html"><img src="images/v2/ec779833b6ee4c9b.jpg" alt="Высоковольтный дизельный генератор MGE p500DN в контейнере" loading="lazy"></a></div>
         <h4><a href="p/ae/ae0af3e98d.html">Высоковольтный дизельный генератор MGE p500DN в контейнере</a></h4>
         <div class="meta">500 кВт · Hyundai/Doosan (Южная Корея) · Тип запуска: электростарт; Исполнение: открытое, контейнер; Вид: на раме, на шасси</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/ae/ae0af3e98d.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
@@ -687,112 +704,91 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
         <div class="thumb"><a href="p/a8/a815bf55b3.html"><img src="images/v2/8d6f08414f38d0ed.jpg" alt="Высоковольтный дизельный генератор ТСС АД-500С-Т10500-1РМ9" loading="lazy"></a></div>
         <h4><a href="p/a8/a815bf55b3.html">Высоковольтный дизельный генератор ТСС АД-500С-Т10500-1РМ9</a></h4>
         <div class="meta">500 кВт · Baudouin (Франция) · Тип запуска: электростарт; Исполнение: открытое; Вид: на раме</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/a8/a815bf55b3.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/92/92042c759a.html"><img src="images/v2/d9659cfb9cd100da.jpg" alt="Высоковольтный дизельный генератор ТСС АД-500С-Т6300-1РМ9" loading="lazy"></a></div>
         <h4><a href="p/92/92042c759a.html">Высоковольтный дизельный генератор ТСС АД-500С-Т6300-1РМ9</a></h4>
         <div class="meta">500 кВт · Baudouin (Франция) · Тип запуска: электростарт; Исполнение: открытое; Вид: на раме</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/92/92042c759a.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/92/923ca5d7cd.html"><img src="images/v2/e69c564c0f3af028.jpg" alt="ДГУ Высоковольтный XONOX XNU 500C-10500-O" loading="lazy"></a></div>
-        <h4><a href="p/92/923ca5d7cd.html">ДГУ Высоковольтный XONOX XNU 500C-10500-O</a></h4>
-        <div class="meta">500 кВт · Cummins (Индия) · Тип запуска: электростарт; Исполнение: открытое, контейнер; Вид: на раме, на шасси</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/92/923ca5d7cd.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/c6/c6d230e175.html"><img src="images/v2/e69c564c0f3af028.jpg" alt="ДГУ Высоковольтный XONOX XNU 500C-6300-O" loading="lazy"></a></div>
         <h4><a href="p/c6/c6d230e175.html">ДГУ Высоковольтный XONOX XNU 500C-6300-O</a></h4>
         <div class="meta">500 кВт · Cummins (Индия) · Тип запуска: электростарт; Исполнение: открытое, контейнер; Вид: на раме, на шасси</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/c6/c6d230e175.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/20/20a63d794c.html"><img src="images/v2/59f946623f3551e3.jpg" alt="ДЭС Высоковольтный XONOX XNU 500D-10500-O" loading="lazy"></a></div>
         <h4><a href="p/20/20a63d794c.html">ДЭС Высоковольтный XONOX XNU 500D-10500-O</a></h4>
         <div class="meta">500 кВт · Hyundai/Doosan (Южная Корея) · Тип запуска: электростарт; Исполнение: открытое, контейнер; Вид: на раме, на шасси</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/20/20a63d794c.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/eb/eb2f3c4df0.html"><img src="images/v2/59f946623f3551e3.jpg" alt="ДЭС Высоковольтный XONOX XNU 500D-6300-O" loading="lazy"></a></div>
         <h4><a href="p/eb/eb2f3c4df0.html">ДЭС Высоковольтный XONOX XNU 500D-6300-O</a></h4>
         <div class="meta">500 кВт · Hyundai/Doosan (Южная Корея) · Тип запуска: электростарт; Исполнение: открытое, контейнер; Вид: на раме, на шасси</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/eb/eb2f3c4df0.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/00/00d8305220.html"><img src="images/v2/35dc144b94caa724.jpg" alt="ДГУ Высоковольтный ТСС АД-600С-Т10500-1РМ9" loading="lazy"></a></div>
         <h4><a href="p/00/00d8305220.html">ДГУ Высоковольтный ТСС АД-600С-Т10500-1РМ9</a></h4>
         <div class="meta">600 кВт · Baudouin (Франция) · Тип запуска: электростарт; Исполнение: открытое; Вид: на раме</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/00/00d8305220.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/73/736b61a619.html"><img src="images/v2/6a7d0e44f33dfaeb.jpg" alt="ДГУ Высоковольтный ТСС АД-600С-Т6300-1РМ9" loading="lazy"></a></div>
         <h4><a href="p/73/736b61a619.html">ДГУ Высоковольтный ТСС АД-600С-Т6300-1РМ9</a></h4>
         <div class="meta">600 кВт · Baudouin (Франция) · Тип запуска: электростарт; Исполнение: открытое; Вид: на раме</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/73/736b61a619.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/94/94fe012e5b.html"><img src="images/v2/9d79a6fbd6ff433c.jpg" alt="Высоковольтный дизельный генератор MGE p640CS в контейнере" loading="lazy"></a></div>
-        <h4><a href="p/94/94fe012e5b.html">Высоковольтный дизельный генератор MGE p640CS в контейнере</a></h4>
-        <div class="meta">640 кВт · Cummins (Индия) · Тип запуска: электростарт; Исполнение: открытое, контейнер; Вид: на раме, на шасси</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/94/94fe012e5b.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/20/208df8e151.html"><img src="images/v2/4fc697d48961c4ac.jpg" alt="Высоковольтный дизельный генератор MGE p640DN" loading="lazy"></a></div>
         <h4><a href="p/20/208df8e151.html">Высоковольтный дизельный генератор MGE p640DN</a></h4>
         <div class="meta">640 кВт · Hyundai/Doosan (Южная Корея) · Тип запуска: электростарт; Исполнение: открытое, контейнер; Вид: на раме, на шасси</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/20/208df8e151.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/eb/ebda8d787a.html"><img src="images/v2/5ac893f496c94b47.jpg" alt="Высоковольтный дизельный генератор MGE p640DN в контейнере" loading="lazy"></a></div>
         <h4><a href="p/eb/ebda8d787a.html">Высоковольтный дизельный генератор MGE p640DN в контейнере</a></h4>
         <div class="meta">640 кВт · Hyundai/Doosan (Южная Корея) · Тип запуска: электростарт; Исполнение: открытое, контейнер; Вид: на раме, на шасси</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/eb/ebda8d787a.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/9a/9a9d6feb15.html"><img src="images/v2/9d79a6fbd6ff433c.jpg" alt="Высоковольтный дизельный генератор XONOX XNU 640C-6300-O в контейнере" loading="lazy"></a></div>
         <h4><a href="p/9a/9a9d6feb15.html">Высоковольтный дизельный генератор XONOX XNU 640C-6300-O в контейнере</a></h4>
         <div class="meta">640 кВт · Cummins (Индия) · Тип запуска: электростарт; Исполнение: открытое, контейнер; Вид: на раме, на шасси</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/9a/9a9d6feb15.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/88/889e1731f0.html"><img src="images/v2/9d79a6fbd6ff433c.jpg" alt="Высоковольтный дизельный генератор XONOX XNU 640C1-6300-O в контейнере" loading="lazy"></a></div>
         <h4><a href="p/88/889e1731f0.html">Высоковольтный дизельный генератор XONOX XNU 640C1-6300-O в контейнере</a></h4>
         <div class="meta">640 кВт · Cummins (Индия) · Тип запуска: электростарт; Исполнение: открытое, контейнер; Вид: на раме, на шасси</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/88/889e1731f0.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/a5/a56cc54b40.html"><img src="images/v2/87b58ad002253d67.jpg" alt="Генератор Высоковольтный MGE p640CS" loading="lazy"></a></div>
         <h4><a href="p/a5/a56cc54b40.html">Генератор Высоковольтный MGE p640CS</a></h4>
         <div class="meta">640 кВт · Cummins (Индия) · Тип запуска: электростарт; Исполнение: открытое, контейнер; Вид: на раме, на шасси</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/a5/a56cc54b40.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/20/2064f8ab32.html"><img src="images/v2/4fc697d48961c4ac.jpg" alt="ДГУ Высоковольтный MGE p640DN" loading="lazy"></a></div>
-        <h4><a href="p/20/2064f8ab32.html">ДГУ Высоковольтный MGE p640DN</a></h4>
-        <div class="meta">640 кВт · Hyundai/Doosan (Южная Корея) · Тип запуска: электростарт; Исполнение: открытое, контейнер; Вид: на раме, на шасси</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
-        <div class="acts-row"><a class="order" href="p/20/2064f8ab32.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/ec/ec7d315bc6.html"><img src="images/v2/87b58ad002253d67.jpg" alt="Дизельная установка Высоковольтный MGE p640CS" loading="lazy"></a></div>
         <h4><a href="p/ec/ec7d315bc6.html">Дизельная установка Высоковольтный MGE p640CS</a></h4>
         <div class="meta">640 кВт · Cummins (Индия) · Тип запуска: электростарт; Исполнение: открытое, контейнер; Вид: на раме, на шасси</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/ec/ec7d315bc6.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
@@ -813,22 +809,15 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
         <div class="thumb"><a href="p/4f/4f25d733a2.html"><img src="images/v2/59f946623f3551e3.jpg" alt="Дизельная электростанция Высоковольтный XONOX XNU 640D-10500-O" loading="lazy"></a></div>
         <h4><a href="p/4f/4f25d733a2.html">Дизельная электростанция Высоковольтный XONOX XNU 640D-10500-O</a></h4>
         <div class="meta">640 кВт · Hyundai/Doosan (Южная Корея) · Тип запуска: электростарт; Исполнение: открытое, контейнер; Вид: на раме, на шасси</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/4f/4f25d733a2.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/c5/c5b3f22e80.html"><img src="images/v2/59f946623f3551e3.jpg" alt="Дизельная электростанция Высоковольтный XONOX XNU 640D-6300-O" loading="lazy"></a></div>
         <h4><a href="p/c5/c5b3f22e80.html">Дизельная электростанция Высоковольтный XONOX XNU 640D-6300-O</a></h4>
         <div class="meta">640 кВт · Hyundai/Doosan (Южная Корея) · Тип запуска: электростарт; Исполнение: открытое, контейнер; Вид: на раме, на шасси</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/c5/c5b3f22e80.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/c0/c049c5f859.html"><img src="images/v2/e69c564c0f3af028.jpg" alt="Дизельный электрогенератор Высоковольтный XONOX XNU 640C-10500-O" loading="lazy"></a></div>
-        <h4><a href="p/c0/c049c5f859.html">Дизельный электрогенератор Высоковольтный XONOX XNU 640C-10500-O</a></h4>
-        <div class="meta">640 кВт · Cummins (Индия) · Тип запуска: электростарт; Исполнение: открытое, контейнер; Вид: на раме</div>
-        <div class="price">12 972 135 ₽</div>
-        <div class="acts-row"><a class="order" href="p/c0/c049c5f859.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/cf/cff0e75b80.html"><img src="images/v2/e69c564c0f3af028.jpg" alt="Дизельный электрогенератор Высоковольтный XONOX XNU 640C1-10500-O" loading="lazy"></a></div>
@@ -841,14 +830,14 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
         <div class="thumb"><a href="p/d1/d17584e704.html"><img src="images/v2/fd106589b64e4646.jpg" alt="ДГУ Высоковольтный ТСС АД-700С-Т10500-1РМ9" loading="lazy"></a></div>
         <h4><a href="p/d1/d17584e704.html">ДГУ Высоковольтный ТСС АД-700С-Т10500-1РМ9</a></h4>
         <div class="meta">700 кВт · Baudouin (Франция) · Тип запуска: электростарт; Исполнение: открытое; Вид: на раме</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/d1/d17584e704.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/80/8023e116fd.html"><img src="images/v2/7353d545188f84b0.jpg" alt="ДЭС Высоковольтный ТСС АД-700С-Т6300-1РМ9" loading="lazy"></a></div>
         <h4><a href="p/80/8023e116fd.html">ДЭС Высоковольтный ТСС АД-700С-Т6300-1РМ9</a></h4>
         <div class="meta">700 кВт · Baudouin (Франция) · Тип запуска: электростарт; Исполнение: открытое; Вид: на раме</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/80/8023e116fd.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
@@ -866,13 +855,6 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
         <div class="acts-row"><a class="order" href="p/59/592de52d89.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/30/30e4538bef.html"><img src="images/v2/3b57c18bcba1337c.jpg" alt="Высоковольтный дизельный генератор MGE p800CS" loading="lazy"></a></div>
-        <h4><a href="p/30/30e4538bef.html">Высоковольтный дизельный генератор MGE p800CS</a></h4>
-        <div class="meta">800 кВт · Cummins (Индия) · Тип запуска: электростарт; Исполнение: открытое, контейнер; Вид: на раме, на шасси</div>
-        <div class="price">19 868 912 ₽</div>
-        <div class="acts-row"><a class="order" href="p/30/30e4538bef.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
         <div class="thumb"><a href="p/1b/1b3c2c1bc5.html"><img src="images/v2/9d79a6fbd6ff433c.jpg" alt="Высоковольтный дизельный генератор MGE p800CS в контейнере" loading="lazy"></a></div>
         <h4><a href="p/1b/1b3c2c1bc5.html">Высоковольтный дизельный генератор MGE p800CS в контейнере</a></h4>
         <div class="meta">800 кВт · Cummins (Индия) · Тип запуска: электростарт; Исполнение: открытое, контейнер; Вид: на раме, на шасси</div>
@@ -883,14 +865,14 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
         <div class="thumb"><a href="p/e7/e73ae1935f.html"><img src="images/v2/37c1dea949b5804f.jpg" alt="Высоковольтный дизельный генератор MGE p800PS" loading="lazy"></a></div>
         <h4><a href="p/e7/e73ae1935f.html">Высоковольтный дизельный генератор MGE p800PS</a></h4>
         <div class="meta">800 кВт · Perkins (Великобритания) · Тип запуска: электростарт; Исполнение: открытое, контейнер; Вид: на раме, на шасси</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/e7/e73ae1935f.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/60/60d297ca50.html"><img src="images/v2/9d79a6fbd6ff433c.jpg" alt="Высоковольтный дизельный генератор MGE p800PS в контейнере" loading="lazy"></a></div>
         <h4><a href="p/60/60d297ca50.html">Высоковольтный дизельный генератор MGE p800PS в контейнере</a></h4>
         <div class="meta">800 кВт · Perkins (Великобритания) · Тип запуска: электростарт; Исполнение: открытое, контейнер; Вид: на раме, на шасси</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/60/60d297ca50.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
@@ -908,13 +890,6 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
         <div class="acts-row"><a class="order" href="p/d2/d2f2f464ff.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/f4/f490e6625b.html"><img src="images/v2/e69c564c0f3af028.jpg" alt="ДГУ Высоковольтный XONOX XNU 800C-10500-O" loading="lazy"></a></div>
-        <h4><a href="p/f4/f490e6625b.html">ДГУ Высоковольтный XONOX XNU 800C-10500-O</a></h4>
-        <div class="meta">800 кВт · Cummins (Индия) · Тип запуска: электростарт; Исполнение: открытое, контейнер; Вид: на раме, на шасси</div>
-        <div class="price">19 868 912 ₽</div>
-        <div class="acts-row"><a class="order" href="p/f4/f490e6625b.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
         <div class="thumb"><a href="p/35/35a0c85b52.html"><img src="images/v2/e69c564c0f3af028.jpg" alt="ДГУ Высоковольтный XONOX XNU 800C-6300-O" loading="lazy"></a></div>
         <h4><a href="p/35/35a0c85b52.html">ДГУ Высоковольтный XONOX XNU 800C-6300-O</a></h4>
         <div class="meta">800 кВт · Cummins (Индия) · Тип запуска: электростарт; Исполнение: открытое, контейнер; Вид: на раме, на шасси</div>
@@ -925,21 +900,21 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
         <div class="thumb"><a href="p/ef/eff2457bda.html"><img src="images/v2/72ad4b798d1593a5.jpg" alt="ДЭС Высоковольтный ТСС АД-800С-Т10500-1РМ9" loading="lazy"></a></div>
         <h4><a href="p/ef/eff2457bda.html">ДЭС Высоковольтный ТСС АД-800С-Т10500-1РМ9</a></h4>
         <div class="meta">800 кВт · Baudouin (Франция) · Тип запуска: электростарт; Исполнение: открытое; Вид: на раме</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/ef/eff2457bda.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/6d/6db0b177a4.html"><img src="images/v2/19985eb6e6832ff0.jpg" alt="Дизель генератор Высоковольтный ТСС АД-800С-Т6300-1РМ9" loading="lazy"></a></div>
         <h4><a href="p/6d/6db0b177a4.html">Дизель генератор Высоковольтный ТСС АД-800С-Т6300-1РМ9</a></h4>
         <div class="meta">800 кВт · Baudouin (Франция) · Тип запуска: электростарт; Исполнение: открытое; Вид: на раме</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/6d/6db0b177a4.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/f5/f5979177c4.html"><img src="images/v2/37c1dea949b5804f.jpg" alt="Дизельная установка Высоковольтный MGE p800PS" loading="lazy"></a></div>
         <h4><a href="p/f5/f5979177c4.html">Дизельная установка Высоковольтный MGE p800PS</a></h4>
         <div class="meta">800 кВт · Perkins (Великобритания) · Тип запуска: электростарт; Исполнение: открытое, контейнер; Вид: на раме, на шасси</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/f5/f5979177c4.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
@@ -950,38 +925,31 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
         <div class="acts-row"><a class="order" href="p/76/76d9f00d87.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/2f/2f858c4483.html"><img src="images/v2/3b57c18bcba1337c.jpg" alt="Дизельный электрогенератор Высоковольтный MGE p800CS" loading="lazy"></a></div>
-        <h4><a href="p/2f/2f858c4483.html">Дизельный электрогенератор Высоковольтный MGE p800CS</a></h4>
-        <div class="meta">800 кВт · Cummins (Индия) · Тип запуска: электростарт; Исполнение: открытое, контейнер; Вид: на раме, на шасси</div>
-        <div class="price">19 868 912 ₽</div>
-        <div class="acts-row"><a class="order" href="p/2f/2f858c4483.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
         <div class="thumb"><a href="p/43/4369a6df9b.html"><img src="images/v2/061c48e497aaac33.jpg" alt="Дизель генератор Высоковольтный ТСС АД-900С-Т10500-1РМ9" loading="lazy"></a></div>
         <h4><a href="p/43/4369a6df9b.html">Дизель генератор Высоковольтный ТСС АД-900С-Т10500-1РМ9</a></h4>
         <div class="meta">900 кВт · Baudouin (Франция) · Тип запуска: электростарт; Исполнение: открытое; Вид: на раме</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/43/4369a6df9b.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/94/94ee67a45e.html"><img src="images/v2/f31eeeda0f47d7ba.jpg" alt="Дизель генератор Высоковольтный ТСС АД-900С-Т6300-1РМ9" loading="lazy"></a></div>
         <h4><a href="p/94/94ee67a45e.html">Дизель генератор Высоковольтный ТСС АД-900С-Т6300-1РМ9</a></h4>
         <div class="meta">900 кВт · Baudouin (Франция) · Тип запуска: электростарт; Исполнение: открытое; Вид: на раме</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/94/94ee67a45e.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/6b/6b1dfc106a.html"><img src="images/v2/26d4dce8decdfb24.jpg" alt="Высоковольтный дизельный генератор Energoprom EFYC 1250/10500" loading="lazy"></a></div>
         <h4><a href="p/6b/6b1dfc106a.html">Высоковольтный дизельный генератор Energoprom EFYC 1250/10500</a></h4>
         <div class="meta">1000 кВт · Yuchai · Тип запуска: электростарт; Исполнение: открытое, контейнер; Вид: на раме, на шасси</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/6b/6b1dfc106a.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/c2/c2a1b8977a.html"><img src="images/v2/7840f96e69158419.jpg" alt="Высоковольтный дизельный генератор Energoprom EFYC 1250/6300" loading="lazy"></a></div>
         <h4><a href="p/c2/c2a1b8977a.html">Высоковольтный дизельный генератор Energoprom EFYC 1250/6300</a></h4>
         <div class="meta">1000 кВт · Yuchai · Тип запуска: электростарт; Исполнение: открытое, контейнер; Вид: на раме, на шасси</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/c2/c2a1b8977a.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
@@ -992,17 +960,10 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
         <div class="acts-row"><a class="order" href="p/e6/e68d846a14.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/2a/2aeb6cc5f9.html"><img src="images/v2/4c71b7b496a301fe.jpg" alt="Высоковольтный дизельный генератор MGE p1000BN в контейнере" loading="lazy"></a></div>
-        <h4><a href="p/2a/2aeb6cc5f9.html">Высоковольтный дизельный генератор MGE p1000BN в контейнере</a></h4>
-        <div class="meta">1000 кВт · Baudouin (Франция)</div>
-        <div class="price">22 877 119 ₽</div>
-        <div class="acts-row"><a class="order" href="p/2a/2aeb6cc5f9.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
         <div class="thumb"><a href="p/84/84827767c9.html"><img src="images/v2/80488992253f76e9.jpg" alt="Высоковольтный дизельный генератор MGE p1000CS" loading="lazy"></a></div>
         <h4><a href="p/84/84827767c9.html">Высоковольтный дизельный генератор MGE p1000CS</a></h4>
         <div class="meta">1000 кВт · Cummins (Индия) · Тип запуска: электростарт; Исполнение: открытое, контейнер; Вид: на раме</div>
-        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
+        <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/84/84827767c9.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
@@ -1011,6 +972,76 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
         <div class="meta">1000 кВт · Cummins (Индия) · Тип запуска: электростарт; Исполнение: открытое, контейнер; Вид: на раме</div>
         <div class="price">26 402 924 ₽</div>
         <div class="acts-row"><a class="order" href="p/f9/f980b92c9b.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/3c/3ce4a3c63e.html"><img src="images/v2/735f0e8f4652c13d.jpg" alt="Высоковольтный дизельный генератор MGE p1000MH" loading="lazy"></a></div>
+        <h4><a href="p/3c/3ce4a3c63e.html">Высоковольтный дизельный генератор MGE p1000MH</a></h4>
+        <div class="meta">1000 кВт · Mitsubishi (Япония) · Тип запуска: электростарт; Исполнение: открытое, контейнер; Вид: на раме</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/3c/3ce4a3c63e.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/c5/c54250f4e7.html"><img src="images/v2/9d79a6fbd6ff433c.jpg" alt="Высоковольтный дизельный генератор MGE p1000MH в контейнере" loading="lazy"></a></div>
+        <h4><a href="p/c5/c54250f4e7.html">Высоковольтный дизельный генератор MGE p1000MH в контейнере</a></h4>
+        <div class="meta">1000 кВт · Mitsubishi (Япония) · Тип запуска: электростарт; Исполнение: открытое, контейнер; Вид: на раме</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/c5/c54250f4e7.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/3a/3abd7c8b12.html"><img src="images/v2/6d8ab7fdd7fd7118.jpg" alt="Высоковольтный дизельный генератор XONOX XNU 1000C-10500-O в контейнере" loading="lazy"></a></div>
+        <h4><a href="p/3a/3abd7c8b12.html">Высоковольтный дизельный генератор XONOX XNU 1000C-10500-O в контейнере</a></h4>
+        <div class="meta">1000 кВт · Cummins (Индия) · Тип запуска: электростарт; Исполнение: открытое, контейнер; Вид: на раме</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/3a/3abd7c8b12.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/43/4378fdf9a4.html"><img src="images/v2/6d8ab7fdd7fd7118.jpg" alt="Высоковольтный дизельный генератор XONOX XNU 1000C-6300-O в контейнере" loading="lazy"></a></div>
+        <h4><a href="p/43/4378fdf9a4.html">Высоковольтный дизельный генератор XONOX XNU 1000C-6300-O в контейнере</a></h4>
+        <div class="meta">1000 кВт · Cummins (Индия) · Тип запуска: электростарт; Исполнение: открытое, контейнер; Вид: на раме</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/43/4378fdf9a4.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/f7/f716dd0096.html"><img src="images/v2/6d8ab7fdd7fd7118.jpg" alt="Высоковольтный дизельный генератор XONOX XNU 1000C1-6300-O в контейнере" loading="lazy"></a></div>
+        <h4><a href="p/f7/f716dd0096.html">Высоковольтный дизельный генератор XONOX XNU 1000C1-6300-O в контейнере</a></h4>
+        <div class="meta">1000 кВт · Cummins (Индия) · Тип запуска: электростарт; Исполнение: открытое, контейнер; Вид: на раме</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/f7/f716dd0096.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/0b/0bc821cba7.html"><img src="images/v2/6d8ab7fdd7fd7118.jpg" alt="Высоковольтный дизельный генератор XONOX XNU 1000C2-10500-O в контейнере" loading="lazy"></a></div>
+        <h4><a href="p/0b/0bc821cba7.html">Высоковольтный дизельный генератор XONOX XNU 1000C2-10500-O в контейнере</a></h4>
+        <div class="meta">1000 кВт · Cummins (Индия) · Тип запуска: электростарт; Исполнение: открытое, контейнер; Вид: на раме</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/0b/0bc821cba7.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/60/6064780194.html"><img src="images/v2/6d8ab7fdd7fd7118.jpg" alt="Высоковольтный дизельный генератор XONOX XNU 1000C2-6300-O в контейнере" loading="lazy"></a></div>
+        <h4><a href="p/60/6064780194.html">Высоковольтный дизельный генератор XONOX XNU 1000C2-6300-O в контейнере</a></h4>
+        <div class="meta">1000 кВт · Cummins (Индия) · Тип запуска: электростарт; Исполнение: открытое, контейнер; Вид: на раме</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/60/6064780194.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/af/afc65c2333.html"><img src="images/v2/1b92a02f74fa6b6c.jpg" alt="Дизель генератор Высоковольтный MGE p1000BN" loading="lazy"></a></div>
+        <h4><a href="p/af/afc65c2333.html">Дизель генератор Высоковольтный MGE p1000BN</a></h4>
+        <div class="meta">1000 кВт · Baudouin (Франция) · Тип запуска: электростарт; Исполнение: открытое, контейнер; Вид: на раме, на шасси</div>
+        <div class="price">19 696 777 ₽</div>
+        <div class="acts-row"><a class="order" href="p/af/afc65c2333.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/5e/5e6aa3422c.html"><img src="images/v2/54c3bf35a42c6357.jpg" alt="Дизель генератор Высоковольтный ТСС АД-1000С-Т10500-1РМ9" loading="lazy"></a></div>
+        <h4><a href="p/5e/5e6aa3422c.html">Дизель генератор Высоковольтный ТСС АД-1000С-Т10500-1РМ9</a></h4>
+        <div class="meta">1000 кВт · Baudouin (Франция) · Тип запуска: электростарт; Исполнение: открытое; Вид: на раме</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/5e/5e6aa3422c.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/a6/a67ae33bb0.html"><img src="images/v2/e69c564c0f3af028.jpg" alt="Дизельная установка Высоковольтный XONOX XNU 1000C1-6300-O" loading="lazy"></a></div>
+        <h4><a href="p/a6/a67ae33bb0.html">Дизельная установка Высоковольтный XONOX XNU 1000C1-6300-O</a></h4>
+        <div class="meta">1000 кВт · Cummins (Индия) · Тип запуска: электростарт; Исполнение: открытое, контейнер; Вид: на раме</div>
+        <div class="price">24 832 168 ₽</div>
+        <div class="acts-row"><a class="order" href="p/a6/a67ae33bb0.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
     </div>
     <div class="pager">
@@ -1042,7 +1073,7 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
         <a href="index.html#contact">Заявка</a>
       </div>
     </div>
-    <div class="copy">© 2027 Энергорешение. Все права защищены. · <a href="login.html" style="color:inherit;text-decoration:underline">Вход для клиентов</a> Сайт-заглушка: телефон, email и адрес — временные.</div>
+    <div class="copy">© 2027 Энергорешение. Все права защищены. Сайт-заглушка: телефон, email и адрес — временные.</div>
   </div>
 </footer>
 <script>
@@ -1051,6 +1082,5 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
   });
 </script>
 <script src="ui.js" defer></script>
-<script src="kp.js" defer></script>
 </body>
 </html>
