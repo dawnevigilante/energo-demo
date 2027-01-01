@@ -121,3 +121,18 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
   .filts .flab{flex:none;padding-top:0}
   .filts .fstat{flex-direction:row}
 }
+
+/* --- живой поиск: выпадающая выборка под строкой --- */
+form.sg-wrap{position:relative}
+.sg-box{position:absolute;left:0;right:0;top:calc(100% + 6px);z-index:50;background:#fff;border:2px solid var(--black);box-shadow:0 18px 40px rgba(0,0,0,.18);max-height:70vh;overflow:auto;display:none}
+.sg-item{display:flex;align-items:center;gap:10px;padding:10px 12px;text-decoration:none;color:var(--black);border-bottom:1px solid #eee}
+.sg-item:hover,.sg-item.act{background:var(--off)}
+.sg-th{flex:none;width:44px;height:44px;background:#f4f2ea;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.sg-th img{width:100%;height:100%;object-fit:contain}
+.sg-t{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.sg-t b{font-size:14px;font-weight:700;line-height:1.25;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sg-t i{font-style:normal;font-size:12px;color:var(--grey)}
+.sg-p{flex:none;font-size:13px;font-weight:800;white-space:nowrap}
+.sg-all{display:block;padding:12px;font-size:14px;font-weight:800;color:var(--black);background:var(--yellow);text-decoration:none}
+.sg-none{padding:14px 12px;font-size:14px;color:var(--grey)}
+@media(max-width:520px){.sg-t b{white-space:normal}.sg-p{font-size:12px}}
