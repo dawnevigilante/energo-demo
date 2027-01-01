@@ -682,69 +682,76 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
   <div class="wrap">
         <div class="filts" id="filts" data-src="f-dizel.js">
       <div class="frow fsort"><span class="flbl">Сортировка</span><select id="sortsel" aria-label="Сортировка"><option value="">По умолчанию</option><option value="pa">Сначала дешевле</option><option value="pd">Сначала дороже</option><option value="kp">Сначала мощнее</option><option value="ka">Сначала слабее</option></select></div>
-      <div class="frow"><span class="flab">Мощность</span><div class="fchips"><button type="button" class="fch" data-grp="kw" data-f="kw" data-lo="0" data-hi="5" data-label="до 5 кВт">до 5 кВт <span>10</span></button><button type="button" class="fch" data-grp="kw" data-f="kw" data-lo="5" data-hi="15" data-label="5–15 кВт">5–15 кВт <span>327</span></button><button type="button" class="fch" data-grp="kw" data-f="kw" data-lo="15" data-hi="50" data-label="15–50 кВт">15–50 кВт <span>669</span></button><button type="button" class="fch" data-grp="kw" data-f="kw" data-lo="50" data-hi="150" data-label="50–150 кВт">50–150 кВт <span>698</span></button><button type="button" class="fch" data-grp="kw" data-f="kw" data-lo="150" data-hi="500" data-label="150–500 кВт">150–500 кВт <span>1 118</span></button><button type="button" class="fch" data-grp="kw" data-f="kw" data-lo="500" data-hi="99999" data-label="от 500 кВт">от 500 кВт <span>778</span></button></div></div>
-      <div class="frow"><span class="flab">Цена</span><div class="fchips"><button type="button" class="fch" data-grp="price" data-f="price" data-lo="0" data-hi="500000" data-label="до 500 тыс ₽">до 500 тыс ₽ <span>91</span></button><button type="button" class="fch" data-grp="price" data-f="price" data-lo="500000" data-hi="1500000" data-label="500 тыс – 1,5 млн ₽">500 тыс – 1,5 млн ₽ <span>441</span></button><button type="button" class="fch" data-grp="price" data-f="price" data-lo="1500000" data-hi="5000000" data-label="1,5–5 млн ₽">1,5–5 млн ₽ <span>779</span></button><button type="button" class="fch" data-grp="price" data-f="price" data-lo="5000000" data-hi="15000000" data-label="5–15 млн ₽">5–15 млн ₽ <span>435</span></button><button type="button" class="fch" data-grp="price" data-f="price" data-lo="15000000" data-hi="999999999999" data-label="от 15 млн ₽">от 15 млн ₽ <span>177</span></button><button type="button" class="fch" data-grp="price" data-zero="1" data-label="цена по запросу">цена по запросу <span>1 677</span></button></div></div>
-      <div class="frow"><span class="flab">Топливо</span><div class="fchips"><button type="button" class="fch" data-grp="fuel" data-b="1" data-label="дизель">дизель <span>3 599</span></button><button type="button" class="fch" data-grp="fuel" data-b="2" data-label="бензин">бензин <span>1</span></button></div></div>
-      <div class="frow"><span class="flab">Напряжение</span><div class="fchips"><button type="button" class="fch" data-grp="volt" data-b="4096" data-label="230 В">230 В <span>236</span></button><button type="button" class="fch" data-grp="volt" data-b="8192" data-label="400 В">400 В <span>3 361</span></button></div></div>
-      <div class="frow"><span class="flab">Исполнение</span><div class="fchips"><button type="button" class="fch" data-grp="enc" data-b="32" data-label="в кожухе">в кожухе <span>2 261</span></button><button type="button" class="fch" data-grp="enc" data-b="64" data-label="без кожуха">без кожуха <span>1 876</span></button><button type="button" class="fch" data-grp="enc" data-b="128" data-label="контейнер">контейнер <span>1 906</span></button></div></div>
-      <div class="frow"><span class="flab">Охлаждение</span><div class="fchips"><button type="button" class="fch" data-grp="cool" data-b="8" data-label="жидкостное">жидкостное <span>3 498</span></button><button type="button" class="fch" data-grp="cool" data-b="16" data-label="воздушное">воздушное <span>102</span></button></div></div>
-      <div class="frow"><span class="flab">Запуск</span><div class="fchips"><button type="button" class="fch" data-grp="start" data-b="256" data-label="электростартер">электростартер <span>3 587</span></button><button type="button" class="fch" data-grp="start" data-b="512" data-label="ручной">ручной <span>13</span></button></div></div>
-      <div class="frow"><span class="flab">АВР</span><div class="fchips"><button type="button" class="fch" data-grp="avr" data-b="1024" data-label="с АВР">с АВР <span>2 978</span></button><button type="button" class="fch" data-grp="avr" data-b="2048" data-label="без АВР">без АВР <span>622</span></button></div></div>
-      <div class="frow"><span class="flab">Частота</span><div class="fchips"><button type="button" class="fch" data-grp="freq" data-b="16384" data-label="50 Гц">50 Гц <span>3 561</span></button><button type="button" class="fch" data-grp="freq" data-b="32768" data-label="60 Гц">60 Гц <span>8</span></button></div></div>
-      <div class="frow"><span class="flab">Двигатель</span><div class="fchips"><button type="button" class="fch" data-grp="brand" data-s="Perkins" data-label="Perkins">Perkins <span>491</span></button><button type="button" class="fch" data-grp="brand" data-s="Cummins" data-label="Cummins">Cummins <span>403</span></button><button type="button" class="fch" data-grp="brand" data-s="Baudouin" data-label="Baudouin">Baudouin <span>334</span></button><button type="button" class="fch" data-grp="brand" data-s="Hyundai/Doosan" data-label="Hyundai/Doosan">Hyundai/Doosan <span>276</span></button><button type="button" class="fch" data-grp="brand" data-s="Iveco" data-label="Iveco">Iveco <span>203</span></button><button type="button" class="fch" data-grp="brand" data-s="Volvo" data-label="Volvo">Volvo <span>151</span></button><button type="button" class="fch" data-grp="brand" data-s="Deutz" data-label="Deutz">Deutz <span>143</span></button><button type="button" class="fch" data-grp="brand" data-s="Mitsubishi" data-label="Mitsubishi">Mitsubishi <span>142</span></button><button type="button" class="fch" data-grp="brand" data-s="SDEC" data-label="SDEC">SDEC <span>120</span></button><button type="button" class="fch" data-grp="brand" data-s="Ricardo" data-label="Ricardo">Ricardo <span>107</span></button><button type="button" class="fch" data-grp="brand" data-s="Yanmar" data-label="Yanmar">Yanmar <span>101</span></button><button type="button" class="fch" data-grp="brand" data-s="Yuchai" data-label="Yuchai">Yuchai <span>99</span></button></div></div>
+      <div class="frow"><span class="flab">Мощность</span><div class="fchips"><button type="button" class="fch" data-grp="kw" data-f="kw" data-lo="0" data-hi="5" data-label="до 5 кВт">до 5 кВт <span>11</span></button><button type="button" class="fch" data-grp="kw" data-f="kw" data-lo="5" data-hi="15" data-label="5–15 кВт">5–15 кВт <span>327</span></button><button type="button" class="fch" data-grp="kw" data-f="kw" data-lo="15" data-hi="50" data-label="15–50 кВт">15–50 кВт <span>669</span></button><button type="button" class="fch" data-grp="kw" data-f="kw" data-lo="50" data-hi="150" data-label="50–150 кВт">50–150 кВт <span>697</span></button><button type="button" class="fch" data-grp="kw" data-f="kw" data-lo="150" data-hi="500" data-label="150–500 кВт">150–500 кВт <span>1 118</span></button><button type="button" class="fch" data-grp="kw" data-f="kw" data-lo="500" data-hi="99999" data-label="от 500 кВт">от 500 кВт <span>778</span></button></div></div>
+      <div class="frow"><span class="flab">Цена</span><div class="fchips"><button type="button" class="fch" data-grp="price" data-f="price" data-lo="0" data-hi="500000" data-label="до 500 тыс ₽">до 500 тыс ₽ <span>82</span></button><button type="button" class="fch" data-grp="price" data-f="price" data-lo="500000" data-hi="1500000" data-label="500 тыс – 1,5 млн ₽">500 тыс – 1,5 млн ₽ <span>428</span></button><button type="button" class="fch" data-grp="price" data-f="price" data-lo="1500000" data-hi="5000000" data-label="1,5–5 млн ₽">1,5–5 млн ₽ <span>742</span></button><button type="button" class="fch" data-grp="price" data-f="price" data-lo="5000000" data-hi="15000000" data-label="5–15 млн ₽">5–15 млн ₽ <span>452</span></button><button type="button" class="fch" data-grp="price" data-f="price" data-lo="15000000" data-hi="999999999999" data-label="от 15 млн ₽">от 15 млн ₽ <span>189</span></button><button type="button" class="fch" data-grp="price" data-zero="1" data-label="цена по запросу">цена по запросу <span>1 707</span></button></div></div>
+      <div class="frow"><span class="flab">Топливо</span><div class="fchips"><button type="button" class="fch" data-grp="fuel" data-b="1" data-label="дизель">дизель <span>3 600</span></button></div></div>
+      <div class="frow"><span class="flab">Напряжение</span><div class="fchips"><button type="button" class="fch" data-grp="volt" data-b="4096" data-label="230 В">230 В <span>245</span></button><button type="button" class="fch" data-grp="volt" data-b="8192" data-label="400 В">400 В <span>3 355</span></button></div></div>
+      <div class="frow"><span class="flab">Исполнение</span><div class="fchips"><button type="button" class="fch" data-grp="enc" data-b="32" data-label="в кожухе">в кожухе <span>2 230</span></button><button type="button" class="fch" data-grp="enc" data-b="64" data-label="без кожуха">без кожуха <span>1 896</span></button><button type="button" class="fch" data-grp="enc" data-b="128" data-label="контейнер">контейнер <span>1 843</span></button></div></div>
+      <div class="frow"><span class="flab">Охлаждение</span><div class="fchips"><button type="button" class="fch" data-grp="cool" data-b="8" data-label="жидкостное">жидкостное <span>3 504</span></button><button type="button" class="fch" data-grp="cool" data-b="16" data-label="воздушное">воздушное <span>95</span></button></div></div>
+      <div class="frow"><span class="flab">Запуск</span><div class="fchips"><button type="button" class="fch" data-grp="start" data-b="256" data-label="электростартер">электростартер <span>3 590</span></button><button type="button" class="fch" data-grp="start" data-b="512" data-label="ручной">ручной <span>9</span></button></div></div>
+      <div class="frow"><span class="flab">АВР</span><div class="fchips"><button type="button" class="fch" data-grp="avr" data-b="1024" data-label="с АВР">с АВР <span>2 983</span></button><button type="button" class="fch" data-grp="avr" data-b="2048" data-label="без АВР">без АВР <span>617</span></button></div></div>
+      <div class="frow"><span class="flab">Частота</span><div class="fchips"><button type="button" class="fch" data-grp="freq" data-b="16384" data-label="50 Гц">50 Гц <span>3 568</span></button><button type="button" class="fch" data-grp="freq" data-b="32768" data-label="60 Гц">60 Гц <span>9</span></button></div></div>
+      <div class="frow"><span class="flab">Двигатель</span><div class="fchips"><button type="button" class="fch" data-grp="brand" data-s="Perkins" data-label="Perkins">Perkins <span>517</span></button><button type="button" class="fch" data-grp="brand" data-s="Cummins" data-label="Cummins">Cummins <span>399</span></button><button type="button" class="fch" data-grp="brand" data-s="Baudouin" data-label="Baudouin">Baudouin <span>334</span></button><button type="button" class="fch" data-grp="brand" data-s="Hyundai/Doosan" data-label="Hyundai/Doosan">Hyundai/Doosan <span>277</span></button><button type="button" class="fch" data-grp="brand" data-s="Iveco" data-label="Iveco">Iveco <span>191</span></button><button type="button" class="fch" data-grp="brand" data-s="Mitsubishi" data-label="Mitsubishi">Mitsubishi <span>148</span></button><button type="button" class="fch" data-grp="brand" data-s="Deutz" data-label="Deutz">Deutz <span>144</span></button><button type="button" class="fch" data-grp="brand" data-s="Volvo" data-label="Volvo">Volvo <span>141</span></button><button type="button" class="fch" data-grp="brand" data-s="SDEC" data-label="SDEC">SDEC <span>114</span></button><button type="button" class="fch" data-grp="brand" data-s="Weichai" data-label="Weichai">Weichai <span>103</span></button><button type="button" class="fch" data-grp="brand" data-s="Ricardo" data-label="Ricardo">Ricardo <span>100</span></button><button type="button" class="fch" data-grp="brand" data-s="Yanmar" data-label="Yanmar">Yanmar <span>99</span></button></div></div>
       <div class="frow fstat"><span class="fcount" id="fcount"></span><button type="button" class="freset" id="freset">Сбросить фильтры</button></div>
     </div>
     <div class="fmore" id="fmorewrap" hidden><button type="button" class="fmore-btn" id="fmore">Показать ещё</button></div>
     <script src="filters.js" defer></script>
     <div class="catalog">
       <div class="item">
-        <div class="thumb"><a href="p/65/65074c5515.html"><img src="images/v2/9cfc4d88b8869474.jpg" alt="Дизельный генератор Hertz HG 42 MM в контейнере" loading="lazy"></a></div>
-        <h4><a href="p/65/65074c5515.html">Дизельный генератор Hertz HG 42 MM в контейнере</a></h4>
-        <div class="meta">32 кВт · 400В · Mitsubishi (Япония)</div>
-        <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/65/65074c5515.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/80/803569d753.html"><img src="images/v2/8e8023dec1ffc1c5.jpg" alt="Дизельный генератор Hertz HG 44 DM в кожухе с АВР" loading="lazy"></a></div>
-        <h4><a href="p/80/803569d753.html">Дизельный генератор Hertz HG 44 DM в кожухе с АВР</a></h4>
-        <div class="meta">32 кВт · 400В · Deutz (Германия) · Тип запуска: АВР</div>
-        <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/80/803569d753.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/40/407568ed8d.html"><img src="images/v2/4be6814647aa73d4.jpg" alt="Дизельный генератор Hertz HG 44 PC в контейнере" loading="lazy"></a></div>
-        <h4><a href="p/40/407568ed8d.html">Дизельный генератор Hertz HG 44 PC в контейнере</a></h4>
-        <div class="meta">32 кВт · 400В · Perkins (Великобритания) · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер, кожух; Вид: на раме, на шасси</div>
-        <div class="price">1 871 078 ₽</div>
-        <div class="acts-row"><a class="order" href="p/40/407568ed8d.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/1f/1fe04f4b9a.html"><img src="images/v2/3fc9f6b4aea39f78.jpg" alt="Дизельный генератор Hertz HG 45 CH с АВР" loading="lazy"></a></div>
-        <h4><a href="p/1f/1fe04f4b9a.html">Дизельный генератор Hertz HG 45 CH с АВР</a></h4>
+        <div class="thumb"><a href="p/1d/1df2e0d49f.html"><img src="images/v2/afde22fc145f764c.jpg" alt="Дизельный генератор Hertz HG 41 CL в контейнере с АВР" loading="lazy"></a></div>
+        <h4><a href="p/1d/1df2e0d49f.html">Дизельный генератор Hertz HG 41 CL в контейнере с АВР</a></h4>
         <div class="meta">32 кВт · 400В · Cummins (Великобритания) · Тип запуска: АВР</div>
-        <div class="price">1 298 500 ₽</div>
-        <div class="acts-row"><a class="order" href="p/1f/1fe04f4b9a.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/6d/6dc7044609.html"><img src="images/v2/4be6814647aa73d4.jpg" alt="Дизельный генератор KOHLER-SDMO J44 в контейнере" loading="lazy"></a></div>
-        <h4><a href="p/6d/6dc7044609.html">Дизельный генератор KOHLER-SDMO J44 в контейнере</a></h4>
-        <div class="meta">32 кВт · 400В · John Deere (США) · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер, кожух; Вид: на раме, на шасси</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/6d/6dc7044609.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/1d/1df2e0d49f.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/5b/5ba17d17cd.html"><img src="images/v2/9cfc4d88b8869474.jpg" alt="Дизельный генератор KOHLER-SDMO K44 в контейнере с АВР" loading="lazy"></a></div>
-        <h4><a href="p/5b/5ba17d17cd.html">Дизельный генератор KOHLER-SDMO K44 в контейнере с АВР</a></h4>
+        <div class="thumb"><a href="p/ff/ff936676f6.html"><img src="images/v2/9cfc4d88b8869474.jpg" alt="Дизельный генератор Hertz HG 42 MM в контейнере с АВР" loading="lazy"></a></div>
+        <h4><a href="p/ff/ff936676f6.html">Дизельный генератор Hertz HG 42 MM в контейнере с АВР</a></h4>
+        <div class="meta">32 кВт · 400В · Mitsubishi (Япония) · Тип запуска: АВР</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/ff/ff936676f6.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/78/78386ef87d.html"><img src="images/v2/afde22fc145f764c.jpg" alt="Дизельный генератор Hertz HG 44 DM в контейнере" loading="lazy"></a></div>
+        <h4><a href="p/78/78386ef87d.html">Дизельный генератор Hertz HG 44 DM в контейнере</a></h4>
+        <div class="meta">32 кВт · 400В · Deutz (Германия)</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/78/78386ef87d.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/9b/9b34128e52.html"><img src="images/v2/9cfc4d88b8869474.jpg" alt="Дизельный генератор Hertz HG 44 PC в контейнере с АВР" loading="lazy"></a></div>
+        <h4><a href="p/9b/9b34128e52.html">Дизельный генератор Hertz HG 44 PC в контейнере с АВР</a></h4>
+        <div class="meta">32 кВт · 400В · Perkins (Великобритания) · Тип запуска: АВР</div>
+        <div class="price">2 163 203 ₽</div>
+        <div class="acts-row"><a class="order" href="p/9b/9b34128e52.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/d3/d333df4d22.html"><img src="images/v2/dffb9fd6518e9c9d.jpg" alt="Дизельный генератор Hertz HG 45 ML в кожухе" loading="lazy"></a></div>
+        <h4><a href="p/d3/d333df4d22.html">Дизельный генератор Hertz HG 45 ML в кожухе</a></h4>
+        <div class="meta">32 кВт · 400В · Mitsubishi (Япония)</div>
+        <div class="price">1 690 384 ₽</div>
+        <div class="acts-row"><a class="order" href="p/d3/d333df4d22.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/14/1416af6501.html"><img src="images/v2/9cfc4d88b8869474.jpg" alt="Дизельный генератор KOHLER-SDMO J44 в контейнере с АВР" loading="lazy"></a></div>
+        <h4><a href="p/14/1416af6501.html">Дизельный генератор KOHLER-SDMO J44 в контейнере с АВР</a></h4>
+        <div class="meta">32 кВт · 400В · John Deere (США) · Тип запуска: АВР</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/14/1416af6501.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/9b/9b0828288c.html"><img src="images/v2/4aafd778e1bf41df.jpg" alt="Дизельный генератор KOHLER-SDMO K44 с АВР" loading="lazy"></a></div>
+        <h4><a href="p/9b/9b0828288c.html">Дизельный генератор KOHLER-SDMO K44 с АВР</a></h4>
         <div class="meta">32 кВт · 400В · Kohler (Франция) · Тип запуска: АВР</div>
-        <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/5b/5ba17d17cd.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="price">1 591 181 ₽</div>
+        <div class="acts-row"><a class="order" href="p/9b/9b0828288c.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/19/19ae5fff98.html"><img src="images/v2/4be6814647aa73d4.jpg" alt="Дизельный генератор Leega LG44BD в контейнере" loading="lazy"></a></div>
-        <h4><a href="p/19/19ae5fff98.html">Дизельный генератор Leega LG44BD в контейнере</a></h4>
-        <div class="meta">32 кВт · 400В · Baudouin (Франция) · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер, кожух; Вид: на раме, на шасси</div>
-        <div class="price">1 270 091 ₽</div>
-        <div class="acts-row"><a class="order" href="p/19/19ae5fff98.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/3b/3b8158599b.html"><img src="images/v2/9cfc4d88b8869474.jpg" alt="Дизельный генератор Leega LG44BD в контейнере с АВР" loading="lazy"></a></div>
+        <h4><a href="p/3b/3b8158599b.html">Дизельный генератор Leega LG44BD в контейнере с АВР</a></h4>
+        <div class="meta">32 кВт · 400В · Baudouin (Франция) · Тип запуска: АВР</div>
+        <div class="price">1 768 521 ₽</div>
+        <div class="acts-row"><a class="order" href="p/3b/3b8158599b.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/d8/d804c35236.html"><img src="images/v2/9cfc4d88b8869474.jpg" alt="Дизельный генератор Leega LG44C1 в контейнере с АВР" loading="lazy"></a></div>
@@ -768,88 +775,88 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
         <div class="acts-row"><a class="order" href="p/fc/fcd957ddc3.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/32/3292f04eb1.html"><img src="images/v2/4be6814647aa73d4.jpg" alt="Дизельный генератор MVAE 44BO в контейнере" loading="lazy"></a></div>
-        <h4><a href="p/32/3292f04eb1.html">Дизельный генератор MVAE 44BO в контейнере</a></h4>
-        <div class="meta">32 кВт · 400В · Baudouin · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер, кожух; Вид: на раме, на шасси</div>
-        <div class="price">1 410 114 ₽</div>
-        <div class="acts-row"><a class="order" href="p/32/3292f04eb1.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/86/866a0dd7c6.html"><img src="images/v2/9cfc4d88b8869474.jpg" alt="Дизельный генератор MVAE 44BO в контейнере с АВР" loading="lazy"></a></div>
+        <h4><a href="p/86/866a0dd7c6.html">Дизельный генератор MVAE 44BO в контейнере с АВР</a></h4>
+        <div class="meta">32 кВт · 400В · Baudouin · Тип запуска: АВР</div>
+        <div class="price">1 630 271 ₽</div>
+        <div class="acts-row"><a class="order" href="p/86/866a0dd7c6.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/4f/4f4055bfcf.html"><img src="images/v2/f6ef20c92f2d237b.jpg" alt="Дизельный генератор Onis VISA D 41 CK (Stamford) в кожухе с АВР" loading="lazy"></a></div>
-        <h4><a href="p/4f/4f4055bfcf.html">Дизельный генератор Onis VISA D 41 CK (Stamford) в кожухе с АВР</a></h4>
-        <div class="meta">32 кВт · 400В · Deutz (Германия) · Тип запуска: АВР</div>
+        <div class="thumb"><a href="p/47/472b159ad9.html"><img src="images/v2/4be6814647aa73d4.jpg" alt="Дизельный генератор Onis VISA D 41 GO в контейнере" loading="lazy"></a></div>
+        <h4><a href="p/47/472b159ad9.html">Дизельный генератор Onis VISA D 41 GO в контейнере</a></h4>
+        <div class="meta">32 кВт · 400В · Deutz (Германия) · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер, кожух; Вид: на раме, на шасси</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/4f/4f4055bfcf.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/47/472b159ad9.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/d8/d8c2454b99.html"><img src="images/v2/8415abc9e5b2adbd.jpg" alt="Дизельный генератор Onis VISA JD 45 GX в кожухе" loading="lazy"></a></div>
-        <h4><a href="p/d8/d8c2454b99.html">Дизельный генератор Onis VISA JD 45 GX в кожухе</a></h4>
-        <div class="meta">32 кВт · 400В · John Deere (США)</div>
+        <div class="thumb"><a href="p/ad/adb540a3a5.html"><img src="images/v2/8415abc9e5b2adbd.jpg" alt="Дизельный генератор Onis VISA JD 45 GX в кожухе с АВР" loading="lazy"></a></div>
+        <h4><a href="p/ad/adb540a3a5.html">Дизельный генератор Onis VISA JD 45 GX в кожухе с АВР</a></h4>
+        <div class="meta">32 кВт · 400В · John Deere (США) · Тип запуска: АВР</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/d8/d8c2454b99.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/ad/adb540a3a5.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/dd/ddae3bbd51.html"><img src="images/v2/e61a5fbb85eaf32d.jpg" alt="Дизельный генератор Onis VISA P 41 GO с АВР" loading="lazy"></a></div>
-        <h4><a href="p/dd/ddae3bbd51.html">Дизельный генератор Onis VISA P 41 GO с АВР</a></h4>
-        <div class="meta">32 кВт · 400В · Perkins (Великобритания) · Тип запуска: АВР</div>
+        <div class="thumb"><a href="p/82/827dd6734a.html"><img src="images/v2/ad88a5a028ebaf84.jpg" alt="Дизельный генератор Onis VISA P 41 GX в кожухе" loading="lazy"></a></div>
+        <h4><a href="p/82/827dd6734a.html">Дизельный генератор Onis VISA P 41 GX в кожухе</a></h4>
+        <div class="meta">32 кВт · 400В · Perkins (Великобритания)</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/dd/ddae3bbd51.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/82/827dd6734a.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/a4/a41c02466d.html"><img src="images/v2/4be6814647aa73d4.jpg" alt="Дизельный генератор RID 40 E-SERIES в контейнере" loading="lazy"></a></div>
-        <h4><a href="p/a4/a41c02466d.html">Дизельный генератор RID 40 E-SERIES в контейнере</a></h4>
-        <div class="meta">32 кВт · 400В · Mitsubishi (Япония) · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер, кожух; Вид: на раме, на шасси</div>
+        <div class="thumb"><a href="p/96/96acf61ea6.html"><img src="images/v2/9cfc4d88b8869474.jpg" alt="Дизельный генератор RID 40 E-SERIES в контейнере с АВР" loading="lazy"></a></div>
+        <h4><a href="p/96/96acf61ea6.html">Дизельный генератор RID 40 E-SERIES в контейнере с АВР</a></h4>
+        <div class="meta">32 кВт · 400В · Mitsubishi (Япония) · Тип запуска: АВР</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/a4/a41c02466d.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/96/96acf61ea6.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/60/602f825c8e.html"><img src="images/v2/eb1afd2b268dada1.jpg" alt="Дизельный генератор RID 40 С-SERIES S в кожухе с АВР" loading="lazy"></a></div>
-        <h4><a href="p/60/602f825c8e.html">Дизельный генератор RID 40 С-SERIES S в кожухе с АВР</a></h4>
-        <div class="meta">32 кВт · 400В · Iveco (Италия) · Тип запуска: АВР</div>
+        <div class="thumb"><a href="p/14/1470a846e4.html"><img src="images/v2/9cfc4d88b8869474.jpg" alt="Дизельный генератор RID 40 С-SERIES в контейнере" loading="lazy"></a></div>
+        <h4><a href="p/14/1470a846e4.html">Дизельный генератор RID 40 С-SERIES в контейнере</a></h4>
+        <div class="meta">32 кВт · 400В · Iveco (Италия)</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/60/602f825c8e.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/14/1470a846e4.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/cb/cbe50f0070.html"><img src="images/v2/d4b4352280bb3a12.jpg" alt="Дизельный генератор Rensol RRS45HO" loading="lazy"></a></div>
-        <h4><a href="p/cb/cbe50f0070.html">Дизельный генератор Rensol RRS45HO</a></h4>
+        <div class="thumb"><a href="p/50/50352b5f58.html"><img src="images/v2/4be6814647aa73d4.jpg" alt="Дизельный генератор Rensol RRS45HO в контейнере" loading="lazy"></a></div>
+        <h4><a href="p/50/50352b5f58.html">Дизельный генератор Rensol RRS45HO в контейнере</a></h4>
         <div class="meta">32 кВт · 400В · SDEC · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер, кожух; Вид: на раме, на шасси</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/cb/cbe50f0070.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/50/50352b5f58.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/76/760eaebd05.html"><img src="images/v2/9cfc4d88b8869474.jpg" alt="Дизельный генератор Teksan TJ45PE в контейнере с АВР" loading="lazy"></a></div>
-        <h4><a href="p/76/760eaebd05.html">Дизельный генератор Teksan TJ45PE в контейнере с АВР</a></h4>
+        <div class="thumb"><a href="p/41/41adf62f0b.html"><img src="images/v2/d326f5b1814b79b4.jpg" alt="Дизельный генератор Teksan TJ45PE с АВР" loading="lazy"></a></div>
+        <h4><a href="p/41/41adf62f0b.html">Дизельный генератор Teksan TJ45PE с АВР</a></h4>
         <div class="meta">32 кВт · 400В · Perkins (Великобритания) · Тип запуска: АВР</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/76/760eaebd05.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/41/41adf62f0b.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/d7/d7fa679235.html"><img src="images/v2/9d8b941051a003d7.jpg" alt="Дизельный генератор Tide Power FB40-C1" loading="lazy"></a></div>
-        <h4><a href="p/d7/d7fa679235.html">Дизельный генератор Tide Power FB40-C1</a></h4>
-        <div class="meta">32 кВт · 400В · Cummins (Великобритания) · Тип запуска: электростарт, АВР; Исполнение: открытое, кожух; Вид: на раме</div>
-        <div class="price">966 841 ₽</div>
-        <div class="acts-row"><a class="order" href="p/d7/d7fa679235.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/13/1320140f5b.html"><img src="images/v2/9d8b941051a003d7.jpg" alt="Дизельный генератор Tide Power FB40-C1 Leroy Somer" loading="lazy"></a></div>
+        <h4><a href="p/13/1320140f5b.html">Дизельный генератор Tide Power FB40-C1 Leroy Somer</a></h4>
+        <div class="meta">32 кВт · 400В · Cummins (Великобритания) · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер, кожух; Вид: на раме, на шасси</div>
+        <div class="price">1 042 769 ₽</div>
+        <div class="acts-row"><a class="order" href="p/13/1320140f5b.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/6f/6fc349e9e6.html"><img src="images/v2/594cc6d51bd1824a.jpg" alt="Дизельный генератор Weican WE45WPS в кожухе" loading="lazy"></a></div>
-        <h4><a href="p/6f/6fc349e9e6.html">Дизельный генератор Weican WE45WPS в кожухе</a></h4>
-        <div class="meta">32 кВт · 400В · Weichai · Тип запуска: электростарт, АВР; Исполнение: кожух; Вид: на раме, на шасси</div>
-        <div class="price">859 323 ₽</div>
-        <div class="acts-row"><a class="order" href="p/6f/6fc349e9e6.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/cd/cd20adc598.html"><img src="images/v2/d2556f7cc34310e1.jpg" alt="Дизельный генератор Weichai WPG44" loading="lazy"></a></div>
+        <h4><a href="p/cd/cd20adc598.html">Дизельный генератор Weichai WPG44</a></h4>
+        <div class="meta">32 кВт · 400В · Weichai · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер, кожух; Вид: на раме, на шасси</div>
+        <div class="price">1 791 501 ₽</div>
+        <div class="acts-row"><a class="order" href="p/cd/cd20adc598.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/37/370870e75e.html"><img src="images/v2/15c85a0432de6c7b.jpg" alt="Дизельный генератор Welland WP45CH в кожухе с АВР" loading="lazy"></a></div>
-        <h4><a href="p/37/370870e75e.html">Дизельный генератор Welland WP45CH в кожухе с АВР</a></h4>
+        <div class="thumb"><a href="p/c2/c253eac3aa.html"><img src="images/v2/49c1ff763f08b076.jpg" alt="Дизельный генератор Welland WP45CH с АВР" loading="lazy"></a></div>
+        <h4><a href="p/c2/c253eac3aa.html">Дизельный генератор Welland WP45CH с АВР</a></h4>
         <div class="meta">32 кВт · 400В · Cummins (Великобритания) · Тип запуска: АВР</div>
-        <div class="price">1 704 718 ₽</div>
-        <div class="acts-row"><a class="order" href="p/37/370870e75e.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/c2/c253eac3aa.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/79/79c29f4dad.html"><img src="images/v2/45bf8cac3b4b2495.jpg" alt="Дизельный генератор XONOX XNA 32YA-230-S в кожухе" loading="lazy"></a></div>
-        <h4><a href="p/79/79c29f4dad.html">Дизельный генератор XONOX XNA 32YA-230-S в кожухе</a></h4>
-        <div class="meta">32 кВт · 230В · Yanmar (Япония) · Тип запуска: электростарт, АВР; Исполнение: кожух; Вид: на раме, на шасси</div>
-        <div class="price">1 216 966 ₽</div>
-        <div class="acts-row"><a class="order" href="p/79/79c29f4dad.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/be/be93eb8290.html"><img src="images/v2/5b23c1696ca37f4e.jpg" alt="Дизельный генератор XONOX XNA 32YA-O" loading="lazy"></a></div>
+        <h4><a href="p/be/be93eb8290.html">Дизельный генератор XONOX XNA 32YA-O</a></h4>
+        <div class="meta">32 кВт · 400В · Yanmar (Япония) · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер; Вид: на раме, на шасси</div>
+        <div class="price">957 875 ₽</div>
+        <div class="acts-row"><a class="order" href="p/be/be93eb8290.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/de/deba06a442.html"><img src="images/v2/4be6814647aa73d4.jpg" alt="Дизельный генератор XONOX XNM 32C-C в контейнере" loading="lazy"></a></div>
@@ -866,95 +873,95 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
         <div class="acts-row"><a class="order" href="p/3a/3ac0ad2b73.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/1a/1a5d4088f1.html"><img src="images/v2/e1a445de45dbd79a.jpg" alt="Дизельный генератор Zeus AD32-T400C" loading="lazy"></a></div>
-        <h4><a href="p/1a/1a5d4088f1.html">Дизельный генератор Zeus AD32-T400C</a></h4>
+        <div class="thumb"><a href="p/3e/3e6b6ebf43.html"><img src="images/v2/e1a445de45dbd79a.jpg" alt="Дизельный генератор Zeus AD32-T400C (Stamford)" loading="lazy"></a></div>
+        <h4><a href="p/3e/3e6b6ebf43.html">Дизельный генератор Zeus AD32-T400C (Stamford)</a></h4>
         <div class="meta">32 кВт · 400В · Cummins (Великобритания) · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер, кожух; Вид: на раме, на шасси</div>
         <div class="price">844 424 ₽</div>
-        <div class="acts-row"><a class="order" href="p/1a/1a5d4088f1.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/3e/3e6b6ebf43.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/26/26727ea4b8.html"><img src="images/v2/38926a07cc85595e.jpg" alt="Дизельный генератор Zeus AD32-T400C с АВР" loading="lazy"></a></div>
-        <h4><a href="p/26/26727ea4b8.html">Дизельный генератор Zeus AD32-T400C с АВР</a></h4>
-        <div class="meta">32 кВт · 400В · Cummins (Великобритания) · Тип запуска: АВР</div>
-        <div class="price">887 071 ₽</div>
-        <div class="acts-row"><a class="order" href="p/26/26727ea4b8.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/b8/b8b4d8827a.html"><img src="images/v2/b0691b74f7219ab3.jpg" alt="Дизельный генератор Азимут АД-32С-Т400-1РКМ15 в кожухе" loading="lazy"></a></div>
+        <h4><a href="p/b8/b8b4d8827a.html">Дизельный генератор Азимут АД-32С-Т400-1РКМ15 в кожухе</a></h4>
+        <div class="meta">32 кВт · 400В · Cummins</div>
+        <div class="price">972 073 ₽</div>
+        <div class="acts-row"><a class="order" href="p/b8/b8b4d8827a.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/7e/7e107331e2.html"><img src="images/v2/4be6814647aa73d4.jpg" alt="Дизельный генератор Азимут АД-32С-Т400-1РНМ28 в контейнере" loading="lazy"></a></div>
-        <h4><a href="p/7e/7e107331e2.html">Дизельный генератор Азимут АД-32С-Т400-1РНМ28 в контейнере</a></h4>
-        <div class="meta">32 кВт · 400В · Isuzu · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер, кожух; Вид: на раме, на шасси</div>
-        <div class="price">1 313 459 ₽</div>
-        <div class="acts-row"><a class="order" href="p/7e/7e107331e2.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/a3/a30b33c366.html"><img src="images/v2/4be6814647aa73d4.jpg" alt="Дизельный генератор Азимут АД-32С-Т400-1РНМ30 в контейнере" loading="lazy"></a></div>
+        <h4><a href="p/a3/a30b33c366.html">Дизельный генератор Азимут АД-32С-Т400-1РНМ30 в контейнере</a></h4>
+        <div class="meta">32 кВт · 400В · FAWDE · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер, кожух; Вид: на раме, на шасси</div>
+        <div class="price">1 195 664 ₽</div>
+        <div class="acts-row"><a class="order" href="p/a3/a30b33c366.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/ea/ea3520f39e.html"><img src="images/v2/305ef371291ab8cd.jpg" alt="Дизельный генератор Азимут АД-32С-Т400-2РМ19 с АВР" loading="lazy"></a></div>
-        <h4><a href="p/ea/ea3520f39e.html">Дизельный генератор Азимут АД-32С-Т400-2РМ19 с АВР</a></h4>
-        <div class="meta">32 кВт · 400В · Ricardo · Тип запуска: АВР</div>
-        <div class="price">454 505 ₽</div>
-        <div class="acts-row"><a class="order" href="p/ea/ea3520f39e.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/96/96ec2895eb.html"><img src="images/v2/1498eb7b8d595cad.jpg" alt="Дизельный генератор Азимут АД-32С-Т400-2РМ6 с АВР" loading="lazy"></a></div>
+        <h4><a href="p/96/96ec2895eb.html">Дизельный генератор Азимут АД-32С-Т400-2РМ6 с АВР</a></h4>
+        <div class="meta">32 кВт · 400В · Deutz · Тип запуска: АВР</div>
+        <div class="price">739 496 ₽</div>
+        <div class="acts-row"><a class="order" href="p/96/96ec2895eb.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/89/89a77851bd.html"><img src="images/v2/a47f8cd7e207d603.jpg" alt="Дизельный генератор Амперос АД 32-Т400 / 6110 в шумозащитном кожухе с АВР" loading="lazy"></a></div>
-        <h4><a href="p/89/89a77851bd.html">Дизельный генератор Амперос АД 32-Т400 / 6110 в шумозащитном кожухе с АВР</a></h4>
+        <div class="thumb"><a href="p/03/035b336bf2.html"><img src="images/v2/5c5d895e70effcf2.jpg" alt="Дизельный генератор Амперос АД 32-Т400 / 6110 с АВР" loading="lazy"></a></div>
+        <h4><a href="p/03/035b336bf2.html">Дизельный генератор Амперос АД 32-Т400 / 6110 с АВР</a></h4>
         <div class="meta">32 кВт · 400В · Амперос · Тип запуска: АВР</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/89/89a77851bd.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/03/035b336bf2.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/2c/2c639f35f4.html"><img src="images/v2/44303a7d582124e3.jpg" alt="Дизельный генератор ПСМ ADP-30" loading="lazy"></a></div>
-        <h4><a href="p/2c/2c639f35f4.html">Дизельный генератор ПСМ ADP-30</a></h4>
-        <div class="meta">32 кВт · 400В · Perkins · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер; Вид: на раме, на шасси</div>
+        <div class="thumb"><a href="p/c9/c996e960c7.html"><img src="images/v2/9cfc4d88b8869474.jpg" alt="Дизельный генератор ПСМ ADP-30 в контейнере" loading="lazy"></a></div>
+        <h4><a href="p/c9/c996e960c7.html">Дизельный генератор ПСМ ADP-30 в контейнере</a></h4>
+        <div class="meta">32 кВт · 400В · Perkins</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/2c/2c639f35f4.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/c9/c996e960c7.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/ab/abb2e1c061.html"><img src="images/v2/9cfc4d88b8869474.jpg" alt="Дизельный генератор ТСС АД-32С-Т400-2РНМ8 в контейнере с АВР" loading="lazy"></a></div>
-        <h4><a href="p/ab/abb2e1c061.html">Дизельный генератор ТСС АД-32С-Т400-2РНМ8 в контейнере с АВР</a></h4>
-        <div class="meta">32 кВт · 400В · Mitsubishi (Япония) · Тип запуска: АВР</div>
-        <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/ab/abb2e1c061.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/12/12f0f41991.html"><img src="images/v2/b18ef5f849e5264c.jpg" alt="Дизельный электрогенератор Aksa AJD 44" loading="lazy"></a></div>
+        <h4><a href="p/12/12f0f41991.html">Дизельный электрогенератор Aksa AJD 44</a></h4>
+        <div class="meta">32 кВт · 400В · John Deere (США) · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер, кожух; Вид: на раме, на шасси</div>
+        <div class="price">993 708 ₽</div>
+        <div class="acts-row"><a class="order" href="p/12/12f0f41991.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/7a/7af246c1a8.html"><img src="images/v2/f0e3922386d1f25a.jpg" alt="Электростанция ARKEN ARK-B 45" loading="lazy"></a></div>
-        <h4><a href="p/7a/7af246c1a8.html">Электростанция ARKEN ARK-B 45</a></h4>
-        <div class="meta">32 кВт · 400В · Baudouin (Франция) · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер, кожух; Вид: на раме, на шасси</div>
-        <div class="price">910 568 ₽</div>
-        <div class="acts-row"><a class="order" href="p/7a/7af246c1a8.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/b0/b0992c57c3.html"><img src="images/v2/c35767bb7ba219ad.jpg" alt="Электростанция ETVEL ED-44B в кожухе" loading="lazy"></a></div>
+        <h4><a href="p/b0/b0992c57c3.html">Электростанция ETVEL ED-44B в кожухе</a></h4>
+        <div class="meta">32 кВт · 400В · Baudouin (Франция) · Тип запуска: электростарт, АВР; Исполнение: кожух; Вид: на раме, на шасси</div>
+        <div class="price">2 469 105 ₽</div>
+        <div class="acts-row"><a class="order" href="p/b0/b0992c57c3.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/72/7284f57b38.html"><img src="images/v2/c35767bb7ba219ad.jpg" alt="Дизельный генератор ETVEL ED-45YD в кожухе" loading="lazy"></a></div>
-        <h4><a href="p/72/7284f57b38.html">Дизельный генератор ETVEL ED-45YD в кожухе</a></h4>
-        <div class="meta">32,7 кВт · 400В · Yangdong · Тип запуска: электростарт, АВР; Исполнение: кожух; Вид: на раме, на шасси</div>
-        <div class="price">2 518 488 ₽</div>
-        <div class="acts-row"><a class="order" href="p/72/7284f57b38.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/b3/b37c82e7e1.html"><img src="images/v2/dc12c2278f3273b8.jpg" alt="ДГУ Zeus AD33-T400A" loading="lazy"></a></div>
+        <h4><a href="p/b3/b37c82e7e1.html">ДГУ Zeus AD33-T400A</a></h4>
+        <div class="meta">32,8 кВт · 400В · Alimar (Турция) · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер, кожух; Вид: на раме, на шасси</div>
+        <div class="price">878 200 ₽</div>
+        <div class="acts-row"><a class="order" href="p/b3/b37c82e7e1.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/5e/5ee439c8e7.html"><img src="images/v2/cea03f0244a88521.jpg" alt="Дизельный генератор GMP 45YS в контейнере" loading="lazy"></a></div>
-        <h4><a href="p/5e/5ee439c8e7.html">Дизельный генератор GMP 45YS в контейнере</a></h4>
+        <div class="thumb"><a href="p/ee/ee3d871525.html"><img src="images/v2/d3c6024d3e439a98.jpg" alt="Дизельный генератор XONOX XNE 33YA-O" loading="lazy"></a></div>
+        <h4><a href="p/ee/ee3d871525.html">Дизельный генератор XONOX XNE 33YA-O</a></h4>
         <div class="meta">32,8 кВт · 400В · Yanmar (Япония) · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер, кожух; Вид: на раме, на шасси</div>
-        <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/5e/5ee439c8e7.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="price">1 045 942 ₽</div>
+        <div class="acts-row"><a class="order" href="p/ee/ee3d871525.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/d6/d65c90ef9d.html"><img src="images/v2/a14195fefcdd677c.jpg" alt="Дизель генератор Himoinsa HYW-40 T5" loading="lazy"></a></div>
-        <h4><a href="p/d6/d65c90ef9d.html">Дизель генератор Himoinsa HYW-40 T5</a></h4>
+        <div class="thumb"><a href="p/7d/7de02d9614.html"><img src="images/v2/a0e61c0a4c7be56f.jpg" alt="Дизельная установка Yanmar YH 550 DTLA-5R" loading="lazy"></a></div>
+        <h4><a href="p/7d/7de02d9614.html">Дизельная установка Yanmar YH 550 DTLA-5R</a></h4>
         <div class="meta">33 кВт · 400В · Yanmar (Япония) · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер, кожух; Вид: на раме, на шасси</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/d6/d65c90ef9d.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/7d/7de02d9614.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/b9/b968f8fb49.html"><img src="images/v2/b590207fe2733930.jpg" alt="Дизельный генератор Genbox KBT33T с АВР" loading="lazy"></a></div>
-        <h4><a href="p/b9/b968f8fb49.html">Дизельный генератор Genbox KBT33T с АВР</a></h4>
-        <div class="meta">33 кВт · 400В · Kubota (Япония) · Тип запуска: АВР</div>
-        <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/b9/b968f8fb49.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/e2/e216c87680.html"><img src="images/v2/4f74c182f420df34.jpg" alt="Дизельный генератор Genbox KBT33T-S в кожухе" loading="lazy"></a></div>
+        <h4><a href="p/e2/e216c87680.html">Дизельный генератор Genbox KBT33T-S в кожухе</a></h4>
+        <div class="meta">33 кВт · 400В · Kubota (Япония)</div>
+        <div class="price">2 269 800 ₽</div>
+        <div class="acts-row"><a class="order" href="p/e2/e216c87680.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/93/93cfd37e4b.html"><img src="images/v2/ea4bbad0d71b036e.jpg" alt="Дизельный генератор Himoinsa HYW-40 T5 в кожухе" loading="lazy"></a></div>
-        <h4><a href="p/93/93cfd37e4b.html">Дизельный генератор Himoinsa HYW-40 T5 в кожухе</a></h4>
-        <div class="meta">33 кВт · 400В · Yanmar (Япония)</div>
+        <div class="thumb"><a href="p/8c/8c1c1d4c8b.html"><img src="images/v2/ea4bbad0d71b036e.jpg" alt="Дизельный генератор Himoinsa HYW-40 T5 в кожухе с АВР" loading="lazy"></a></div>
+        <h4><a href="p/8c/8c1c1d4c8b.html">Дизельный генератор Himoinsa HYW-40 T5 в кожухе с АВР</a></h4>
+        <div class="meta">33 кВт · 400В · Yanmar (Япония) · Тип запуска: АВР</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/93/93cfd37e4b.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/8c/8c1c1d4c8b.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/55/55e6d94b22.html"><img src="images/v2/96305b626ff57540.jpg" alt="Дизельный генератор Leega LG45YM в кожухе с АВР" loading="lazy"></a></div>
@@ -964,102 +971,102 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
         <div class="acts-row"><a class="order" href="p/55/55e6d94b22.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/a7/a736e8c273.html"><img src="images/v2/a221f64bf3c08047.jpg" alt="Дизельный генератор Yanmar YH 550 DTLS-5B в кожухе с АВР" loading="lazy"></a></div>
-        <h4><a href="p/a7/a736e8c273.html">Дизельный генератор Yanmar YH 550 DTLS-5B в кожухе с АВР</a></h4>
-        <div class="meta">33 кВт · 400В · Yanmar (Япония) · Тип запуска: АВР</div>
-        <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/a7/a736e8c273.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/47/47b5d5579d.html"><img src="images/v2/94a12d9ad20518e0.jpg" alt="Дизельный электрогенератор TAFE Power TAF-P-30A в кожухе" loading="lazy"></a></div>
+        <h4><a href="p/47/47b5d5579d.html">Дизельный электрогенератор TAFE Power TAF-P-30A в кожухе</a></h4>
+        <div class="meta">33 кВт · TAFE Power (Индия) · Тип запуска: электростарт, АВР; Исполнение: кожух; Вид: на раме</div>
+        <div class="price">1 176 419 ₽</div>
+        <div class="acts-row"><a class="order" href="p/47/47b5d5579d.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/27/27c08cdc2c.html"><img src="images/v2/31130de1e1562d1e.jpg" alt="Дизельный генератор XONOX XNE 33P-O" loading="lazy"></a></div>
-        <h4><a href="p/27/27c08cdc2c.html">Дизельный генератор XONOX XNE 33P-O</a></h4>
-        <div class="meta">33,6 кВт · 400В · Perkins (Великобритания) · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер; Вид: на раме, на шасси</div>
-        <div class="price">879 757 ₽</div>
-        <div class="acts-row"><a class="order" href="p/27/27c08cdc2c.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/50/50d8480f02.html"><img src="images/v2/4be6814647aa73d4.jpg" alt="Дизельный генератор Вепрь АДС 45-Т400 РЯ2 в контейнере" loading="lazy"></a></div>
+        <h4><a href="p/50/50d8480f02.html">Дизельный генератор Вепрь АДС 45-Т400 РЯ2 в контейнере</a></h4>
+        <div class="meta">33,6 кВт · 400В · Yanmar (Япония) · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер, кожух; Вид: на раме, на шасси</div>
+        <div class="price">1 729 569 ₽</div>
+        <div class="acts-row"><a class="order" href="p/50/50d8480f02.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/d0/d0138794f2.html"><img src="images/v2/9cfc4d88b8869474.jpg" alt="Дизельный генератор PowerLink GMS42PX в контейнере с АВР" loading="lazy"></a></div>
-        <h4><a href="p/d0/d0138794f2.html">Дизельный генератор PowerLink GMS42PX в контейнере с АВР</a></h4>
+        <div class="thumb"><a href="p/9e/9ec5f0265b.html"><img src="images/v2/24f7f59790d8f4fa.jpg" alt="Дизельный генератор PowerLink GMS42PX с АВР" loading="lazy"></a></div>
+        <h4><a href="p/9e/9ec5f0265b.html">Дизельный генератор PowerLink GMS42PX с АВР</a></h4>
         <div class="meta">33,8 кВт · 400В · PowerLink · Тип запуска: АВР</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/d0/d0138794f2.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/9e/9ec5f0265b.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/d7/d707d9e906.html"><img src="images/v2/9a6c3e6c221de4be.jpg" alt="Дизельная электростанция ARKEN ARK-Q 50" loading="lazy"></a></div>
-        <h4><a href="p/d7/d707d9e906.html">Дизельная электростанция ARKEN ARK-Q 50</a></h4>
+        <div class="thumb"><a href="p/22/22b5f00fec.html"><img src="images/v2/4be6814647aa73d4.jpg" alt="Дизельный генератор ARKEN ARK-Q 50 в контейнере" loading="lazy"></a></div>
+        <h4><a href="p/22/22b5f00fec.html">Дизельный генератор ARKEN ARK-Q 50 в контейнере</a></h4>
         <div class="meta">34 кВт · 400В · Quanchai · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер, кожух; Вид: на раме, на шасси</div>
-        <div class="price">1 689 820 ₽</div>
-        <div class="acts-row"><a class="order" href="p/d7/d707d9e906.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="price">1 991 355 ₽</div>
+        <div class="acts-row"><a class="order" href="p/22/22b5f00fec.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/e3/e37f67f220.html"><img src="images/v2/89e32d2a4546d553.jpg" alt="Дизельный генератор Atlas Copco QIS 45 в кожухе" loading="lazy"></a></div>
-        <h4><a href="p/e3/e37f67f220.html">Дизельный генератор Atlas Copco QIS 45 в кожухе</a></h4>
-        <div class="meta">34 кВт · 400В · Kubota (Япония)</div>
-        <div class="price">2 519 028 ₽</div>
-        <div class="acts-row"><a class="order" href="p/e3/e37f67f220.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/9b/9bdbd6cd6c.html"><img src="images/v2/89e32d2a4546d553.jpg" alt="Дизельный генератор Atlas Copco QIS 45 в кожухе с АВР" loading="lazy"></a></div>
+        <h4><a href="p/9b/9bdbd6cd6c.html">Дизельный генератор Atlas Copco QIS 45 в кожухе с АВР</a></h4>
+        <div class="meta">34 кВт · 400В · Kubota (Япония) · Тип запуска: АВР</div>
+        <div class="price">2 574 027 ₽</div>
+        <div class="acts-row"><a class="order" href="p/9b/9bdbd6cd6c.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/d9/d98b43c178.html"><img src="images/v2/9cfc4d88b8869474.jpg" alt="Дизельный генератор Hertz HG 42 BC - 1 в контейнере с АВР" loading="lazy"></a></div>
-        <h4><a href="p/d9/d98b43c178.html">Дизельный генератор Hertz HG 42 BC - 1 в контейнере с АВР</a></h4>
+        <div class="thumb"><a href="p/9a/9a233ca465.html"><img src="images/v2/bafb524a516a23e9.jpg" alt="Дизельный генератор Hertz HG 42 BC - 1 с АВР" loading="lazy"></a></div>
+        <h4><a href="p/9a/9a233ca465.html">Дизельный генератор Hertz HG 42 BC - 1 с АВР</a></h4>
         <div class="meta">34 кВт · 230В · Baudouin (Франция) · Тип запуска: АВР</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/d9/d98b43c178.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/9a/9a233ca465.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/3d/3dbf187292.html"><img src="images/v2/f1cdedf8d8b501d2.jpg" alt="Дизельный генератор Leega LG46.5DE в кожухе" loading="lazy"></a></div>
-        <h4><a href="p/3d/3dbf187292.html">Дизельный генератор Leega LG46.5DE в кожухе</a></h4>
-        <div class="meta">34 кВт · 400В · Deutz (Германия)</div>
+        <div class="thumb"><a href="p/c6/c63a51d966.html"><img src="images/v2/f1cdedf8d8b501d2.jpg" alt="Дизельный генератор Leega LG46.5DE в кожухе с АВР" loading="lazy"></a></div>
+        <h4><a href="p/c6/c63a51d966.html">Дизельный генератор Leega LG46.5DE в кожухе с АВР</a></h4>
+        <div class="meta">34 кВт · 400В · Deutz (Германия) · Тип запуска: АВР</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/3d/3dbf187292.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/c6/c63a51d966.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/c9/c9bd44def0.html"><img src="images/v2/f9f09d061b2013a3.jpg" alt="Дизельный электрогенератор Pramac GSW45Y в кожухе" loading="lazy"></a></div>
-        <h4><a href="p/c9/c9bd44def0.html">Дизельный электрогенератор Pramac GSW45Y в кожухе</a></h4>
-        <div class="meta">34,74 кВт · 400В · Yanmar (Япония) · Тип запуска: электростарт, АВР; Исполнение: кожух; Вид: на раме, на шасси</div>
+        <div class="thumb"><a href="p/38/38fce87e0a.html"><img src="images/v2/25764ef3de2dd198.jpg" alt="Дизель генератор Pramac GSW45Y в кожухе" loading="lazy"></a></div>
+        <h4><a href="p/38/38fce87e0a.html">Дизель генератор Pramac GSW45Y в кожухе</a></h4>
+        <div class="meta">34,82 кВт · 400В · Yanmar (Япония) · Тип запуска: электростарт, АВР; Исполнение: кожух; Вид: на раме, на шасси</div>
         <div class="price">1 786 177 ₽</div>
-        <div class="acts-row"><a class="order" href="p/c9/c9bd44def0.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/38/38fce87e0a.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/8c/8c361d9301.html"><img src="images/v2/cea03f0244a88521.jpg" alt="Дизельный генератор WattStream WS55-CX в контейнере" loading="lazy"></a></div>
-        <h4><a href="p/8c/8c361d9301.html">Дизельный генератор WattStream WS55-CX в контейнере</a></h4>
-        <div class="meta">35 кВт · 400В · Cummins (Великобритания) · Тип запуска: электростарт; Исполнение: открытое, контейнер; Вид: на раме, на шасси</div>
+        <div class="thumb"><a href="p/db/db474b46c0.html"><img src="images/v2/6ee1c50ee1ef8924.jpg" alt="Дизельный генератор WattStream WS55-DZX-C в кожухе" loading="lazy"></a></div>
+        <h4><a href="p/db/db474b46c0.html">Дизельный генератор WattStream WS55-DZX-C в кожухе</a></h4>
+        <div class="meta">35 кВт · 400В · Deutz (Германия) · Тип запуска: электростарт, АВР; Исполнение: кожух; Вид: на раме, на шасси</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/8c/8c361d9301.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/db/db474b46c0.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/9b/9bbe67a841.html"><img src="images/v2/538741a4dda97577.jpg" alt="Дизельный генератор Амперос АД 35-Т400 P (Проф) в шумозащитном кожухе с АВР" loading="lazy"></a></div>
-        <h4><a href="p/9b/9bbe67a841.html">Дизельный генератор Амперос АД 35-Т400 P (Проф) в шумозащитном кожухе с АВР</a></h4>
+        <div class="thumb"><a href="p/a7/a7788e5905.html"><img src="images/v2/839777d79ee62da2.jpg" alt="Дизельный генератор Амперос АД 35-Т400 P (Проф) с АВР" loading="lazy"></a></div>
+        <h4><a href="p/a7/a7788e5905.html">Дизельный генератор Амперос АД 35-Т400 P (Проф) с АВР</a></h4>
         <div class="meta">35 кВт · 400В · Yangdong · Тип запуска: АВР</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/9b/9bbe67a841.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/a7/a7788e5905.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/6d/6dff397e79.html"><img src="images/v2/afde22fc145f764c.jpg" alt="Дизельный генератор ELCOS GE.YA.047/044.BF в контейнере с АВР" loading="lazy"></a></div>
-        <h4><a href="p/6d/6dff397e79.html">Дизельный генератор ELCOS GE.YA.047/044.BF в контейнере с АВР</a></h4>
-        <div class="meta">35,2 кВт · 230В · Yanmar (Япония) · Тип запуска: АВР</div>
-        <div class="price">3 019 858 ₽</div>
-        <div class="acts-row"><a class="order" href="p/6d/6dff397e79.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/08/088a0399e6.html"><img src="images/v2/46738f39293095e8.jpg" alt="Дизельный генератор ELCOS GE.YA.047/044.BF с АВР" loading="lazy"></a></div>
+        <h4><a href="p/08/088a0399e6.html">Дизельный генератор ELCOS GE.YA.047/044.BF с АВР</a></h4>
+        <div class="meta">35,2 кВт · 400В · Yanmar (Япония) · Тип запуска: АВР</div>
+        <div class="price">2 078 874 ₽</div>
+        <div class="acts-row"><a class="order" href="p/08/088a0399e6.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/10/104d5f4c84.html"><img src="images/v2/d0361b40de65cca8.jpg" alt="Дизельный электрогенератор ELCOS GE.YA.047/044.PRO в кожухе" loading="lazy"></a></div>
-        <h4><a href="p/10/104d5f4c84.html">Дизельный электрогенератор ELCOS GE.YA.047/044.PRO в кожухе</a></h4>
-        <div class="meta">35,2 кВт · 230В · Yanmar (Япония) · Тип запуска: электростарт, АВР; Исполнение: кожух; Вид: на раме, на шасси</div>
-        <div class="price">3 470 092 ₽</div>
-        <div class="acts-row"><a class="order" href="p/10/104d5f4c84.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/84/84b533d7b1.html"><img src="images/v2/f6d97fff174dddac.jpg" alt="Дизель генератор Pramac GBW45P" loading="lazy"></a></div>
+        <h4><a href="p/84/84b533d7b1.html">Дизель генератор Pramac GBW45P</a></h4>
+        <div class="meta">35,73 кВт · 400В · Perkins (Великобритания) · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер, кожух; Вид: на раме, на шасси</div>
+        <div class="price">1 406 793 ₽</div>
+        <div class="acts-row"><a class="order" href="p/84/84b533d7b1.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/80/801a51bcac.html"><img src="images/v2/97ef6e32f895614f.jpg" alt="Генератор Азимут АД-36С-Т400-1РМ18" loading="lazy"></a></div>
-        <h4><a href="p/80/801a51bcac.html">Генератор Азимут АД-36С-Т400-1РМ18</a></h4>
-        <div class="meta">36 кВт · 400В · Perkins · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер, кожух; Вид: на раме, на шасси</div>
-        <div class="price">1 249 021 ₽</div>
-        <div class="acts-row"><a class="order" href="p/80/801a51bcac.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/8e/8e666aa5e1.html"><img src="images/v2/c35767bb7ba219ad.jpg" alt="ДГУ ETVEL ED-50WP в кожухе" loading="lazy"></a></div>
+        <h4><a href="p/8e/8e666aa5e1.html">ДГУ ETVEL ED-50WP в кожухе</a></h4>
+        <div class="meta">36 кВт · 400В · Weichai · Тип запуска: электростарт, АВР; Исполнение: кожух; Вид: на раме, на шасси</div>
+        <div class="price">2 435 855 ₽</div>
+        <div class="acts-row"><a class="order" href="p/8e/8e666aa5e1.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/df/df446860ad.html"><img src="images/v2/c35767bb7ba219ad.jpg" alt="ДЭС ETVEL ED-50P в кожухе" loading="lazy"></a></div>
-        <h4><a href="p/df/df446860ad.html">ДЭС ETVEL ED-50P в кожухе</a></h4>
-        <div class="meta">36 кВт · 400В · Perkins (Великобритания) · Тип запуска: электростарт, АВР; Исполнение: кожух; Вид: на раме</div>
-        <div class="price">2 486 602 ₽</div>
-        <div class="acts-row"><a class="order" href="p/df/df446860ad.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/57/570a1759ab.html"><img src="images/v2/7b0bc0a15316d2ef.jpg" alt="ДЭС GMP 50BM" loading="lazy"></a></div>
+        <h4><a href="p/57/570a1759ab.html">ДЭС GMP 50BM</a></h4>
+        <div class="meta">36 кВт · 400В · Baudouin (Франция) · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер, кожух; Вид: на раме, на шасси</div>
+        <div class="price">559 558 ₽</div>
+        <div class="acts-row"><a class="order" href="p/57/570a1759ab.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/dd/dd16b14f14.html"><img src="images/v2/7d51d482f6818c5a.jpg" alt="Дизель генератор Goodmash GD50W" loading="lazy"></a></div>
@@ -1069,53 +1076,46 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
         <div class="acts-row"><a class="order" href="p/dd/dd16b14f14.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/24/2451466bf7.html"><img src="images/v2/475b1a6cb82c9ec2.jpg" alt="Дизельная генераторная установка Tide Power FB45-B Leroy Somer" loading="lazy"></a></div>
-        <h4><a href="p/24/2451466bf7.html">Дизельная генераторная установка Tide Power FB45-B Leroy Somer</a></h4>
-        <div class="meta">36 кВт · 400В · Baudouin (Франция) · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер, кожух; Вид: на раме, на шасси</div>
-        <div class="price">917 298 ₽</div>
-        <div class="acts-row"><a class="order" href="p/24/2451466bf7.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/68/686367a0fb.html"><img src="images/v2/a4145427bde5b7e4.jpg" alt="Дизельная электростанция Aksa APD 50 P" loading="lazy"></a></div>
-        <h4><a href="p/68/686367a0fb.html">Дизельная электростанция Aksa APD 50 P</a></h4>
-        <div class="meta">36 кВт · 400В · Perkins (Великобритания) · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер, кожух; Вид: на раме, на шасси</div>
-        <div class="price">987 089 ₽</div>
-        <div class="acts-row"><a class="order" href="p/68/686367a0fb.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/6d/6dceab4233.html"><img src="images/v2/f44d717f17b1acb3.jpg" alt="Дизельный генератор ARKEN ARK-B 50" loading="lazy"></a></div>
-        <h4><a href="p/6d/6dceab4233.html">Дизельный генератор ARKEN ARK-B 50</a></h4>
-        <div class="meta">36 кВт · 400В · Baudouin (Франция) · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер, кожух; Вид: на раме, на шасси</div>
-        <div class="price">910 568 ₽</div>
-        <div class="acts-row"><a class="order" href="p/6d/6dceab4233.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/2e/2e527bad44.html"><img src="images/v2/f29088bf3a93dccc.jpg" alt="Дизельный генератор Baysar PWX45X-1P в кожухе" loading="lazy"></a></div>
-        <h4><a href="p/2e/2e527bad44.html">Дизельный генератор Baysar PWX45X-1P в кожухе</a></h4>
-        <div class="meta">36 кВт · 400В · PowerLink · Тип запуска: электростарт, АВР; Исполнение: кожух; Вид: на раме, на шасси</div>
+        <div class="thumb"><a href="p/ac/acbedb327f.html"><img src="images/v2/9e4a28e694a404ba.jpg" alt="Дизельная генераторная установка Welland WPK36KT в кожухе" loading="lazy"></a></div>
+        <h4><a href="p/ac/acbedb327f.html">Дизельная генераторная установка Welland WPK36KT в кожухе</a></h4>
+        <div class="meta">36 кВт · 400В · Kubota (Япония) · Тип запуска: электростарт, АВР; Исполнение: кожух; Вид: на раме, на шасси</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/2e/2e527bad44.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/ac/acbedb327f.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/f0/f0e6c87b60.html"><img src="images/v2/9cfc4d88b8869474.jpg" alt="Дизельный генератор Caterpillar DE50E0 в контейнере с АВР" loading="lazy"></a></div>
-        <h4><a href="p/f0/f0e6c87b60.html">Дизельный генератор Caterpillar DE50E0 в контейнере с АВР</a></h4>
+        <div class="thumb"><a href="p/42/422f3f12af.html"><img src="images/v2/df0854667334ba71.jpg" alt="Дизельная электростанция Caterpillar DE50E0" loading="lazy"></a></div>
+        <h4><a href="p/42/422f3f12af.html">Дизельная электростанция Caterpillar DE50E0</a></h4>
+        <div class="meta">36 кВт · 400В · Caterpillar (Великобритания) · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер, кожух; Вид: на раме, на шасси</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/42/422f3f12af.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/ce/ce4bf2a63c.html"><img src="images/v2/4be6814647aa73d4.jpg" alt="Дизельный генератор ARKEN ARK-B 50 в контейнере" loading="lazy"></a></div>
+        <h4><a href="p/ce/ce4bf2a63c.html">Дизельный генератор ARKEN ARK-B 50 в контейнере</a></h4>
+        <div class="meta">36 кВт · 400В · Baudouin (Франция) · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер, кожух; Вид: на раме, на шасси</div>
+        <div class="price">1 255 517 ₽</div>
+        <div class="acts-row"><a class="order" href="p/ce/ce4bf2a63c.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/d9/d9dd902c71.html"><img src="images/v2/bf8f61e9685f1db4.jpg" alt="Дизельный генератор CTG 50P PRO в кожухе с АВР" loading="lazy"></a></div>
+        <h4><a href="p/d9/d9dd902c71.html">Дизельный генератор CTG 50P PRO в кожухе с АВР</a></h4>
+        <div class="meta">36 кВт · 400В · Perkins · Тип запуска: АВР</div>
+        <div class="price">2 149 100 ₽</div>
+        <div class="acts-row"><a class="order" href="p/d9/d9dd902c71.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/fe/fe8b6d347e.html"><img src="images/v2/98813cf8f3b2b9ae.jpg" alt="Дизельный генератор Caterpillar DE50E0 с АВР" loading="lazy"></a></div>
+        <h4><a href="p/fe/fe8b6d347e.html">Дизельный генератор Caterpillar DE50E0 с АВР</a></h4>
         <div class="meta">36 кВт · 400В · Caterpillar (Великобритания) · Тип запуска: АВР</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/f0/f0e6c87b60.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/fe/fe8b6d347e.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/de/de4f0d7b70.html"><img src="images/v2/eab7038f9418449a.jpg" alt="Дизельный генератор ELCOS GE.PK.051/046.PRO в кожухе с АВР" loading="lazy"></a></div>
-        <h4><a href="p/de/de4f0d7b70.html">Дизельный генератор ELCOS GE.PK.051/046.PRO в кожухе с АВР</a></h4>
+        <div class="thumb"><a href="p/1a/1a2ad93641.html"><img src="images/v2/4b7e500539093e66.jpg" alt="Дизельный генератор ELCOS GE.PK.051/046.SS в кожухе с АВР" loading="lazy"></a></div>
+        <h4><a href="p/1a/1a2ad93641.html">Дизельный генератор ELCOS GE.PK.051/046.SS в кожухе с АВР</a></h4>
         <div class="meta">36 кВт · 400В · Perkins (Великобритания) · Тип запуска: АВР</div>
-        <div class="price">3 450 209 ₽</div>
-        <div class="acts-row"><a class="order" href="p/de/de4f0d7b70.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/9b/9b0c2811e6.html"><img src="images/v2/c35767bb7ba219ad.jpg" alt="Дизельный генератор ETVEL ED-50B в кожухе" loading="lazy"></a></div>
-        <h4><a href="p/9b/9b0c2811e6.html">Дизельный генератор ETVEL ED-50B в кожухе</a></h4>
-        <div class="meta">36 кВт · 400В · Baudouin (Франция) · Тип запуска: электростарт, АВР; Исполнение: кожух; Вид: на раме, на шасси</div>
-        <div class="price">2 461 229 ₽</div>
-        <div class="acts-row"><a class="order" href="p/9b/9b0c2811e6.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="price">3 127 701 ₽</div>
+        <div class="acts-row"><a class="order" href="p/1a/1a2ad93641.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
     </div>
     <div class="pager">

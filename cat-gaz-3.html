@@ -682,28 +682,21 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
   <div class="wrap">
         <div class="filts" id="filts" data-src="f-gaz.js">
       <div class="frow fsort"><span class="flbl">Сортировка</span><select id="sortsel" aria-label="Сортировка"><option value="">По умолчанию</option><option value="pa">Сначала дешевле</option><option value="pd">Сначала дороже</option><option value="kp">Сначала мощнее</option><option value="ka">Сначала слабее</option></select></div>
-      <div class="frow"><span class="flab">Мощность</span><div class="fchips"><button type="button" class="fch" data-grp="kw" data-f="kw" data-lo="0" data-hi="5" data-label="до 5 кВт">до 5 кВт <span>2</span></button><button type="button" class="fch" data-grp="kw" data-f="kw" data-lo="5" data-hi="15" data-label="5–15 кВт">5–15 кВт <span>72</span></button><button type="button" class="fch" data-grp="kw" data-f="kw" data-lo="15" data-hi="50" data-label="15–50 кВт">15–50 кВт <span>52</span></button><button type="button" class="fch" data-grp="kw" data-f="kw" data-lo="50" data-hi="150" data-label="50–150 кВт">50–150 кВт <span>36</span></button><button type="button" class="fch" data-grp="kw" data-f="kw" data-lo="150" data-hi="500" data-label="150–500 кВт">150–500 кВт <span>42</span></button><button type="button" class="fch" data-grp="kw" data-f="kw" data-lo="500" data-hi="99999" data-label="от 500 кВт">от 500 кВт <span>11</span></button></div></div>
-      <div class="frow"><span class="flab">Цена</span><div class="fchips"><button type="button" class="fch" data-grp="price" data-f="price" data-lo="0" data-hi="500000" data-label="до 500 тыс ₽">до 500 тыс ₽ <span>41</span></button><button type="button" class="fch" data-grp="price" data-f="price" data-lo="500000" data-hi="1500000" data-label="500 тыс – 1,5 млн ₽">500 тыс – 1,5 млн ₽ <span>47</span></button><button type="button" class="fch" data-grp="price" data-f="price" data-lo="1500000" data-hi="5000000" data-label="1,5–5 млн ₽">1,5–5 млн ₽ <span>104</span></button><button type="button" class="fch" data-grp="price" data-f="price" data-lo="5000000" data-hi="15000000" data-label="5–15 млн ₽">5–15 млн ₽ <span>55</span></button><button type="button" class="fch" data-grp="price" data-f="price" data-lo="15000000" data-hi="999999999999" data-label="от 15 млн ₽">от 15 млн ₽ <span>14</span></button><button type="button" class="fch" data-grp="price" data-zero="1" data-label="цена по запросу">цена по запросу <span>299</span></button></div></div>
-      <div class="frow"><span class="flab">Топливо</span><div class="fchips"><button type="button" class="fch" data-grp="fuel" data-b="4" data-label="газ">газ <span>560</span></button></div></div>
-      <div class="frow"><span class="flab">Напряжение</span><div class="fchips"><button type="button" class="fch" data-grp="volt" data-b="4096" data-label="230 В">230 В <span>133</span></button><button type="button" class="fch" data-grp="volt" data-b="8192" data-label="400 В">400 В <span>427</span></button></div></div>
-      <div class="frow"><span class="flab">Исполнение</span><div class="fchips"><button type="button" class="fch" data-grp="enc" data-b="32" data-label="в кожухе">в кожухе <span>318</span></button><button type="button" class="fch" data-grp="enc" data-b="64" data-label="без кожуха">без кожуха <span>244</span></button><button type="button" class="fch" data-grp="enc" data-b="128" data-label="контейнер">контейнер <span>245</span></button></div></div>
-      <div class="frow"><span class="flab">Охлаждение</span><div class="fchips"><button type="button" class="fch" data-grp="cool" data-b="8" data-label="жидкостное">жидкостное <span>410</span></button><button type="button" class="fch" data-grp="cool" data-b="16" data-label="воздушное">воздушное <span>150</span></button></div></div>
-      <div class="frow"><span class="flab">Запуск</span><div class="fchips"><button type="button" class="fch" data-grp="start" data-b="256" data-label="электростартер">электростартер <span>557</span></button><button type="button" class="fch" data-grp="start" data-b="512" data-label="ручной">ручной <span>3</span></button></div></div>
-      <div class="frow"><span class="flab">АВР</span><div class="fchips"><button type="button" class="fch" data-grp="avr" data-b="1024" data-label="с АВР">с АВР <span>491</span></button><button type="button" class="fch" data-grp="avr" data-b="2048" data-label="без АВР">без АВР <span>69</span></button></div></div>
-      <div class="frow"><span class="flab">Частота</span><div class="fchips"><button type="button" class="fch" data-grp="freq" data-b="16384" data-label="50 Гц">50 Гц <span>560</span></button></div></div>
-      <div class="frow"><span class="flab">Двигатель</span><div class="fchips"><button type="button" class="fch" data-grp="brand" data-s="REG" data-label="REG">REG <span>102</span></button><button type="button" class="fch" data-grp="brand" data-s="Generac" data-label="Generac">Generac <span>99</span></button><button type="button" class="fch" data-grp="brand" data-s="Cummins" data-label="Cummins">Cummins <span>68</span></button><button type="button" class="fch" data-grp="brand" data-s="Genese" data-label="Genese">Genese <span>55</span></button><button type="button" class="fch" data-grp="brand" data-s="Robin-Subaru" data-label="Robin-Subaru">Robin-Subaru <span>25</span></button><button type="button" class="fch" data-grp="brand" data-s="Yuchai" data-label="Yuchai">Yuchai <span>25</span></button><button type="button" class="fch" data-grp="brand" data-s="ВАЗ" data-label="ВАЗ">ВАЗ <span>24</span></button><button type="button" class="fch" data-grp="brand" data-s="ЯМЗ" data-label="ЯМЗ">ЯМЗ <span>23</span></button><button type="button" class="fch" data-grp="brand" data-s="Honda" data-label="Honda">Honda <span>22</span></button><button type="button" class="fch" data-grp="brand" data-s="Hyundai/Doosan" data-label="Hyundai/Doosan">Hyundai/Doosan <span>18</span></button><button type="button" class="fch" data-grp="brand" data-s="General Motors" data-label="General Motors">General Motors <span>15</span></button><button type="button" class="fch" data-grp="brand" data-s="Briggs&amp;Stratton" data-label="Briggs&amp;Stratton">Briggs&amp;Stratton <span>14</span></button></div></div>
+      <div class="frow"><span class="flab">Мощность</span><div class="fchips"><button type="button" class="fch" data-grp="kw" data-f="kw" data-lo="0" data-hi="5" data-label="до 5 кВт">до 5 кВт <span>2</span></button><button type="button" class="fch" data-grp="kw" data-f="kw" data-lo="5" data-hi="15" data-label="5–15 кВт">5–15 кВт <span>75</span></button><button type="button" class="fch" data-grp="kw" data-f="kw" data-lo="15" data-hi="50" data-label="15–50 кВт">15–50 кВт <span>52</span></button><button type="button" class="fch" data-grp="kw" data-f="kw" data-lo="50" data-hi="150" data-label="50–150 кВт">50–150 кВт <span>36</span></button><button type="button" class="fch" data-grp="kw" data-f="kw" data-lo="150" data-hi="500" data-label="150–500 кВт">150–500 кВт <span>41</span></button><button type="button" class="fch" data-grp="kw" data-f="kw" data-lo="500" data-hi="99999" data-label="от 500 кВт">от 500 кВт <span>11</span></button></div></div>
+      <div class="frow"><span class="flab">Цена</span><div class="fchips"><button type="button" class="fch" data-grp="price" data-f="price" data-lo="0" data-hi="500000" data-label="до 500 тыс ₽">до 500 тыс ₽ <span>42</span></button><button type="button" class="fch" data-grp="price" data-f="price" data-lo="500000" data-hi="1500000" data-label="500 тыс – 1,5 млн ₽">500 тыс – 1,5 млн ₽ <span>47</span></button><button type="button" class="fch" data-grp="price" data-f="price" data-lo="1500000" data-hi="5000000" data-label="1,5–5 млн ₽">1,5–5 млн ₽ <span>115</span></button><button type="button" class="fch" data-grp="price" data-f="price" data-lo="5000000" data-hi="15000000" data-label="5–15 млн ₽">5–15 млн ₽ <span>54</span></button><button type="button" class="fch" data-grp="price" data-f="price" data-lo="15000000" data-hi="999999999999" data-label="от 15 млн ₽">от 15 млн ₽ <span>15</span></button><button type="button" class="fch" data-grp="price" data-zero="1" data-label="цена по запросу">цена по запросу <span>287</span></button></div></div>
+      <div class="frow"><span class="flab">Топливо</span><div class="fchips"><button type="button" class="fch" data-grp="fuel" data-b="2" data-label="бензин">бензин <span>4</span></button><button type="button" class="fch" data-grp="fuel" data-b="4" data-label="газ">газ <span>560</span></button></div></div>
+      <div class="frow"><span class="flab">Напряжение</span><div class="fchips"><button type="button" class="fch" data-grp="volt" data-b="4096" data-label="230 В">230 В <span>143</span></button><button type="button" class="fch" data-grp="volt" data-b="8192" data-label="400 В">400 В <span>417</span></button></div></div>
+      <div class="frow"><span class="flab">Исполнение</span><div class="fchips"><button type="button" class="fch" data-grp="enc" data-b="32" data-label="в кожухе">в кожухе <span>318</span></button><button type="button" class="fch" data-grp="enc" data-b="64" data-label="без кожуха">без кожуха <span>247</span></button><button type="button" class="fch" data-grp="enc" data-b="128" data-label="контейнер">контейнер <span>241</span></button></div></div>
+      <div class="frow"><span class="flab">Охлаждение</span><div class="fchips"><button type="button" class="fch" data-grp="cool" data-b="8" data-label="жидкостное">жидкостное <span>405</span></button><button type="button" class="fch" data-grp="cool" data-b="16" data-label="воздушное">воздушное <span>152</span></button></div></div>
+      <div class="frow"><span class="flab">Запуск</span><div class="fchips"><button type="button" class="fch" data-grp="start" data-b="256" data-label="электростартер">электростартер <span>555</span></button><button type="button" class="fch" data-grp="start" data-b="512" data-label="ручной">ручной <span>4</span></button></div></div>
+      <div class="frow"><span class="flab">АВР</span><div class="fchips"><button type="button" class="fch" data-grp="avr" data-b="1024" data-label="с АВР">с АВР <span>484</span></button><button type="button" class="fch" data-grp="avr" data-b="2048" data-label="без АВР">без АВР <span>76</span></button></div></div>
+      <div class="frow"><span class="flab">Частота</span><div class="fchips"><button type="button" class="fch" data-grp="freq" data-b="16384" data-label="50 Гц">50 Гц <span>557</span></button></div></div>
+      <div class="frow"><span class="flab">Двигатель</span><div class="fchips"><button type="button" class="fch" data-grp="brand" data-s="Generac" data-label="Generac">Generac <span>101</span></button><button type="button" class="fch" data-grp="brand" data-s="REG" data-label="REG">REG <span>99</span></button><button type="button" class="fch" data-grp="brand" data-s="Cummins" data-label="Cummins">Cummins <span>67</span></button><button type="button" class="fch" data-grp="brand" data-s="Genese" data-label="Genese">Genese <span>51</span></button><button type="button" class="fch" data-grp="brand" data-s="ВАЗ" data-label="ВАЗ">ВАЗ <span>26</span></button><button type="button" class="fch" data-grp="brand" data-s="Yuchai" data-label="Yuchai">Yuchai <span>24</span></button><button type="button" class="fch" data-grp="brand" data-s="Robin-Subaru" data-label="Robin-Subaru">Robin-Subaru <span>23</span></button><button type="button" class="fch" data-grp="brand" data-s="ЯМЗ" data-label="ЯМЗ">ЯМЗ <span>21</span></button><button type="button" class="fch" data-grp="brand" data-s="Honda" data-label="Honda">Honda <span>20</span></button><button type="button" class="fch" data-grp="brand" data-s="Briggs&amp;Stratton" data-label="Briggs&amp;Stratton">Briggs&amp;Stratton <span>17</span></button><button type="button" class="fch" data-grp="brand" data-s="Hyundai/Doosan" data-label="Hyundai/Doosan">Hyundai/Doosan <span>17</span></button><button type="button" class="fch" data-grp="brand" data-s="General Motors" data-label="General Motors">General Motors <span>13</span></button></div></div>
       <div class="frow fstat"><span class="fcount" id="fcount"></span><button type="button" class="freset" id="freset">Сбросить фильтры</button></div>
     </div>
     <div class="fmore" id="fmorewrap" hidden><button type="button" class="fmore-btn" id="fmore">Показать ещё</button></div>
     <script src="filters.js" defer></script>
     <div class="catalog">
-      <div class="item">
-        <div class="thumb"><a href="p/30/303dd7ea57.html"><img src="images/v2/847374299279fbaf.jpg" alt="Газовый генератор Genese GG35 в кожухе" loading="lazy"></a></div>
-        <h4><a href="p/30/303dd7ea57.html">Газовый генератор Genese GG35 в кожухе</a></h4>
-        <div class="meta">400В · Genese (Россия)</div>
-        <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/30/303dd7ea57.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
       <div class="item">
         <div class="thumb"><a href="p/05/055d5a79ef.html"><img src="images/v2/9cfc4d88b8869474.jpg" alt="Газовый генератор Genese GG35 в контейнере с АВР" loading="lazy"></a></div>
         <h4><a href="p/05/055d5a79ef.html">Газовый генератор Genese GG35 в контейнере с АВР</a></h4>
@@ -712,18 +705,18 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
         <div class="acts-row"><a class="order" href="p/05/055d5a79ef.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/10/100135444b.html"><img src="images/v2/10567ca895295c6c.jpg" alt="Газовый генератор Genese GG40 в кожухе с АВР" loading="lazy"></a></div>
-        <h4><a href="p/10/100135444b.html">Газовый генератор Genese GG40 в кожухе с АВР</a></h4>
-        <div class="meta">400В · Genese (Россия) · Тип запуска: АВР</div>
+        <div class="thumb"><a href="p/5e/5ec2922304.html"><img src="images/v2/10567ca895295c6c.jpg" alt="Газовый генератор Genese GG40 в кожухе" loading="lazy"></a></div>
+        <h4><a href="p/5e/5ec2922304.html">Газовый генератор Genese GG40 в кожухе</a></h4>
+        <div class="meta">400В · Genese (Россия)</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/10/100135444b.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/5e/5ec2922304.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/86/86a758e3a5.html"><img src="images/v2/a00bc56bb9fb3cc0.jpg" alt="Газовый генератор Genese GG40 с АВР" loading="lazy"></a></div>
-        <h4><a href="p/86/86a758e3a5.html">Газовый генератор Genese GG40 с АВР</a></h4>
+        <div class="thumb"><a href="p/10/1031281846.html"><img src="images/v2/9cfc4d88b8869474.jpg" alt="Газовый генератор Genese GG40 в контейнере с АВР" loading="lazy"></a></div>
+        <h4><a href="p/10/1031281846.html">Газовый генератор Genese GG40 в контейнере с АВР</a></h4>
         <div class="meta">400В · Genese (Россия) · Тип запуска: АВР</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/86/86a758e3a5.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/10/1031281846.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/26/26b63fb7a8.html"><img src="images/v2/1ea4267a506d5982.jpg" alt="Газовый генератор Genese GG50 в кожухе с АВР" loading="lazy"></a></div>
@@ -740,18 +733,18 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
         <div class="acts-row"><a class="order" href="p/ce/cefe705c03.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/2a/2a0eb7d8ad.html"><img src="images/v2/9cfc4d88b8869474.jpg" alt="Газовый генератор Genese GG60 в контейнере с АВР" loading="lazy"></a></div>
-        <h4><a href="p/2a/2a0eb7d8ad.html">Газовый генератор Genese GG60 в контейнере с АВР</a></h4>
+        <div class="thumb"><a href="p/ce/ce74e57d6d.html"><img src="images/v2/ec869e19c4908175.jpg" alt="Газовый генератор Genese GG60 в кожухе с АВР" loading="lazy"></a></div>
+        <h4><a href="p/ce/ce74e57d6d.html">Газовый генератор Genese GG60 в кожухе с АВР</a></h4>
         <div class="meta">400В · Genese (Россия) · Тип запуска: АВР</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/2a/2a0eb7d8ad.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/ce/ce74e57d6d.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/a3/a3acb34e34.html"><img src="images/v2/de8eea284e51f6f8.jpg" alt="Газовый генератор Genese GG70" loading="lazy"></a></div>
-        <h4><a href="p/a3/a3acb34e34.html">Газовый генератор Genese GG70</a></h4>
-        <div class="meta">400В · Genese (Россия)</div>
+        <div class="thumb"><a href="p/12/127919257d.html"><img src="images/v2/477b3ad349250bd0.jpg" alt="Газовый генератор Genese GG60 с АВР" loading="lazy"></a></div>
+        <h4><a href="p/12/127919257d.html">Газовый генератор Genese GG60 с АВР</a></h4>
+        <div class="meta">400В · Genese (Россия) · Тип запуска: АВР</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/a3/a3acb34e34.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/12/127919257d.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/a4/a42b3ea5b2.html"><img src="images/v2/74030b5378e67b8a.jpg" alt="Газовый генератор Genese GG70 в кожухе с АВР" loading="lazy"></a></div>
@@ -775,11 +768,11 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
         <div class="acts-row"><a class="order" href="p/81/8191acc797.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/1d/1da63b68c1.html"><img src="images/v2/9cfc4d88b8869474.jpg" alt="Газовый генератор Genese GG80 в контейнере" loading="lazy"></a></div>
-        <h4><a href="p/1d/1da63b68c1.html">Газовый генератор Genese GG80 в контейнере</a></h4>
-        <div class="meta">400В · Genese (Россия)</div>
+        <div class="thumb"><a href="p/3e/3e54ec75c2.html"><img src="images/v2/d6f6a0c40c47221b.jpg" alt="Газовый генератор Genese GG80 в кожухе с АВР" loading="lazy"></a></div>
+        <h4><a href="p/3e/3e54ec75c2.html">Газовый генератор Genese GG80 в кожухе с АВР</a></h4>
+        <div class="meta">400В · Genese (Россия) · Тип запуска: АВР</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/1d/1da63b68c1.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/3e/3e54ec75c2.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/ba/ba09e5c5b8.html"><img src="images/v2/a3229b835c5c4ce9.jpg" alt="Газовый генератор Genese GG80 с АВР" loading="lazy"></a></div>
@@ -803,11 +796,11 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
         <div class="acts-row"><a class="order" href="p/ac/ac6511b695.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/54/549f023826.html"><img src="images/v2/9cfc4d88b8869474.jpg" alt="Газовый генератор Genese GR60 в контейнере с АВР" loading="lazy"></a></div>
-        <h4><a href="p/54/549f023826.html">Газовый генератор Genese GR60 в контейнере с АВР</a></h4>
+        <div class="thumb"><a href="p/73/73af20f43f.html"><img src="images/v2/b2270d49f513b020.jpg" alt="Газовый генератор Genese GR60 в кожухе с АВР" loading="lazy"></a></div>
+        <h4><a href="p/73/73af20f43f.html">Газовый генератор Genese GR60 в кожухе с АВР</a></h4>
         <div class="meta">400В · Genese (Россия) · Тип запуска: АВР</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/54/549f023826.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/73/73af20f43f.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/bd/bd76eeb06a.html"><img src="images/v2/5243578f173f0bff.jpg" alt="Газовый генератор Genese Pro 10000 Neva в кожухе" loading="lazy"></a></div>
@@ -831,11 +824,11 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
         <div class="acts-row"><a class="order" href="p/72/72bffc5499.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/fa/fab4c1ab9a.html"><img src="images/v2/9e71fafc1a223e82.jpg" alt="Газовый генератор Genese Pro 12000 Neva с АВР" loading="lazy"></a></div>
-        <h4><a href="p/fa/fab4c1ab9a.html">Газовый генератор Genese Pro 12000 Neva с АВР</a></h4>
+        <div class="thumb"><a href="p/ef/efc1dc824c.html"><img src="images/v2/e07980e26791df00.jpg" alt="Газовый генератор Genese Pro 12000 Neva в контейнере с АВР" loading="lazy"></a></div>
+        <h4><a href="p/ef/efc1dc824c.html">Газовый генератор Genese Pro 12000 Neva в контейнере с АВР</a></h4>
         <div class="meta">230В · Robin-Subaru (Япония) · Тип запуска: АВР</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/fa/fab4c1ab9a.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/ef/efc1dc824c.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/3c/3c10b92f59.html"><img src="images/v2/ee5fd16d93c69a94.jpg" alt="Газовый генератор Genese Pro 17000 Neva в кожухе с АВР" loading="lazy"></a></div>
@@ -859,11 +852,11 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
         <div class="acts-row"><a class="order" href="p/20/20710af55d.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/34/345b1a1e77.html"><img src="images/v2/ed59739798fec6df.jpg" alt="Газовый генератор Genese Pro 22000 T Neva" loading="lazy"></a></div>
-        <h4><a href="p/34/345b1a1e77.html">Газовый генератор Genese Pro 22000 T Neva</a></h4>
-        <div class="meta">400В · Robin-Subaru (Япония)</div>
+        <div class="thumb"><a href="p/8c/8c18b67270.html"><img src="images/v2/0b59f794e8206d4d.jpg" alt="Газовый генератор Genese Pro 17000 T Neva с АВР" loading="lazy"></a></div>
+        <h4><a href="p/8c/8c18b67270.html">Газовый генератор Genese Pro 17000 T Neva с АВР</a></h4>
+        <div class="meta">400В · Kohler (США) · Тип запуска: АВР</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/34/345b1a1e77.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/8c/8c18b67270.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/17/17ed32a1ba.html"><img src="images/v2/1630c06e0095ecf2.jpg" alt="Газовый генератор Genese Pro 22000 T Neva в кожухе с АВР" loading="lazy"></a></div>
@@ -978,11 +971,11 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
         <div class="acts-row"><a class="order" href="p/59/59bd93ab48.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/b2/b2488d98e0.html"><img src="images/v2/2d7434a5ce78fdaa.jpg" alt="Газовый генератор Genese Standard 17000T Neva в кожухе" loading="lazy"></a></div>
-        <h4><a href="p/b2/b2488d98e0.html">Газовый генератор Genese Standard 17000T Neva в кожухе</a></h4>
-        <div class="meta">400В · Genese (Россия)</div>
+        <div class="thumb"><a href="p/fe/fe897ba929.html"><img src="images/v2/2d7434a5ce78fdaa.jpg" alt="Газовый генератор Genese Standard 17000T Neva в кожухе с АВР" loading="lazy"></a></div>
+        <h4><a href="p/fe/fe897ba929.html">Газовый генератор Genese Standard 17000T Neva в кожухе с АВР</a></h4>
+        <div class="meta">400В · Genese (Россия) · Тип запуска: АВР</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/b2/b2488d98e0.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/fe/fe897ba929.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/c3/c38aeece4f.html"><img src="images/v2/9cfc4d88b8869474.jpg" alt="Газовый генератор Genese Standard 17000T Neva в контейнере с АВР" loading="lazy"></a></div>
@@ -1006,11 +999,11 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
         <div class="acts-row"><a class="order" href="p/8f/8f2db8c21b.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/ff/ff91cc597c.html"><img src="images/v2/fb4bf4322fb99e88.jpg" alt="Газовый генератор Genese Standard 6250 Neva в кожухе с АВР" loading="lazy"></a></div>
-        <h4><a href="p/ff/ff91cc597c.html">Газовый генератор Genese Standard 6250 Neva в кожухе с АВР</a></h4>
+        <div class="thumb"><a href="p/38/380f81fccb.html"><img src="images/v2/89f8a6f7e6f83118.jpg" alt="Газовый генератор Genese Standard 6250 Neva с АВР" loading="lazy"></a></div>
+        <h4><a href="p/38/380f81fccb.html">Газовый генератор Genese Standard 6250 Neva с АВР</a></h4>
         <div class="meta">230В · Honda (Япония) · Тип запуска: АВР</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/ff/ff91cc597c.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/38/380f81fccb.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/c4/c459664ea8.html"><img src="images/v2/274ca26ffaf2251d.jpg" alt="Газовый генератор Genese Standard 7500 Neva в кожухе с АВР" loading="lazy"></a></div>
@@ -1034,11 +1027,11 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
         <div class="acts-row"><a class="order" href="p/33/334e0924cf.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/1b/1ba82ba2c4.html"><img src="images/v2/d8e4a1f4b6efb599.jpg" alt="Газовый генератор KOHLER-SDMO GZ100 в кожухе" loading="lazy"></a></div>
-        <h4><a href="p/1b/1ba82ba2c4.html">Газовый генератор KOHLER-SDMO GZ100 в кожухе</a></h4>
-        <div class="meta">400В · General Motors (США)</div>
+        <div class="thumb"><a href="p/92/9267fe33aa.html"><img src="images/v2/aa2244465827948e.jpg" alt="Газовый генератор KOHLER-SDMO GZ100 в кожухе с АВР" loading="lazy"></a></div>
+        <h4><a href="p/92/9267fe33aa.html">Газовый генератор KOHLER-SDMO GZ100 в кожухе с АВР</a></h4>
+        <div class="meta">400В · General Motors (США) · Тип запуска: АВР</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/1b/1ba82ba2c4.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/92/9267fe33aa.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/60/603605167b.html"><img src="images/v2/28c495a918a5790c.jpg" alt="Газовый генератор KOHLER-SDMO GZ100 в контейнере с АВР" loading="lazy"></a></div>
@@ -1062,11 +1055,11 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
         <div class="acts-row"><a class="order" href="p/6f/6f11acd6cf.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/9e/9e81cde9c2.html"><img src="images/v2/cbaa4d060bbe2320.jpg" alt="Газовый генератор KOHLER-SDMO GZ150 в кожухе" loading="lazy"></a></div>
-        <h4><a href="p/9e/9e81cde9c2.html">Газовый генератор KOHLER-SDMO GZ150 в кожухе</a></h4>
-        <div class="meta">400В · PSI (США)</div>
+        <div class="thumb"><a href="p/01/01086e6607.html"><img src="images/v2/186dc705f7a5ed8c.jpg" alt="Газовый генератор KOHLER-SDMO GZ150 в кожухе с АВР" loading="lazy"></a></div>
+        <h4><a href="p/01/01086e6607.html">Газовый генератор KOHLER-SDMO GZ150 в кожухе с АВР</a></h4>
+        <div class="meta">400В · PSI (США) · Тип запуска: АВР</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/9e/9e81cde9c2.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/01/01086e6607.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/1f/1f5d260223.html"><img src="images/v2/6dc360036031b47c.jpg" alt="Газовый генератор KOHLER-SDMO GZ150 с АВР" loading="lazy"></a></div>
@@ -1090,18 +1083,18 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
         <div class="acts-row"><a class="order" href="p/e2/e26eb2acd5.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/53/5373bed8d2.html"><img src="images/v2/72227b3c080d3796.jpg" alt="Газовый генератор KOHLER-SDMO GZ200 в кожухе" loading="lazy"></a></div>
-        <h4><a href="p/53/5373bed8d2.html">Газовый генератор KOHLER-SDMO GZ200 в кожухе</a></h4>
-        <div class="meta">400В · Hyundai/Doosan (Южная Корея)</div>
-        <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/53/5373bed8d2.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/21/217dc95461.html"><img src="images/v2/d69fdcd6b0d53b66.jpg" alt="Газовый генератор KOHLER-SDMO GZ200 в контейнере с АВР" loading="lazy"></a></div>
-        <h4><a href="p/21/217dc95461.html">Газовый генератор KOHLER-SDMO GZ200 в контейнере с АВР</a></h4>
+        <div class="thumb"><a href="p/d8/d86ceca00d.html"><img src="images/v2/8166d634c0963e7d.jpg" alt="Газовый генератор KOHLER-SDMO GZ200 в кожухе с АВР" loading="lazy"></a></div>
+        <h4><a href="p/d8/d86ceca00d.html">Газовый генератор KOHLER-SDMO GZ200 в кожухе с АВР</a></h4>
         <div class="meta">400В · Hyundai/Doosan (Южная Корея) · Тип запуска: АВР</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/21/217dc95461.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/d8/d86ceca00d.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/8c/8c38b4e6a1.html"><img src="images/v2/d180b4825cecf06d.jpg" alt="Газовый генератор KOHLER-SDMO GZ200 с АВР" loading="lazy"></a></div>
+        <h4><a href="p/8c/8c38b4e6a1.html">Газовый генератор KOHLER-SDMO GZ200 с АВР</a></h4>
+        <div class="meta">400В · Hyundai/Doosan (Южная Корея) · Тип запуска: АВР</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/8c/8c38b4e6a1.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/dc/dc8ce5dd22.html"><img src="images/v2/5c48b174bd130210.jpg" alt="Газовый генератор KOHLER-SDMO GZ250 в кожухе с АВР" loading="lazy"></a></div>
@@ -1116,6 +1109,13 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
         <div class="meta">400В · Hyundai/Doosan (Южная Корея) · Тип запуска: АВР</div>
         <div class="price">Цена по запросу</div>
         <div class="acts-row"><a class="order" href="p/8a/8ab035efd3.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/a4/a430646d07.html"><img src="images/v2/d46e9523286fb59a.jpg" alt="Газовый генератор KOHLER-SDMO GZ300 в контейнере с АВР" loading="lazy"></a></div>
+        <h4><a href="p/a4/a430646d07.html">Газовый генератор KOHLER-SDMO GZ300 в контейнере с АВР</a></h4>
+        <div class="meta">400В · Hyundai/Doosan (Южная Корея) · Тип запуска: АВР</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/a4/a430646d07.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
     </div>
     <div class="pager">

@@ -682,27 +682,48 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
   <div class="wrap">
         <div class="filts" id="filts" data-src="f-benzin.js">
       <div class="frow fsort"><span class="flbl">Сортировка</span><select id="sortsel" aria-label="Сортировка"><option value="">По умолчанию</option><option value="pa">Сначала дешевле</option><option value="pd">Сначала дороже</option><option value="kp">Сначала мощнее</option><option value="ka">Сначала слабее</option></select></div>
-      <div class="frow"><span class="flab">Мощность</span><div class="fchips"><button type="button" class="fch" data-grp="kw" data-f="kw" data-lo="0" data-hi="5" data-label="до 5 кВт">до 5 кВт <span>122</span></button><button type="button" class="fch" data-grp="kw" data-f="kw" data-lo="5" data-hi="15" data-label="5–15 кВт">5–15 кВт <span>577</span></button><button type="button" class="fch" data-grp="kw" data-f="kw" data-lo="15" data-hi="50" data-label="15–50 кВт">15–50 кВт <span>61</span></button></div></div>
-      <div class="frow"><span class="flab">Цена</span><div class="fchips"><button type="button" class="fch" data-grp="price" data-f="price" data-lo="0" data-hi="500000" data-label="до 500 тыс ₽">до 500 тыс ₽ <span>275</span></button><button type="button" class="fch" data-grp="price" data-f="price" data-lo="500000" data-hi="1500000" data-label="500 тыс – 1,5 млн ₽">500 тыс – 1,5 млн ₽ <span>67</span></button><button type="button" class="fch" data-grp="price" data-zero="1" data-label="цена по запросу">цена по запросу <span>418</span></button></div></div>
+      <div class="frow"><span class="flab">Мощность</span><div class="fchips"><button type="button" class="fch" data-grp="kw" data-f="kw" data-lo="0" data-hi="5" data-label="до 5 кВт">до 5 кВт <span>122</span></button><button type="button" class="fch" data-grp="kw" data-f="kw" data-lo="5" data-hi="15" data-label="5–15 кВт">5–15 кВт <span>578</span></button><button type="button" class="fch" data-grp="kw" data-f="kw" data-lo="15" data-hi="50" data-label="15–50 кВт">15–50 кВт <span>60</span></button></div></div>
+      <div class="frow"><span class="flab">Цена</span><div class="fchips"><button type="button" class="fch" data-grp="price" data-f="price" data-lo="0" data-hi="500000" data-label="до 500 тыс ₽">до 500 тыс ₽ <span>307</span></button><button type="button" class="fch" data-grp="price" data-f="price" data-lo="500000" data-hi="1500000" data-label="500 тыс – 1,5 млн ₽">500 тыс – 1,5 млн ₽ <span>65</span></button><button type="button" class="fch" data-grp="price" data-f="price" data-lo="1500000" data-hi="5000000" data-label="1,5–5 млн ₽">1,5–5 млн ₽ <span>1</span></button><button type="button" class="fch" data-grp="price" data-zero="1" data-label="цена по запросу">цена по запросу <span>387</span></button></div></div>
       <div class="frow"><span class="flab">Топливо</span><div class="fchips"><button type="button" class="fch" data-grp="fuel" data-b="2" data-label="бензин">бензин <span>760</span></button></div></div>
-      <div class="frow"><span class="flab">Напряжение</span><div class="fchips"><button type="button" class="fch" data-grp="volt" data-b="4096" data-label="230 В">230 В <span>467</span></button><button type="button" class="fch" data-grp="volt" data-b="8192" data-label="400 В">400 В <span>293</span></button></div></div>
-      <div class="frow"><span class="flab">Исполнение</span><div class="fchips"><button type="button" class="fch" data-grp="enc" data-b="32" data-label="в кожухе">в кожухе <span>135</span></button><button type="button" class="fch" data-grp="enc" data-b="64" data-label="без кожуха">без кожуха <span>533</span></button><button type="button" class="fch" data-grp="enc" data-b="128" data-label="контейнер">контейнер <span>449</span></button></div></div>
-      <div class="frow"><span class="flab">Охлаждение</span><div class="fchips"><button type="button" class="fch" data-grp="cool" data-b="8" data-label="жидкостное">жидкостное <span>4</span></button><button type="button" class="fch" data-grp="cool" data-b="16" data-label="воздушное">воздушное <span>756</span></button></div></div>
-      <div class="frow"><span class="flab">Запуск</span><div class="fchips"><button type="button" class="fch" data-grp="start" data-b="256" data-label="электростартер">электростартер <span>591</span></button><button type="button" class="fch" data-grp="start" data-b="512" data-label="ручной">ручной <span>170</span></button></div></div>
-      <div class="frow"><span class="flab">АВР</span><div class="fchips"><button type="button" class="fch" data-grp="avr" data-b="1024" data-label="с АВР">с АВР <span>554</span></button><button type="button" class="fch" data-grp="avr" data-b="2048" data-label="без АВР">без АВР <span>206</span></button></div></div>
-      <div class="frow"><span class="flab">Частота</span><div class="fchips"><button type="button" class="fch" data-grp="freq" data-b="16384" data-label="50 Гц">50 Гц <span>713</span></button></div></div>
-      <div class="frow"><span class="flab">Двигатель</span><div class="fchips"><button type="button" class="fch" data-grp="brand" data-s="Honda" data-label="Honda">Honda <span>249</span></button><button type="button" class="fch" data-grp="brand" data-s="Briggs&amp;Stratton" data-label="Briggs&amp;Stratton">Briggs&amp;Stratton <span>66</span></button><button type="button" class="fch" data-grp="brand" data-s="TSS" data-label="TSS">TSS <span>63</span></button><button type="button" class="fch" data-grp="brand" data-s="Амперос" data-label="Амперос">Амперос <span>62</span></button><button type="button" class="fch" data-grp="brand" data-s="Zongshen" data-label="Zongshen">Zongshen <span>52</span></button><button type="button" class="fch" data-grp="brand" data-s="Fubag" data-label="Fubag">Fubag <span>43</span></button><button type="button" class="fch" data-grp="brand" data-s="Robin-Subaru" data-label="Robin-Subaru">Robin-Subaru <span>42</span></button><button type="button" class="fch" data-grp="brand" data-s="Hyundai" data-label="Hyundai">Hyundai <span>41</span></button><button type="button" class="fch" data-grp="brand" data-s="Lifan" data-label="Lifan">Lifan <span>38</span></button><button type="button" class="fch" data-grp="brand" data-s="Kohler" data-label="Kohler">Kohler <span>31</span></button><button type="button" class="fch" data-grp="brand" data-s="Loncin" data-label="Loncin">Loncin <span>25</span></button><button type="button" class="fch" data-grp="brand" data-s="Yamaha" data-label="Yamaha">Yamaha <span>23</span></button></div></div>
+      <div class="frow"><span class="flab">Напряжение</span><div class="fchips"><button type="button" class="fch" data-grp="volt" data-b="4096" data-label="230 В">230 В <span>495</span></button><button type="button" class="fch" data-grp="volt" data-b="8192" data-label="400 В">400 В <span>265</span></button></div></div>
+      <div class="frow"><span class="flab">Исполнение</span><div class="fchips"><button type="button" class="fch" data-grp="enc" data-b="32" data-label="в кожухе">в кожухе <span>160</span></button><button type="button" class="fch" data-grp="enc" data-b="64" data-label="без кожуха">без кожуха <span>513</span></button><button type="button" class="fch" data-grp="enc" data-b="128" data-label="контейнер">контейнер <span>415</span></button></div></div>
+      <div class="frow"><span class="flab">Охлаждение</span><div class="fchips"><button type="button" class="fch" data-grp="cool" data-b="8" data-label="жидкостное">жидкостное <span>3</span></button><button type="button" class="fch" data-grp="cool" data-b="16" data-label="воздушное">воздушное <span>757</span></button></div></div>
+      <div class="frow"><span class="flab">Запуск</span><div class="fchips"><button type="button" class="fch" data-grp="start" data-b="256" data-label="электростартер">электростартер <span>563</span></button><button type="button" class="fch" data-grp="start" data-b="512" data-label="ручной">ручной <span>200</span></button></div></div>
+      <div class="frow"><span class="flab">АВР</span><div class="fchips"><button type="button" class="fch" data-grp="avr" data-b="1024" data-label="с АВР">с АВР <span>535</span></button><button type="button" class="fch" data-grp="avr" data-b="2048" data-label="без АВР">без АВР <span>225</span></button></div></div>
+      <div class="frow"><span class="flab">Частота</span><div class="fchips"><button type="button" class="fch" data-grp="freq" data-b="16384" data-label="50 Гц">50 Гц <span>720</span></button></div></div>
+      <div class="frow"><span class="flab">Двигатель</span><div class="fchips"><button type="button" class="fch" data-grp="brand" data-s="Honda" data-label="Honda">Honda <span>237</span></button><button type="button" class="fch" data-grp="brand" data-s="TSS" data-label="TSS">TSS <span>62</span></button><button type="button" class="fch" data-grp="brand" data-s="Амперос" data-label="Амперос">Амперос <span>55</span></button><button type="button" class="fch" data-grp="brand" data-s="A-iPower" data-label="A-iPower">A-iPower <span>53</span></button><button type="button" class="fch" data-grp="brand" data-s="Briggs&amp;Stratton" data-label="Briggs&amp;Stratton">Briggs&amp;Stratton <span>53</span></button><button type="button" class="fch" data-grp="brand" data-s="Zongshen" data-label="Zongshen">Zongshen <span>48</span></button><button type="button" class="fch" data-grp="brand" data-s="Fubag" data-label="Fubag">Fubag <span>45</span></button><button type="button" class="fch" data-grp="brand" data-s="Robin-Subaru" data-label="Robin-Subaru">Robin-Subaru <span>37</span></button><button type="button" class="fch" data-grp="brand" data-s="Lifan" data-label="Lifan">Lifan <span>35</span></button><button type="button" class="fch" data-grp="brand" data-s="Hyundai" data-label="Hyundai">Hyundai <span>31</span></button><button type="button" class="fch" data-grp="brand" data-s="Kohler" data-label="Kohler">Kohler <span>29</span></button><button type="button" class="fch" data-grp="brand" data-s="Loncin" data-label="Loncin">Loncin <span>26</span></button></div></div>
       <div class="frow fstat"><span class="fcount" id="fcount"></span><button type="button" class="freset" id="freset">Сбросить фильтры</button></div>
     </div>
     <div class="fmore" id="fmorewrap" hidden><button type="button" class="fmore-btn" id="fmore">Показать ещё</button></div>
     <script src="filters.js" defer></script>
     <div class="catalog">
       <div class="item">
-        <div class="thumb"><a href="p/b1/b1a3b3a8b2.html"><img src="images/v2/f6384e403ed0f5fd.jpg" alt="Бензиновый генератор Амперос LT 20000S-3 в шумозащитном кожухе с АВР" loading="lazy"></a></div>
-        <h4><a href="p/b1/b1a3b3a8b2.html">Бензиновый генератор Амперос LT 20000S-3 в шумозащитном кожухе с АВР</a></h4>
+        <div class="thumb"><a href="p/2f/2fc9121b76.html"><img src="images/v2/0a0761fed9bfb206.jpg" alt="Бензиновый генератор Амперос LT 20000E-3" loading="lazy"></a></div>
+        <h4><a href="p/2f/2fc9121b76.html">Бензиновый генератор Амперос LT 20000E-3</a></h4>
+        <div class="meta">16 кВт · Амперос · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер, кожух; Вид: на раме</div>
+        <div class="price">403 054 ₽</div>
+        <div class="acts-row"><a class="order" href="p/2f/2fc9121b76.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/e1/e10d24391c.html"><img src="images/v2/419c777e1d6eff00.jpg" alt="Бензиновый генератор Амперос LT 20000E-3 с АВР" loading="lazy"></a></div>
+        <h4><a href="p/e1/e10d24391c.html">Бензиновый генератор Амперос LT 20000E-3 с АВР</a></h4>
         <div class="meta">16 кВт · 400В · Амперос · Тип запуска: АВР</div>
+        <div class="price">450 080 ₽</div>
+        <div class="acts-row"><a class="order" href="p/e1/e10d24391c.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/52/52b81fe319.html"><img src="images/v2/f6384e403ed0f5fd.jpg" alt="Бензиновый генератор Амперос LT 20000S в шумозащитном кожухе с АВР" loading="lazy"></a></div>
+        <h4><a href="p/52/52b81fe319.html">Бензиновый генератор Амперос LT 20000S в шумозащитном кожухе с АВР</a></h4>
+        <div class="meta">16 кВт · 230В · Амперос · Тип запуска: АВР</div>
         <div class="price">592 670 ₽</div>
-        <div class="acts-row"><a class="order" href="p/b1/b1a3b3a8b2.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/52/52b81fe319.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/1c/1c9a304041.html"><img src="images/v2/f8de68212b1bc2ab.jpg" alt="Бензиновый генератор ТСС SGG 16000EH3LA" loading="lazy"></a></div>
+        <h4><a href="p/1c/1c9a304041.html">Бензиновый генератор ТСС SGG 16000EH3LA</a></h4>
+        <div class="meta">16 кВт · Loncin · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер; Вид: на раме</div>
+        <div class="price">454 736 ₽</div>
+        <div class="acts-row"><a class="order" href="p/1c/1c9a304041.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/bd/bd8a4dcd5c.html"><img src="images/v2/e07980e26791df00.jpg" alt="Бензиновый генератор ТСС SGG 16000EH3LA в контейнере с АВР" loading="lazy"></a></div>
@@ -712,53 +733,46 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
         <div class="acts-row"><a class="order" href="p/bd/bd8a4dcd5c.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/85/85d434299a.html"><img src="images/v2/84f52048869dcd8d.jpg" alt="Генератор бензиновый Zongshen PB 18000 E" loading="lazy"></a></div>
-        <h4><a href="p/85/85d434299a.html">Генератор бензиновый Zongshen PB 18000 E</a></h4>
-        <div class="meta">16 кВт · Zongshen · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер; Вид: на раме</div>
-        <div class="price">368 590 ₽</div>
-        <div class="acts-row"><a class="order" href="p/85/85d434299a.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/f1/f1c0f0c1d6.html"><img src="images/v2/b6405df2c8592ddc.jpg" alt="Бензиновый генератор ТСС SGG 17000EH3A в контейнере" loading="lazy"></a></div>
-        <h4><a href="p/f1/f1c0f0c1d6.html">Бензиновый генератор ТСС SGG 17000EH3A в контейнере</a></h4>
+        <div class="thumb"><a href="p/78/78b778b344.html"><img src="images/v2/cc7dececfe6dc431.jpg" alt="Бензиновый генератор ТСС SGG 17000EH3A" loading="lazy"></a></div>
+        <h4><a href="p/78/78b778b344.html">Бензиновый генератор ТСС SGG 17000EH3A</a></h4>
         <div class="meta">16,5 кВт · Lifan · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер; Вид: на раме</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/f1/f1c0f0c1d6.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/78/78b778b344.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/90/9000e36000.html"><img src="images/v2/cc77d1cc27bfafe6.jpg" alt="Бензиновый генератор ТСС SGG 17000EH3U" loading="lazy"></a></div>
-        <h4><a href="p/90/9000e36000.html">Бензиновый генератор ТСС SGG 17000EH3U</a></h4>
-        <div class="meta">16,5 кВт · Lifan · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер; Вид: на раме</div>
-        <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/90/9000e36000.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/d6/d6b0a15bba.html"><img src="images/v2/e07980e26791df00.jpg" alt="Бензиновый генератор ТСС SGG 17000EH3U в контейнере с АВР" loading="lazy"></a></div>
-        <h4><a href="p/d6/d6b0a15bba.html">Бензиновый генератор ТСС SGG 17000EH3U в контейнере с АВР</a></h4>
+        <div class="thumb"><a href="p/2e/2e8d4f1f8b.html"><img src="images/v2/e07980e26791df00.jpg" alt="Бензиновый генератор ТСС SGG 17000EH3A в контейнере с АВР" loading="lazy"></a></div>
+        <h4><a href="p/2e/2e8d4f1f8b.html">Бензиновый генератор ТСС SGG 17000EH3A в контейнере с АВР</a></h4>
         <div class="meta">16,5 кВт · 400В · Lifan · Тип запуска: АВР</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/d6/d6b0a15bba.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/2e/2e8d4f1f8b.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/68/680286cc8a.html"><img src="images/v2/3e5986059a883f44.jpg" alt="Бензиновый генератор CTG CX20000A" loading="lazy"></a></div>
-        <h4><a href="p/68/680286cc8a.html">Бензиновый генератор CTG CX20000A</a></h4>
-        <div class="meta">17 кВт · Lifan · Тип запуска: ручной; Исполнение: открытое, контейнер; Вид: на раме</div>
-        <div class="price">323 569 ₽</div>
-        <div class="acts-row"><a class="order" href="p/68/680286cc8a.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/d1/d1f8f0615a.html"><img src="images/v2/b6405df2c8592ddc.jpg" alt="Бензиновый генератор ТСС SGG 17000EH3U в контейнере" loading="lazy"></a></div>
+        <h4><a href="p/d1/d1f8f0615a.html">Бензиновый генератор ТСС SGG 17000EH3U в контейнере</a></h4>
+        <div class="meta">16,5 кВт · Lifan · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер; Вид: на раме</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/d1/d1f8f0615a.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/34/34c4b8f686.html"><img src="images/v2/0b2bfbc593e7301d.jpg" alt="Бензиновый генератор CTG CX20000TA с АВР" loading="lazy"></a></div>
-        <h4><a href="p/34/34c4b8f686.html">Бензиновый генератор CTG CX20000TA с АВР</a></h4>
+        <div class="thumb"><a href="p/0b/0b92045a96.html"><img src="images/v2/f2e2279bc81faf62.jpg" alt="Бензиновый генератор ТСС SGG 17000EH3U с АВР" loading="lazy"></a></div>
+        <h4><a href="p/0b/0b92045a96.html">Бензиновый генератор ТСС SGG 17000EH3U с АВР</a></h4>
+        <div class="meta">16,5 кВт · 400В · Lifan · Тип запуска: АВР</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/0b/0b92045a96.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/e3/e379a9f6b9.html"><img src="images/v2/e07980e26791df00.jpg" alt="Бензиновый генератор CTG CX20000TA в контейнере с АВР" loading="lazy"></a></div>
+        <h4><a href="p/e3/e379a9f6b9.html">Бензиновый генератор CTG CX20000TA в контейнере с АВР</a></h4>
         <div class="meta">17 кВт · 400В · Lifan · Тип запуска: АВР</div>
-        <div class="price">364 759 ₽</div>
-        <div class="acts-row"><a class="order" href="p/34/34c4b8f686.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="price">505 452 ₽</div>
+        <div class="acts-row"><a class="order" href="p/e3/e379a9f6b9.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/59/59e777cd32.html"><img src="images/v2/996e56f7318209cf.jpg" alt="Бензиновый генератор Fubag BS 19000 A ES" loading="lazy"></a></div>
-        <h4><a href="p/59/59e777cd32.html">Бензиновый генератор Fubag BS 19000 A ES</a></h4>
-        <div class="meta">17,5 кВт · Fubag · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер; Вид: на раме</div>
-        <div class="price">466 146 ₽</div>
-        <div class="acts-row"><a class="order" href="p/59/59e777cd32.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/2e/2ec2507a30.html"><img src="images/v2/e143177083a1a3d1.jpg" alt="Генератор CTG CX20000TA" loading="lazy"></a></div>
+        <h4><a href="p/2e/2ec2507a30.html">Генератор CTG CX20000TA</a></h4>
+        <div class="meta">17 кВт · Lifan · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер; Вид: на раме</div>
+        <div class="price">314 589 ₽</div>
+        <div class="acts-row"><a class="order" href="p/2e/2ec2507a30.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/80/80f5c8ab85.html"><img src="images/v2/bbd762e52b6f8863.jpg" alt="Бензиновый генератор Fubag BS 19000 A ES в контейнере с АВР" loading="lazy"></a></div>
@@ -775,11 +789,11 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
         <div class="acts-row"><a class="order" href="p/2b/2bafd5a12b.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/81/8111358ea5.html"><img src="images/v2/6f1d031f2d5280d8.jpg" alt="Бензиновый генератор Fubag BS 19000 DA ES с АВР" loading="lazy"></a></div>
-        <h4><a href="p/81/8111358ea5.html">Бензиновый генератор Fubag BS 19000 DA ES с АВР</a></h4>
+        <div class="thumb"><a href="p/5e/5e9c0bc2c9.html"><img src="images/v2/bbd762e52b6f8863.jpg" alt="Бензиновый генератор Fubag BS 19000 DA ES в контейнере с АВР" loading="lazy"></a></div>
+        <h4><a href="p/5e/5e9c0bc2c9.html">Бензиновый генератор Fubag BS 19000 DA ES в контейнере с АВР</a></h4>
         <div class="meta">17,52 кВт · 400В · Fubag · Тип запуска: АВР</div>
-        <div class="price">550 417 ₽</div>
-        <div class="acts-row"><a class="order" href="p/81/8111358ea5.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="price">773 517 ₽</div>
+        <div class="acts-row"><a class="order" href="p/5e/5e9c0bc2c9.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/a7/a7fe73ddd2.html"><img src="images/v2/b6405df2c8592ddc.jpg" alt="Бензиновый генератор EUROPOWER EP 22000 TE в контейнере" loading="lazy"></a></div>
@@ -810,53 +824,46 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
         <div class="acts-row"><a class="order" href="p/64/644a6db602.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/0b/0b8b20b8c6.html"><img src="images/v2/507a4bcda35eacbe.jpg" alt="Бензиновый генератор Вепрь АБП 16-230 ВБ-БС в контейнере" loading="lazy"></a></div>
-        <h4><a href="p/0b/0b8b20b8c6.html">Бензиновый генератор Вепрь АБП 16-230 ВБ-БС в контейнере</a></h4>
-        <div class="meta">17,6 кВт · Briggs&amp;Stratton (США) · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер; Вид: на раме</div>
-        <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/0b/0b8b20b8c6.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/9a/9a0c4628d0.html"><img src="images/v2/61eaf385490e1910.jpg" alt="Бензиновый генератор Вепрь АБП 16-230 ВБ-БС с АВР" loading="lazy"></a></div>
-        <h4><a href="p/9a/9a0c4628d0.html">Бензиновый генератор Вепрь АБП 16-230 ВБ-БС с АВР</a></h4>
+        <div class="thumb"><a href="p/03/03c1b275ef.html"><img src="images/v2/bbd762e52b6f8863.jpg" alt="Бензиновый генератор Вепрь АБП 16-230 ВБ-БС в контейнере с АВР" loading="lazy"></a></div>
+        <h4><a href="p/03/03c1b275ef.html">Бензиновый генератор Вепрь АБП 16-230 ВБ-БС в контейнере с АВР</a></h4>
         <div class="meta">17,6 кВт · 230В · Briggs&amp;Stratton (США) · Тип запуска: АВР</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/9a/9a0c4628d0.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/03/03c1b275ef.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/67/67e220661a.html"><img src="images/v2/bbd762e52b6f8863.jpg" alt="Бензиновый генератор Вепрь АБП 16-230 ВК-БС в контейнере с АВР" loading="lazy"></a></div>
-        <h4><a href="p/67/67e220661a.html">Бензиновый генератор Вепрь АБП 16-230 ВК-БС в контейнере с АВР</a></h4>
-        <div class="meta">17,6 кВт · 230В · Kohler (Франция) · Тип запуска: АВР</div>
-        <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/67/67e220661a.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/e8/e80ae38276.html"><img src="images/v2/580fbbd64f6ea2fa.jpg" alt="Бензиновый генератор Вепрь АБП 20-Т400/230 ВБ-БС" loading="lazy"></a></div>
-        <h4><a href="p/e8/e80ae38276.html">Бензиновый генератор Вепрь АБП 20-Т400/230 ВБ-БС</a></h4>
-        <div class="meta">17,6 кВт · Briggs&amp;Stratton (США) · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер; Вид: на раме</div>
-        <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/e8/e80ae38276.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/05/051fc011a4.html"><img src="images/v2/bbd762e52b6f8863.jpg" alt="Бензиновый генератор Вепрь АБП 20-Т400/230 ВБ-БС в контейнере с АВР" loading="lazy"></a></div>
-        <h4><a href="p/05/051fc011a4.html">Бензиновый генератор Вепрь АБП 20-Т400/230 ВБ-БС в контейнере с АВР</a></h4>
-        <div class="meta">17,6 кВт · 400В · Briggs&amp;Stratton (США) · Тип запуска: АВР</div>
-        <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/05/051fc011a4.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/7f/7f718560bb.html"><img src="images/v2/507a4bcda35eacbe.jpg" alt="Бензиновый генератор Вепрь АБП 20-Т400/230 ВК-БС в контейнере" loading="lazy"></a></div>
-        <h4><a href="p/7f/7f718560bb.html">Бензиновый генератор Вепрь АБП 20-Т400/230 ВК-БС в контейнере</a></h4>
+        <div class="thumb"><a href="p/a8/a88c512849.html"><img src="images/v2/fac436689828be4a.jpg" alt="Бензиновый генератор Вепрь АБП 16-230 ВК-БС" loading="lazy"></a></div>
+        <h4><a href="p/a8/a88c512849.html">Бензиновый генератор Вепрь АБП 16-230 ВК-БС</a></h4>
         <div class="meta">17,6 кВт · Kohler (Франция) · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер; Вид: на раме</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/7f/7f718560bb.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/a8/a88c512849.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/69/6993b9a93c.html"><img src="images/v2/233ff2fd05b82044.jpg" alt="Бензиновый генератор Вепрь АБП 20-Т400/230 ВК-БС с АВР" loading="lazy"></a></div>
-        <h4><a href="p/69/6993b9a93c.html">Бензиновый генератор Вепрь АБП 20-Т400/230 ВК-БС с АВР</a></h4>
+        <div class="thumb"><a href="p/cd/cd95a450ba.html"><img src="images/v2/2d16c317f5021cc8.jpg" alt="Бензиновый генератор Вепрь АБП 16-230 ВК-БС с АВР" loading="lazy"></a></div>
+        <h4><a href="p/cd/cd95a450ba.html">Бензиновый генератор Вепрь АБП 16-230 ВК-БС с АВР</a></h4>
+        <div class="meta">17,6 кВт · 230В · Kohler (Франция) · Тип запуска: АВР</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/cd/cd95a450ba.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/a7/a75b5d0b7d.html"><img src="images/v2/507a4bcda35eacbe.jpg" alt="Бензиновый генератор Вепрь АБП 20-Т400/230 ВБ-БС в контейнере" loading="lazy"></a></div>
+        <h4><a href="p/a7/a75b5d0b7d.html">Бензиновый генератор Вепрь АБП 20-Т400/230 ВБ-БС в контейнере</a></h4>
+        <div class="meta">17,6 кВт · Briggs&amp;Stratton (США) · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер; Вид: на раме</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/a7/a75b5d0b7d.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/51/51fe9fe2c9.html"><img src="images/v2/bb0376972617d699.jpg" alt="Бензиновый генератор Вепрь АБП 20-Т400/230 ВК-БС" loading="lazy"></a></div>
+        <h4><a href="p/51/51fe9fe2c9.html">Бензиновый генератор Вепрь АБП 20-Т400/230 ВК-БС</a></h4>
+        <div class="meta">17,6 кВт · Kohler (Франция) · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер; Вид: на раме</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/51/51fe9fe2c9.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/fa/faef0dda07.html"><img src="images/v2/bbd762e52b6f8863.jpg" alt="Бензиновый генератор Вепрь АБП 20-Т400/230 ВК-БС в контейнере с АВР" loading="lazy"></a></div>
+        <h4><a href="p/fa/faef0dda07.html">Бензиновый генератор Вепрь АБП 20-Т400/230 ВК-БС в контейнере с АВР</a></h4>
         <div class="meta">17,6 кВт · 400В · Kohler (Франция) · Тип запуска: АВР</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/69/6993b9a93c.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/fa/faef0dda07.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/95/95e74066d0.html"><img src="images/v2/e07980e26791df00.jpg" alt="Бензиновый генератор EUROPOWER EP 18000 E в контейнере с АВР" loading="lazy"></a></div>
@@ -866,11 +873,11 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
         <div class="acts-row"><a class="order" href="p/95/95e74066d0.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/57/57f8712177.html"><img src="images/v2/e07980e26791df00.jpg" alt="Бензиновый генератор Zongshen PB 22000 E в контейнере с АВР" loading="lazy"></a></div>
-        <h4><a href="p/57/57f8712177.html">Бензиновый генератор Zongshen PB 22000 E в контейнере с АВР</a></h4>
-        <div class="meta">18 кВт · 230В · Zongshen · Тип запуска: АВР</div>
-        <div class="price">629 520 ₽</div>
-        <div class="acts-row"><a class="order" href="p/57/57f8712177.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/0f/0f1e8c115e.html"><img src="images/v2/b6405df2c8592ddc.jpg" alt="Бензиновый генератор Zongshen PB 22000 E в контейнере" loading="lazy"></a></div>
+        <h4><a href="p/0f/0f1e8c115e.html">Бензиновый генератор Zongshen PB 22000 E в контейнере</a></h4>
+        <div class="meta">18 кВт · Zongshen · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер; Вид: на раме</div>
+        <div class="price">571 320 ₽</div>
+        <div class="acts-row"><a class="order" href="p/0f/0f1e8c115e.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/5d/5de51a018e.html"><img src="images/v2/21430499747295d6.jpg" alt="Бензиновый генератор ТСС SGG 18000EH3" loading="lazy"></a></div>
@@ -887,11 +894,11 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
         <div class="acts-row"><a class="order" href="p/7a/7a2e179949.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/cc/ccad4d7d2e.html"><img src="images/v2/b6405df2c8592ddc.jpg" alt="Бензиновый генератор ТСС SGG 18000EH3A в контейнере" loading="lazy"></a></div>
-        <h4><a href="p/cc/ccad4d7d2e.html">Бензиновый генератор ТСС SGG 18000EH3A в контейнере</a></h4>
-        <div class="meta">18 кВт · Lifan · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер; Вид: на раме</div>
+        <div class="thumb"><a href="p/55/5512237cac.html"><img src="images/v2/e07980e26791df00.jpg" alt="Бензиновый генератор ТСС SGG 18000EH3A в контейнере с АВР" loading="lazy"></a></div>
+        <h4><a href="p/55/5512237cac.html">Бензиновый генератор ТСС SGG 18000EH3A в контейнере с АВР</a></h4>
+        <div class="meta">18 кВт · 400В · Lifan · Тип запуска: АВР</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/cc/ccad4d7d2e.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/55/5512237cac.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/52/52f245e62f.html"><img src="images/v2/2b519fc65da7c2cd.jpg" alt="Бензогенератор EUROPOWER EP 18000 E" loading="lazy"></a></div>
@@ -901,53 +908,46 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
         <div class="acts-row"><a class="order" href="p/52/52f245e62f.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/48/48644140ee.html"><img src="images/v2/39dea44dd9e202e7.jpg" alt="Бензогенератор ТСС SGG 18000EH3A" loading="lazy"></a></div>
-        <h4><a href="p/48/48644140ee.html">Бензогенератор ТСС SGG 18000EH3A</a></h4>
-        <div class="meta">18 кВт · Lifan · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер; Вид: на раме</div>
+        <div class="thumb"><a href="p/8d/8ddd6c0fae.html"><img src="images/v2/1ca2fce9a6652b9e.jpg" alt="Бензогенератор ТСС SGG 18000EH3LA" loading="lazy"></a></div>
+        <h4><a href="p/8d/8ddd6c0fae.html">Бензогенератор ТСС SGG 18000EH3LA</a></h4>
+        <div class="meta">18 кВт · Loncin · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер; Вид: на раме</div>
+        <div class="price">498 192 ₽</div>
+        <div class="acts-row"><a class="order" href="p/8d/8ddd6c0fae.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/e5/e58a54e34a.html"><img src="images/v2/e07980e26791df00.jpg" alt="Бензиновый генератор ТСС SGG 18000EH3LA в контейнере с АВР" loading="lazy"></a></div>
+        <h4><a href="p/e5/e58a54e34a.html">Бензиновый генератор ТСС SGG 18000EH3LA в контейнере с АВР</a></h4>
+        <div class="meta">18,7 кВт · 400В · Loncin · Тип запуска: АВР</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/48/48644140ee.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/e5/e58a54e34a.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/ed/ed605070d1.html"><img src="images/v2/b6405df2c8592ddc.jpg" alt="Бензиновый генератор ТСС SGG 18000EH3LA в контейнере" loading="lazy"></a></div>
-        <h4><a href="p/ed/ed605070d1.html">Бензиновый генератор ТСС SGG 18000EH3LA в контейнере</a></h4>
-        <div class="meta">18,7 кВт · Loncin · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер; Вид: на раме</div>
-        <div class="price">592 185 ₽</div>
-        <div class="acts-row"><a class="order" href="p/ed/ed605070d1.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/55/551fc3d276.html"><img src="images/v2/b6405df2c8592ddc.jpg" alt="Бензиновый генератор EUROPOWER EP 25000 TE в контейнере" loading="lazy"></a></div>
-        <h4><a href="p/55/551fc3d276.html">Бензиновый генератор EUROPOWER EP 25000 TE в контейнере</a></h4>
-        <div class="meta">19,2 кВт · Briggs&amp;Stratton (США) · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер; Вид: на раме</div>
-        <div class="price">1 463 720 ₽</div>
-        <div class="acts-row"><a class="order" href="p/55/551fc3d276.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/06/069de9c1f2.html"><img src="images/v2/d791d54718429dbc.jpg" alt="Бензиновый генератор EUROPOWER EP 25000 TE с АВР" loading="lazy"></a></div>
-        <h4><a href="p/06/069de9c1f2.html">Бензиновый генератор EUROPOWER EP 25000 TE с АВР</a></h4>
+        <div class="thumb"><a href="p/23/23cceedb60.html"><img src="images/v2/e07980e26791df00.jpg" alt="Бензиновый генератор EUROPOWER EP 25000 TE в контейнере с АВР" loading="lazy"></a></div>
+        <h4><a href="p/23/23cceedb60.html">Бензиновый генератор EUROPOWER EP 25000 TE в контейнере с АВР</a></h4>
         <div class="meta">19,2 кВт · 400В · Briggs&amp;Stratton (США) · Тип запуска: АВР</div>
-        <div class="price">1 416 190 ₽</div>
-        <div class="acts-row"><a class="order" href="p/06/069de9c1f2.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="price">1 521 920 ₽</div>
+        <div class="acts-row"><a class="order" href="p/23/23cceedb60.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/10/10a21714c0.html"><img src="images/v2/b6405df2c8592ddc.jpg" alt="Бензиновый генератор EUROPOWER EP 20000 E в контейнере" loading="lazy"></a></div>
-        <h4><a href="p/10/10a21714c0.html">Бензиновый генератор EUROPOWER EP 20000 E в контейнере</a></h4>
-        <div class="meta">20 кВт · Briggs&amp;Stratton (США) · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер; Вид: на раме</div>
-        <div class="price">1 463 720 ₽</div>
-        <div class="acts-row"><a class="order" href="p/10/10a21714c0.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/6b/6b2f8b50ce.html"><img src="images/v2/5fa08419de4931b6.jpg" alt="Генератор бензиновый EUROPOWER EP 25000 TE" loading="lazy"></a></div>
+        <h4><a href="p/6b/6b2f8b50ce.html">Генератор бензиновый EUROPOWER EP 25000 TE</a></h4>
+        <div class="meta">19,2 кВт · Briggs&amp;Stratton (США) · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер; Вид: на раме</div>
+        <div class="price">1 357 990 ₽</div>
+        <div class="acts-row"><a class="order" href="p/6b/6b2f8b50ce.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/06/061447d6de.html"><img src="images/v2/1ea0e1f9445e62ed.jpg" alt="Бензиновый генератор Амперос LT 25000E" loading="lazy"></a></div>
-        <h4><a href="p/06/061447d6de.html">Бензиновый генератор Амперос LT 25000E</a></h4>
+        <div class="thumb"><a href="p/56/567d1f56f4.html"><img src="images/v2/a389f05c941ceaf3.jpg" alt="Бензиновый генератор EUROPOWER EP 20000 E с АВР" loading="lazy"></a></div>
+        <h4><a href="p/56/567d1f56f4.html">Бензиновый генератор EUROPOWER EP 20000 E с АВР</a></h4>
+        <div class="meta">20 кВт · 230В · Briggs&amp;Stratton (США) · Тип запуска: АВР</div>
+        <div class="price">1 401 640 ₽</div>
+        <div class="acts-row"><a class="order" href="p/56/567d1f56f4.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/a0/a00573f779.html"><img src="images/v2/cea03f0244a88521.jpg" alt="Бензиновый генератор Амперос LT 25000E в контейнере" loading="lazy"></a></div>
+        <h4><a href="p/a0/a00573f779.html">Бензиновый генератор Амперос LT 25000E в контейнере</a></h4>
         <div class="meta">20 кВт · Амперос · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер; Вид: на раме</div>
-        <div class="price">439 410 ₽</div>
-        <div class="acts-row"><a class="order" href="p/06/061447d6de.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/62/629a005ae8.html"><img src="images/v2/1ea0e1f9445e62ed.jpg" alt="Бензиновый генератор Амперос LT 25000E-3" loading="lazy"></a></div>
-        <h4><a href="p/62/629a005ae8.html">Бензиновый генератор Амперос LT 25000E-3</a></h4>
-        <div class="meta">20 кВт · Амперос · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер, кожух; Вид: на раме</div>
-        <div class="price">430 622 ₽</div>
-        <div class="acts-row"><a class="order" href="p/62/629a005ae8.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/a0/a00573f779.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/7a/7a244f73c9.html"><img src="images/v2/cd4cf16e412c99f2.jpg" alt="Бензиновый генератор Амперос LT 25000E-3 в контейнере с АВР" loading="lazy"></a></div>

@@ -682,34 +682,27 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
   <div class="wrap">
         <div class="filts" id="filts" data-src="f-gaz.js">
       <div class="frow fsort"><span class="flbl">Сортировка</span><select id="sortsel" aria-label="Сортировка"><option value="">По умолчанию</option><option value="pa">Сначала дешевле</option><option value="pd">Сначала дороже</option><option value="kp">Сначала мощнее</option><option value="ka">Сначала слабее</option></select></div>
-      <div class="frow"><span class="flab">Мощность</span><div class="fchips"><button type="button" class="fch" data-grp="kw" data-f="kw" data-lo="0" data-hi="5" data-label="до 5 кВт">до 5 кВт <span>2</span></button><button type="button" class="fch" data-grp="kw" data-f="kw" data-lo="5" data-hi="15" data-label="5–15 кВт">5–15 кВт <span>72</span></button><button type="button" class="fch" data-grp="kw" data-f="kw" data-lo="15" data-hi="50" data-label="15–50 кВт">15–50 кВт <span>52</span></button><button type="button" class="fch" data-grp="kw" data-f="kw" data-lo="50" data-hi="150" data-label="50–150 кВт">50–150 кВт <span>36</span></button><button type="button" class="fch" data-grp="kw" data-f="kw" data-lo="150" data-hi="500" data-label="150–500 кВт">150–500 кВт <span>42</span></button><button type="button" class="fch" data-grp="kw" data-f="kw" data-lo="500" data-hi="99999" data-label="от 500 кВт">от 500 кВт <span>11</span></button></div></div>
-      <div class="frow"><span class="flab">Цена</span><div class="fchips"><button type="button" class="fch" data-grp="price" data-f="price" data-lo="0" data-hi="500000" data-label="до 500 тыс ₽">до 500 тыс ₽ <span>41</span></button><button type="button" class="fch" data-grp="price" data-f="price" data-lo="500000" data-hi="1500000" data-label="500 тыс – 1,5 млн ₽">500 тыс – 1,5 млн ₽ <span>47</span></button><button type="button" class="fch" data-grp="price" data-f="price" data-lo="1500000" data-hi="5000000" data-label="1,5–5 млн ₽">1,5–5 млн ₽ <span>104</span></button><button type="button" class="fch" data-grp="price" data-f="price" data-lo="5000000" data-hi="15000000" data-label="5–15 млн ₽">5–15 млн ₽ <span>55</span></button><button type="button" class="fch" data-grp="price" data-f="price" data-lo="15000000" data-hi="999999999999" data-label="от 15 млн ₽">от 15 млн ₽ <span>14</span></button><button type="button" class="fch" data-grp="price" data-zero="1" data-label="цена по запросу">цена по запросу <span>299</span></button></div></div>
-      <div class="frow"><span class="flab">Топливо</span><div class="fchips"><button type="button" class="fch" data-grp="fuel" data-b="4" data-label="газ">газ <span>560</span></button></div></div>
-      <div class="frow"><span class="flab">Напряжение</span><div class="fchips"><button type="button" class="fch" data-grp="volt" data-b="4096" data-label="230 В">230 В <span>133</span></button><button type="button" class="fch" data-grp="volt" data-b="8192" data-label="400 В">400 В <span>427</span></button></div></div>
-      <div class="frow"><span class="flab">Исполнение</span><div class="fchips"><button type="button" class="fch" data-grp="enc" data-b="32" data-label="в кожухе">в кожухе <span>318</span></button><button type="button" class="fch" data-grp="enc" data-b="64" data-label="без кожуха">без кожуха <span>244</span></button><button type="button" class="fch" data-grp="enc" data-b="128" data-label="контейнер">контейнер <span>245</span></button></div></div>
-      <div class="frow"><span class="flab">Охлаждение</span><div class="fchips"><button type="button" class="fch" data-grp="cool" data-b="8" data-label="жидкостное">жидкостное <span>410</span></button><button type="button" class="fch" data-grp="cool" data-b="16" data-label="воздушное">воздушное <span>150</span></button></div></div>
-      <div class="frow"><span class="flab">Запуск</span><div class="fchips"><button type="button" class="fch" data-grp="start" data-b="256" data-label="электростартер">электростартер <span>557</span></button><button type="button" class="fch" data-grp="start" data-b="512" data-label="ручной">ручной <span>3</span></button></div></div>
-      <div class="frow"><span class="flab">АВР</span><div class="fchips"><button type="button" class="fch" data-grp="avr" data-b="1024" data-label="с АВР">с АВР <span>491</span></button><button type="button" class="fch" data-grp="avr" data-b="2048" data-label="без АВР">без АВР <span>69</span></button></div></div>
-      <div class="frow"><span class="flab">Частота</span><div class="fchips"><button type="button" class="fch" data-grp="freq" data-b="16384" data-label="50 Гц">50 Гц <span>560</span></button></div></div>
-      <div class="frow"><span class="flab">Двигатель</span><div class="fchips"><button type="button" class="fch" data-grp="brand" data-s="REG" data-label="REG">REG <span>102</span></button><button type="button" class="fch" data-grp="brand" data-s="Generac" data-label="Generac">Generac <span>99</span></button><button type="button" class="fch" data-grp="brand" data-s="Cummins" data-label="Cummins">Cummins <span>68</span></button><button type="button" class="fch" data-grp="brand" data-s="Genese" data-label="Genese">Genese <span>55</span></button><button type="button" class="fch" data-grp="brand" data-s="Robin-Subaru" data-label="Robin-Subaru">Robin-Subaru <span>25</span></button><button type="button" class="fch" data-grp="brand" data-s="Yuchai" data-label="Yuchai">Yuchai <span>25</span></button><button type="button" class="fch" data-grp="brand" data-s="ВАЗ" data-label="ВАЗ">ВАЗ <span>24</span></button><button type="button" class="fch" data-grp="brand" data-s="ЯМЗ" data-label="ЯМЗ">ЯМЗ <span>23</span></button><button type="button" class="fch" data-grp="brand" data-s="Honda" data-label="Honda">Honda <span>22</span></button><button type="button" class="fch" data-grp="brand" data-s="Hyundai/Doosan" data-label="Hyundai/Doosan">Hyundai/Doosan <span>18</span></button><button type="button" class="fch" data-grp="brand" data-s="General Motors" data-label="General Motors">General Motors <span>15</span></button><button type="button" class="fch" data-grp="brand" data-s="Briggs&amp;Stratton" data-label="Briggs&amp;Stratton">Briggs&amp;Stratton <span>14</span></button></div></div>
+      <div class="frow"><span class="flab">Мощность</span><div class="fchips"><button type="button" class="fch" data-grp="kw" data-f="kw" data-lo="0" data-hi="5" data-label="до 5 кВт">до 5 кВт <span>2</span></button><button type="button" class="fch" data-grp="kw" data-f="kw" data-lo="5" data-hi="15" data-label="5–15 кВт">5–15 кВт <span>75</span></button><button type="button" class="fch" data-grp="kw" data-f="kw" data-lo="15" data-hi="50" data-label="15–50 кВт">15–50 кВт <span>52</span></button><button type="button" class="fch" data-grp="kw" data-f="kw" data-lo="50" data-hi="150" data-label="50–150 кВт">50–150 кВт <span>36</span></button><button type="button" class="fch" data-grp="kw" data-f="kw" data-lo="150" data-hi="500" data-label="150–500 кВт">150–500 кВт <span>41</span></button><button type="button" class="fch" data-grp="kw" data-f="kw" data-lo="500" data-hi="99999" data-label="от 500 кВт">от 500 кВт <span>11</span></button></div></div>
+      <div class="frow"><span class="flab">Цена</span><div class="fchips"><button type="button" class="fch" data-grp="price" data-f="price" data-lo="0" data-hi="500000" data-label="до 500 тыс ₽">до 500 тыс ₽ <span>42</span></button><button type="button" class="fch" data-grp="price" data-f="price" data-lo="500000" data-hi="1500000" data-label="500 тыс – 1,5 млн ₽">500 тыс – 1,5 млн ₽ <span>47</span></button><button type="button" class="fch" data-grp="price" data-f="price" data-lo="1500000" data-hi="5000000" data-label="1,5–5 млн ₽">1,5–5 млн ₽ <span>115</span></button><button type="button" class="fch" data-grp="price" data-f="price" data-lo="5000000" data-hi="15000000" data-label="5–15 млн ₽">5–15 млн ₽ <span>54</span></button><button type="button" class="fch" data-grp="price" data-f="price" data-lo="15000000" data-hi="999999999999" data-label="от 15 млн ₽">от 15 млн ₽ <span>15</span></button><button type="button" class="fch" data-grp="price" data-zero="1" data-label="цена по запросу">цена по запросу <span>287</span></button></div></div>
+      <div class="frow"><span class="flab">Топливо</span><div class="fchips"><button type="button" class="fch" data-grp="fuel" data-b="2" data-label="бензин">бензин <span>4</span></button><button type="button" class="fch" data-grp="fuel" data-b="4" data-label="газ">газ <span>560</span></button></div></div>
+      <div class="frow"><span class="flab">Напряжение</span><div class="fchips"><button type="button" class="fch" data-grp="volt" data-b="4096" data-label="230 В">230 В <span>143</span></button><button type="button" class="fch" data-grp="volt" data-b="8192" data-label="400 В">400 В <span>417</span></button></div></div>
+      <div class="frow"><span class="flab">Исполнение</span><div class="fchips"><button type="button" class="fch" data-grp="enc" data-b="32" data-label="в кожухе">в кожухе <span>318</span></button><button type="button" class="fch" data-grp="enc" data-b="64" data-label="без кожуха">без кожуха <span>247</span></button><button type="button" class="fch" data-grp="enc" data-b="128" data-label="контейнер">контейнер <span>241</span></button></div></div>
+      <div class="frow"><span class="flab">Охлаждение</span><div class="fchips"><button type="button" class="fch" data-grp="cool" data-b="8" data-label="жидкостное">жидкостное <span>405</span></button><button type="button" class="fch" data-grp="cool" data-b="16" data-label="воздушное">воздушное <span>152</span></button></div></div>
+      <div class="frow"><span class="flab">Запуск</span><div class="fchips"><button type="button" class="fch" data-grp="start" data-b="256" data-label="электростартер">электростартер <span>555</span></button><button type="button" class="fch" data-grp="start" data-b="512" data-label="ручной">ручной <span>4</span></button></div></div>
+      <div class="frow"><span class="flab">АВР</span><div class="fchips"><button type="button" class="fch" data-grp="avr" data-b="1024" data-label="с АВР">с АВР <span>484</span></button><button type="button" class="fch" data-grp="avr" data-b="2048" data-label="без АВР">без АВР <span>76</span></button></div></div>
+      <div class="frow"><span class="flab">Частота</span><div class="fchips"><button type="button" class="fch" data-grp="freq" data-b="16384" data-label="50 Гц">50 Гц <span>557</span></button></div></div>
+      <div class="frow"><span class="flab">Двигатель</span><div class="fchips"><button type="button" class="fch" data-grp="brand" data-s="Generac" data-label="Generac">Generac <span>101</span></button><button type="button" class="fch" data-grp="brand" data-s="REG" data-label="REG">REG <span>99</span></button><button type="button" class="fch" data-grp="brand" data-s="Cummins" data-label="Cummins">Cummins <span>67</span></button><button type="button" class="fch" data-grp="brand" data-s="Genese" data-label="Genese">Genese <span>51</span></button><button type="button" class="fch" data-grp="brand" data-s="ВАЗ" data-label="ВАЗ">ВАЗ <span>26</span></button><button type="button" class="fch" data-grp="brand" data-s="Yuchai" data-label="Yuchai">Yuchai <span>24</span></button><button type="button" class="fch" data-grp="brand" data-s="Robin-Subaru" data-label="Robin-Subaru">Robin-Subaru <span>23</span></button><button type="button" class="fch" data-grp="brand" data-s="ЯМЗ" data-label="ЯМЗ">ЯМЗ <span>21</span></button><button type="button" class="fch" data-grp="brand" data-s="Honda" data-label="Honda">Honda <span>20</span></button><button type="button" class="fch" data-grp="brand" data-s="Briggs&amp;Stratton" data-label="Briggs&amp;Stratton">Briggs&amp;Stratton <span>17</span></button><button type="button" class="fch" data-grp="brand" data-s="Hyundai/Doosan" data-label="Hyundai/Doosan">Hyundai/Doosan <span>17</span></button><button type="button" class="fch" data-grp="brand" data-s="General Motors" data-label="General Motors">General Motors <span>13</span></button></div></div>
       <div class="frow fstat"><span class="fcount" id="fcount"></span><button type="button" class="freset" id="freset">Сбросить фильтры</button></div>
     </div>
     <div class="fmore" id="fmorewrap" hidden><button type="button" class="fmore-btn" id="fmore">Показать ещё</button></div>
     <script src="filters.js" defer></script>
     <div class="catalog">
       <div class="item">
-        <div class="thumb"><a href="p/07/072f65b848.html"><img src="images/v2/cc9f866e9ad99b45.jpg" alt="Газовый генератор KOHLER-SDMO GZ300 в кожухе с АВР" loading="lazy"></a></div>
-        <h4><a href="p/07/072f65b848.html">Газовый генератор KOHLER-SDMO GZ300 в кожухе с АВР</a></h4>
-        <div class="meta">400В · Hyundai/Doosan (Южная Корея) · Тип запуска: АВР</div>
+        <div class="thumb"><a href="p/92/9231b3f8fe.html"><img src="images/v2/11001dc72c1c566e.jpg" alt="Газовый генератор KOHLER-SDMO GZ350 в кожухе" loading="lazy"></a></div>
+        <h4><a href="p/92/9231b3f8fe.html">Газовый генератор KOHLER-SDMO GZ350 в кожухе</a></h4>
+        <div class="meta">400В · Hyundai/Doosan (Южная Корея)</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/07/072f65b848.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/4b/4bb70e90ed.html"><img src="images/v2/65e8c924270bda44.jpg" alt="Газовый генератор KOHLER-SDMO GZ300 с АВР" loading="lazy"></a></div>
-        <h4><a href="p/4b/4bb70e90ed.html">Газовый генератор KOHLER-SDMO GZ300 с АВР</a></h4>
-        <div class="meta">400В · Hyundai/Doosan (Южная Корея) · Тип запуска: АВР</div>
-        <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/4b/4bb70e90ed.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/92/9231b3f8fe.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/14/14bc1e6f8c.html"><img src="images/v2/d46e9523286fb59a.jpg" alt="Газовый генератор KOHLER-SDMO GZ350 в контейнере с АВР" loading="lazy"></a></div>
@@ -726,18 +719,18 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
         <div class="acts-row"><a class="order" href="p/82/82ff8d0162.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/ec/ecc12347e1.html"><img src="images/v2/d46e9523286fb59a.jpg" alt="Газовый генератор KOHLER-SDMO GZ400 в контейнере с АВР" loading="lazy"></a></div>
-        <h4><a href="p/ec/ecc12347e1.html">Газовый генератор KOHLER-SDMO GZ400 в контейнере с АВР</a></h4>
+        <div class="thumb"><a href="p/87/87ac3e6e32.html"><img src="images/v2/56247a86446ab98e.jpg" alt="Газовый генератор KOHLER-SDMO GZ400 с АВР" loading="lazy"></a></div>
+        <h4><a href="p/87/87ac3e6e32.html">Газовый генератор KOHLER-SDMO GZ400 с АВР</a></h4>
         <div class="meta">400В · Hyundai/Doosan (Южная Корея) · Тип запуска: АВР</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/ec/ecc12347e1.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/87/87ac3e6e32.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/3f/3fda9aa499.html"><img src="images/v2/6ec1bfaa263b6cc2.jpg" alt="Газовый генератор KOHLER-SDMO GZ50 в кожухе" loading="lazy"></a></div>
-        <h4><a href="p/3f/3fda9aa499.html">Газовый генератор KOHLER-SDMO GZ50 в кожухе</a></h4>
-        <div class="meta">400В · General Motors (США)</div>
+        <div class="thumb"><a href="p/07/07f9ce385a.html"><img src="images/v2/5a040f1405829a57.jpg" alt="Газовый генератор KOHLER-SDMO GZ50 в кожухе с АВР" loading="lazy"></a></div>
+        <h4><a href="p/07/07f9ce385a.html">Газовый генератор KOHLER-SDMO GZ50 в кожухе с АВР</a></h4>
+        <div class="meta">400В · General Motors (США) · Тип запуска: АВР</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/3f/3fda9aa499.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/07/07f9ce385a.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/34/345ed9a8b7.html"><img src="images/v2/afde22fc145f764c.jpg" alt="Газовый генератор KOHLER-SDMO GZ50 в контейнере с АВР" loading="lazy"></a></div>
@@ -761,11 +754,11 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
         <div class="acts-row"><a class="order" href="p/4c/4c03ad71bd.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/44/44e2fb4140.html"><img src="images/v2/de29bbbc69f91391.jpg" alt="Газовый генератор KOHLER-SDMO GZ60 с АВР" loading="lazy"></a></div>
-        <h4><a href="p/44/44e2fb4140.html">Газовый генератор KOHLER-SDMO GZ60 с АВР</a></h4>
-        <div class="meta">400В · General Motors (США) · Тип запуска: АВР</div>
+        <div class="thumb"><a href="p/d3/d3c1de655a.html"><img src="images/v2/e5839cd90643ec85.jpg" alt="Газовый генератор KOHLER-SDMO GZ80 в кожухе" loading="lazy"></a></div>
+        <h4><a href="p/d3/d3c1de655a.html">Газовый генератор KOHLER-SDMO GZ80 в кожухе</a></h4>
+        <div class="meta">400В · General Motors (США)</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/44/44e2fb4140.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/d3/d3c1de655a.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/20/2094df434d.html"><img src="images/v2/28c495a918a5790c.jpg" alt="Газовый генератор KOHLER-SDMO GZ80 в контейнере" loading="lazy"></a></div>
@@ -789,18 +782,18 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
         <div class="acts-row"><a class="order" href="p/eb/eb931ed9f4.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/77/77c37b1e29.html"><img src="images/v2/947a005f95143972.jpg" alt="Газовый генератор KOHLER-SDMO RESA 14 U в кожухе с АВР" loading="lazy"></a></div>
-        <h4><a href="p/77/77c37b1e29.html">Газовый генератор KOHLER-SDMO RESA 14 U в кожухе с АВР</a></h4>
+        <div class="thumb"><a href="p/77/7746b0072f.html"><img src="images/v2/947a005f95143972.jpg" alt="Газовый генератор KOHLER-SDMO RESA 20 EC в кожухе с АВР" loading="lazy"></a></div>
+        <h4><a href="p/77/7746b0072f.html">Газовый генератор KOHLER-SDMO RESA 20 EC в кожухе с АВР</a></h4>
         <div class="meta">230В · Kohler (Франция) · Тип запуска: АВР</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/77/77c37b1e29.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/77/7746b0072f.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/ed/edec6731e1.html"><img src="images/v2/947a005f95143972.jpg" alt="Газовый генератор KOHLER-SDMO RESC 20 T в кожухе с АВР" loading="lazy"></a></div>
-        <h4><a href="p/ed/edec6731e1.html">Газовый генератор KOHLER-SDMO RESC 20 T в кожухе с АВР</a></h4>
-        <div class="meta">400В · Kohler (Франция) · Тип запуска: АВР</div>
-        <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/ed/edec6731e1.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/ff/ffb145d638.html"><img src="images/v2/fdcd22b8de3e13dd.jpg" alt="Газовый генератор Mitsui Power Eco GM 10000 в кожухе с АВР" loading="lazy"></a></div>
+        <h4><a href="p/ff/ffb145d638.html">Газовый генератор Mitsui Power Eco GM 10000 в кожухе с АВР</a></h4>
+        <div class="meta">230В · Mitsui Power Eco · Тип запуска: АВР</div>
+        <div class="price">461 429 ₽</div>
+        <div class="acts-row"><a class="order" href="p/ff/ffb145d638.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/33/3316f59383.html"><img src="images/v2/7dcc8de3aba19370.jpg" alt="Газовый генератор Mitsui Power Eco GM 13000 в кожухе с АВР" loading="lazy"></a></div>
@@ -817,18 +810,18 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
         <div class="acts-row"><a class="order" href="p/fe/fee3564ff2.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/e8/e89ee51487.html"><img src="images/v2/c8ff0ed3cf936ba7.jpg" alt="Газовый генератор POWERON GGC6500 в кожухе с АВР" loading="lazy"></a></div>
-        <h4><a href="p/e8/e89ee51487.html">Газовый генератор POWERON GGC6500 в кожухе с АВР</a></h4>
+        <div class="thumb"><a href="p/31/31626d9cd0.html"><img src="images/v2/c8ff0ed3cf936ba7.jpg" alt="Газовый генератор POWERON GGC9000 в кожухе с АВР" loading="lazy"></a></div>
+        <h4><a href="p/31/31626d9cd0.html">Газовый генератор POWERON GGC9000 в кожухе с АВР</a></h4>
         <div class="meta">230В · Champion power (США) · Тип запуска: АВР</div>
-        <div class="price">514 100 ₽</div>
-        <div class="acts-row"><a class="order" href="p/e8/e89ee51487.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="price">611 100 ₽</div>
+        <div class="acts-row"><a class="order" href="p/31/31626d9cd0.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/a8/a8ac734b63.html"><img src="images/v2/309f3e343a998aad.jpg" alt="Газовый генератор Pramac GA10000 в кожухе с АВР" loading="lazy"></a></div>
-        <h4><a href="p/a8/a8ac734b63.html">Газовый генератор Pramac GA10000 в кожухе с АВР</a></h4>
+        <div class="thumb"><a href="p/f3/f33e60aee1.html"><img src="images/v2/d4d0ddcf3e860d68.jpg" alt="Газовый генератор Pramac GA13000 в кожухе с АВР" loading="lazy"></a></div>
+        <h4><a href="p/f3/f33e60aee1.html">Газовый генератор Pramac GA13000 в кожухе с АВР</a></h4>
         <div class="meta">230В · Generac (США) · Тип запуска: АВР</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/a8/a8ac734b63.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/f3/f33e60aee1.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/69/69b077c31a.html"><img src="images/v2/35ea167cd94829cb.jpg" alt="Газовый генератор Pramac GA8000 в кожухе с АВР" loading="lazy"></a></div>
@@ -845,18 +838,18 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
         <div class="acts-row"><a class="order" href="p/30/3097041c72.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/cf/cfef66d2c9.html"><img src="images/v2/afde22fc145f764c.jpg" alt="Газовый генератор Pramac GGW100G в контейнере с АВР" loading="lazy"></a></div>
-        <h4><a href="p/cf/cfef66d2c9.html">Газовый генератор Pramac GGW100G в контейнере с АВР</a></h4>
+        <div class="thumb"><a href="p/2b/2ba1da961e.html"><img src="images/v2/f5aeed7d6b141cfd.jpg" alt="Газовый генератор Pramac GGW100G с АВР" loading="lazy"></a></div>
+        <h4><a href="p/2b/2ba1da961e.html">Газовый генератор Pramac GGW100G с АВР</a></h4>
         <div class="meta">400В · Generac (США) · Тип запуска: АВР</div>
-        <div class="price">3 070 938 ₽</div>
-        <div class="acts-row"><a class="order" href="p/cf/cfef66d2c9.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="price">2 251 542 ₽</div>
+        <div class="acts-row"><a class="order" href="p/2b/2ba1da961e.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/36/36ecb4bcae.html"><img src="images/v2/c55a529ddd897910.jpg" alt="Газовый генератор Pramac GGW130G в кожухе" loading="lazy"></a></div>
-        <h4><a href="p/36/36ecb4bcae.html">Газовый генератор Pramac GGW130G в кожухе</a></h4>
-        <div class="meta">400В · Generac (США)</div>
+        <div class="thumb"><a href="p/52/52df547f94.html"><img src="images/v2/c55a529ddd897910.jpg" alt="Газовый генератор Pramac GGW130G в кожухе с АВР" loading="lazy"></a></div>
+        <h4><a href="p/52/52df547f94.html">Газовый генератор Pramac GGW130G в кожухе с АВР</a></h4>
+        <div class="meta">400В · Generac (США) · Тип запуска: АВР</div>
         <div class="price">2 631 099 ₽</div>
-        <div class="acts-row"><a class="order" href="p/36/36ecb4bcae.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/52/52df547f94.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/d9/d9a19e067b.html"><img src="images/v2/b5f5f7a84bee499e.jpg" alt="Газовый генератор Pramac GGW130G с АВР" loading="lazy"></a></div>
@@ -873,18 +866,18 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
         <div class="acts-row"><a class="order" href="p/e9/e9ca14dbe1.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/2a/2a48e7f5eb.html"><img src="images/v2/2dca198f6ab1c83d.jpg" alt="Газовый генератор Pramac GGW150G с АВР" loading="lazy"></a></div>
-        <h4><a href="p/2a/2a48e7f5eb.html">Газовый генератор Pramac GGW150G с АВР</a></h4>
-        <div class="meta">400В · Generac (США) · Тип запуска: АВР</div>
-        <div class="price">2 383 671 ₽</div>
-        <div class="acts-row"><a class="order" href="p/2a/2a48e7f5eb.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/ce/cea31366eb.html"><img src="images/v2/791e39faf36ea66a.jpg" alt="Газовый генератор Pramac GGW200G в кожухе" loading="lazy"></a></div>
+        <h4><a href="p/ce/cea31366eb.html">Газовый генератор Pramac GGW200G в кожухе</a></h4>
+        <div class="meta">400В · Generac (США)</div>
+        <div class="price">3 018 887 ₽</div>
+        <div class="acts-row"><a class="order" href="p/ce/cea31366eb.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/17/1752379844.html"><img src="images/v2/791e39faf36ea66a.jpg" alt="Газовый генератор Pramac GGW200G в кожухе с АВР" loading="lazy"></a></div>
-        <h4><a href="p/17/1752379844.html">Газовый генератор Pramac GGW200G в кожухе с АВР</a></h4>
+        <div class="thumb"><a href="p/0d/0d410e6b5a.html"><img src="images/v2/c71d26642907d64e.jpg" alt="Газовый генератор Pramac GGW200G в контейнере с АВР" loading="lazy"></a></div>
+        <h4><a href="p/0d/0d410e6b5a.html">Газовый генератор Pramac GGW200G в контейнере с АВР</a></h4>
         <div class="meta">400В · Generac (США) · Тип запуска: АВР</div>
-        <div class="price">3 018 887 ₽</div>
-        <div class="acts-row"><a class="order" href="p/17/1752379844.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="price">3 790 014 ₽</div>
+        <div class="acts-row"><a class="order" href="p/0d/0d410e6b5a.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/b8/b83bab08a5.html"><img src="images/v2/805754ecf1906eb2.jpg" alt="Газовый генератор Pramac GGW250MA в контейнере" loading="lazy"></a></div>
@@ -901,25 +894,25 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
         <div class="acts-row"><a class="order" href="p/03/03232cd7b9.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/d0/d0fba97428.html"><img src="images/v2/98840f8b71547b40.jpg" alt="Газовый генератор Pramac GGW275G в кожухе с АВР" loading="lazy"></a></div>
-        <h4><a href="p/d0/d0fba97428.html">Газовый генератор Pramac GGW275G в кожухе с АВР</a></h4>
+        <div class="thumb"><a href="p/6f/6fea3d821d.html"><img src="images/v2/c71d26642907d64e.jpg" alt="Газовый генератор Pramac GGW275G в контейнере с АВР" loading="lazy"></a></div>
+        <h4><a href="p/6f/6fea3d821d.html">Газовый генератор Pramac GGW275G в контейнере с АВР</a></h4>
         <div class="meta">400В · Generac (США) · Тип запуска: АВР</div>
-        <div class="price">4 461 487 ₽</div>
-        <div class="acts-row"><a class="order" href="p/d0/d0fba97428.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="price">5 201 176 ₽</div>
+        <div class="acts-row"><a class="order" href="p/6f/6fea3d821d.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/8d/8dcb186470.html"><img src="images/v2/a15b55500bdfec26.jpg" alt="Газовый генератор Pramac GGW275G с АВР" loading="lazy"></a></div>
-        <h4><a href="p/8d/8dcb186470.html">Газовый генератор Pramac GGW275G с АВР</a></h4>
-        <div class="meta">400В · Generac (США) · Тип запуска: АВР</div>
-        <div class="price">4 024 837 ₽</div>
-        <div class="acts-row"><a class="order" href="p/8d/8dcb186470.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/ca/ca6f3d9f3c.html"><img src="images/v2/2d805e34527231b3.jpg" alt="Газовый генератор Pramac GGW300G в кожухе с АВР" loading="lazy"></a></div>
-        <h4><a href="p/ca/ca6f3d9f3c.html">Газовый генератор Pramac GGW300G в кожухе с АВР</a></h4>
-        <div class="meta">400В · Generac (США) · Тип запуска: АВР</div>
+        <div class="thumb"><a href="p/7a/7a86c3098b.html"><img src="images/v2/2d805e34527231b3.jpg" alt="Газовый генератор Pramac GGW300G в кожухе" loading="lazy"></a></div>
+        <h4><a href="p/7a/7a86c3098b.html">Газовый генератор Pramac GGW300G в кожухе</a></h4>
+        <div class="meta">400В · Generac (США)</div>
         <div class="price">5 499 098 ₽</div>
-        <div class="acts-row"><a class="order" href="p/ca/ca6f3d9f3c.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/7a/7a86c3098b.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/a6/a636730724.html"><img src="images/v2/c71d26642907d64e.jpg" alt="Газовый генератор Pramac GGW300G в контейнере с АВР" loading="lazy"></a></div>
+        <h4><a href="p/a6/a636730724.html">Газовый генератор Pramac GGW300G в контейнере с АВР</a></h4>
+        <div class="meta">400В · Generac (США) · Тип запуска: АВР</div>
+        <div class="price">6 113 107 ₽</div>
+        <div class="acts-row"><a class="order" href="p/a6/a636730724.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/f5/f5b3ad4b16.html"><img src="images/v2/f01e9a65e011ea6e.jpg" alt="Газовый генератор Pramac GGW350G в кожухе" loading="lazy"></a></div>
@@ -929,25 +922,25 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
         <div class="acts-row"><a class="order" href="p/f5/f5b3ad4b16.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/26/268aaa4b3c.html"><img src="images/v2/d69fdcd6b0d53b66.jpg" alt="Газовый генератор Pramac GGW350G в контейнере" loading="lazy"></a></div>
-        <h4><a href="p/26/268aaa4b3c.html">Газовый генератор Pramac GGW350G в контейнере</a></h4>
-        <div class="meta">400В · Generac (США)</div>
+        <div class="thumb"><a href="p/53/53e0d2fb9b.html"><img src="images/v2/d69fdcd6b0d53b66.jpg" alt="Газовый генератор Pramac GGW350G в контейнере с АВР" loading="lazy"></a></div>
+        <h4><a href="p/53/53e0d2fb9b.html">Газовый генератор Pramac GGW350G в контейнере с АВР</a></h4>
+        <div class="meta">400В · Generac (США) · Тип запуска: АВР</div>
         <div class="price">6 531 666 ₽</div>
-        <div class="acts-row"><a class="order" href="p/26/268aaa4b3c.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/53/53e0d2fb9b.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/be/be4b9df22d.html"><img src="images/v2/2061fc24e877f2c3.jpg" alt="Газовый генератор Pramac GGW350G с АВР" loading="lazy"></a></div>
-        <h4><a href="p/be/be4b9df22d.html">Газовый генератор Pramac GGW350G с АВР</a></h4>
-        <div class="meta">400В · Generac (США) · Тип запуска: АВР</div>
-        <div class="price">5 234 912 ₽</div>
-        <div class="acts-row"><a class="order" href="p/be/be4b9df22d.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/b3/b3aa66a5ec.html"><img src="images/v2/908672a76b7e4baf.jpg" alt="Газовый генератор Pramac GGW400G в кожухе с АВР" loading="lazy"></a></div>
-        <h4><a href="p/b3/b3aa66a5ec.html">Газовый генератор Pramac GGW400G в кожухе с АВР</a></h4>
-        <div class="meta">400В · Generac (США) · Тип запуска: АВР</div>
+        <div class="thumb"><a href="p/0e/0e55cd579f.html"><img src="images/v2/908672a76b7e4baf.jpg" alt="Газовый генератор Pramac GGW400G в кожухе" loading="lazy"></a></div>
+        <h4><a href="p/0e/0e55cd579f.html">Газовый генератор Pramac GGW400G в кожухе</a></h4>
+        <div class="meta">400В · Generac (США)</div>
         <div class="price">6 644 517 ₽</div>
-        <div class="acts-row"><a class="order" href="p/b3/b3aa66a5ec.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/0e/0e55cd579f.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/41/415acd4d3c.html"><img src="images/v2/d69fdcd6b0d53b66.jpg" alt="Газовый генератор Pramac GGW400G в контейнере" loading="lazy"></a></div>
+        <h4><a href="p/41/415acd4d3c.html">Газовый генератор Pramac GGW400G в контейнере</a></h4>
+        <div class="meta">400В · Generac (США)</div>
+        <div class="price">7 248 220 ₽</div>
+        <div class="acts-row"><a class="order" href="p/41/415acd4d3c.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/93/93fb92fe22.html"><img src="images/v2/a2e07a0f71da6ff1.jpg" alt="Газовый генератор Pramac GGW400G с АВР" loading="lazy"></a></div>
@@ -957,25 +950,25 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
         <div class="acts-row"><a class="order" href="p/93/93fb92fe22.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/58/587ec5bba9.html"><img src="images/v2/8987e20fc161e120.jpg" alt="Газовый генератор Pramac GGW420MA с АВР" loading="lazy"></a></div>
-        <h4><a href="p/58/587ec5bba9.html">Газовый генератор Pramac GGW420MA с АВР</a></h4>
-        <div class="meta">400В · MAN-Motortech (США) · Тип запуска: АВР</div>
-        <div class="price">9 223 121 ₽</div>
-        <div class="acts-row"><a class="order" href="p/58/587ec5bba9.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/89/89a858c2bd.html"><img src="images/v2/2bec05d676162b79.jpg" alt="Газовый генератор Pramac GGW500G в кожухе с АВР" loading="lazy"></a></div>
-        <h4><a href="p/89/89a858c2bd.html">Газовый генератор Pramac GGW500G в кожухе с АВР</a></h4>
-        <div class="meta">400В · Generac (США) · Тип запуска: АВР</div>
+        <div class="thumb"><a href="p/58/589e952b2a.html"><img src="images/v2/2bec05d676162b79.jpg" alt="Газовый генератор Pramac GGW500G в кожухе" loading="lazy"></a></div>
+        <h4><a href="p/58/589e952b2a.html">Газовый генератор Pramac GGW500G в кожухе</a></h4>
+        <div class="meta">400В · Generac (США)</div>
         <div class="price">9 064 595 ₽</div>
-        <div class="acts-row"><a class="order" href="p/89/89a858c2bd.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/58/589e952b2a.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/8f/8fc9d2effd.html"><img src="images/v2/215e8767def52f48.jpg" alt="Газовый генератор Pramac GGW500G с АВР" loading="lazy"></a></div>
-        <h4><a href="p/8f/8fc9d2effd.html">Газовый генератор Pramac GGW500G с АВР</a></h4>
+        <div class="thumb"><a href="p/04/04bb226b75.html"><img src="images/v2/d69fdcd6b0d53b66.jpg" alt="Газовый генератор Pramac GGW500G в контейнере с АВР" loading="lazy"></a></div>
+        <h4><a href="p/04/04bb226b75.html">Газовый генератор Pramac GGW500G в контейнере с АВР</a></h4>
         <div class="meta">400В · Generac (США) · Тип запуска: АВР</div>
-        <div class="price">8 284 125 ₽</div>
-        <div class="acts-row"><a class="order" href="p/8f/8fc9d2effd.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="price">9 795 238 ₽</div>
+        <div class="acts-row"><a class="order" href="p/04/04bb226b75.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/58/58d2815851.html"><img src="images/v2/a7e66f4539cc0e14.jpg" alt="Газовый генератор Pramac GGW50G в кожухе" loading="lazy"></a></div>
+        <h4><a href="p/58/58d2815851.html">Газовый генератор Pramac GGW50G в кожухе</a></h4>
+        <div class="meta">400В · Generac (США)</div>
+        <div class="price">1 486 198 ₽</div>
+        <div class="acts-row"><a class="order" href="p/58/58d2815851.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/83/836a89445c.html"><img src="images/v2/9cfc4d88b8869474.jpg" alt="Газовый генератор Pramac GGW50G в контейнере с АВР" loading="lazy"></a></div>
@@ -985,137 +978,144 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
         <div class="acts-row"><a class="order" href="p/83/836a89445c.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/60/601d501168.html"><img src="images/v2/94c7ea75a733b0e7.jpg" alt="Газовый генератор Pramac GGW625G в кожухе" loading="lazy"></a></div>
-        <h4><a href="p/60/601d501168.html">Газовый генератор Pramac GGW625G в кожухе</a></h4>
-        <div class="meta">400В · Generac (США)</div>
+        <div class="thumb"><a href="p/1e/1e4baedaa1.html"><img src="images/v2/94c7ea75a733b0e7.jpg" alt="Газовый генератор Pramac GGW625G в кожухе с АВР" loading="lazy"></a></div>
+        <h4><a href="p/1e/1e4baedaa1.html">Газовый генератор Pramac GGW625G в кожухе с АВР</a></h4>
+        <div class="meta">400В · Generac (США) · Тип запуска: АВР</div>
         <div class="price">14 486 431 ₽</div>
-        <div class="acts-row"><a class="order" href="p/60/601d501168.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/1e/1e4baedaa1.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/63/63db328842.html"><img src="images/v2/805754ecf1906eb2.jpg" alt="Газовый генератор Pramac GGW625G в контейнере с АВР" loading="lazy"></a></div>
-        <h4><a href="p/63/63db328842.html">Газовый генератор Pramac GGW625G в контейнере с АВР</a></h4>
+        <div class="thumb"><a href="p/9f/9f903be8fa.html"><img src="images/v2/94c7ea75a733b0e7.jpg" alt="Газовый генератор Pramac GGW625G с АВР" loading="lazy"></a></div>
+        <h4><a href="p/9f/9f903be8fa.html">Газовый генератор Pramac GGW625G с АВР</a></h4>
         <div class="meta">400В · Generac (США) · Тип запуска: АВР</div>
-        <div class="price">14 927 456 ₽</div>
-        <div class="acts-row"><a class="order" href="p/63/63db328842.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="price">13 269 311 ₽</div>
+        <div class="acts-row"><a class="order" href="p/9f/9f903be8fa.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/de/def48cca80.html"><img src="images/v2/828cb113dcc2d4b7.jpg" alt="Газовый генератор Pramac GGW625MA в кожухе" loading="lazy"></a></div>
-        <h4><a href="p/de/def48cca80.html">Газовый генератор Pramac GGW625MA в кожухе</a></h4>
-        <div class="meta">400В · MAN-Motortech (США)</div>
-        <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/de/def48cca80.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/b6/b668acef22.html"><img src="images/v2/805754ecf1906eb2.jpg" alt="Газовый генератор Pramac GGW625MA в контейнере с АВР" loading="lazy"></a></div>
-        <h4><a href="p/b6/b668acef22.html">Газовый генератор Pramac GGW625MA в контейнере с АВР</a></h4>
+        <div class="thumb"><a href="p/6d/6daab61363.html"><img src="images/v2/8f75b5f51ec6bcd0.jpg" alt="Газовый генератор Pramac GGW625MA в кожухе с АВР" loading="lazy"></a></div>
+        <h4><a href="p/6d/6daab61363.html">Газовый генератор Pramac GGW625MA в кожухе с АВР</a></h4>
         <div class="meta">400В · MAN-Motortech (США) · Тип запуска: АВР</div>
-        <div class="price">16 707 943 ₽</div>
-        <div class="acts-row"><a class="order" href="p/b6/b668acef22.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="price">16 332 835 ₽</div>
+        <div class="acts-row"><a class="order" href="p/6d/6daab61363.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/a9/a9f456cf99.html"><img src="images/v2/d8c7f786b8d02601.jpg" alt="Газовый генератор Pramac GGW70G в кожухе с АВР" loading="lazy"></a></div>
-        <h4><a href="p/a9/a9f456cf99.html">Газовый генератор Pramac GGW70G в кожухе с АВР</a></h4>
-        <div class="meta">400В · Generac (США) · Тип запуска: АВР</div>
-        <div class="price">1 686 394 ₽</div>
-        <div class="acts-row"><a class="order" href="p/a9/a9f456cf99.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/8a/8ae911b315.html"><img src="images/v2/94f94bc2e512119d.jpg" alt="Газовый генератор Pramac GGW625MA с АВР" loading="lazy"></a></div>
+        <h4><a href="p/8a/8ae911b315.html">Газовый генератор Pramac GGW625MA с АВР</a></h4>
+        <div class="meta">400В · MAN-Motortech (США) · Тип запуска: АВР</div>
+        <div class="price">15 427 576 ₽</div>
+        <div class="acts-row"><a class="order" href="p/8a/8ae911b315.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/70/7057b21610.html"><img src="images/v2/e00a1d8b10f0c5fd.jpg" alt="Газовый генератор Pramac GGW70G с АВР" loading="lazy"></a></div>
-        <h4><a href="p/70/7057b21610.html">Газовый генератор Pramac GGW70G с АВР</a></h4>
+        <div class="thumb"><a href="p/32/328481bae7.html"><img src="images/v2/afde22fc145f764c.jpg" alt="Газовый генератор Pramac GGW70G в контейнере с АВР" loading="lazy"></a></div>
+        <h4><a href="p/32/328481bae7.html">Газовый генератор Pramac GGW70G в контейнере с АВР</a></h4>
         <div class="meta">400В · Generac (США) · Тип запуска: АВР</div>
-        <div class="price">2 063 135 ₽</div>
-        <div class="acts-row"><a class="order" href="p/70/7057b21610.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="price">2 870 964 ₽</div>
+        <div class="acts-row"><a class="order" href="p/32/328481bae7.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/4e/4e256949d1.html"><img src="images/v2/7bb81a82810217a6.jpg" alt="Газовый генератор Pramac GGW750G в кожухе с АВР" loading="lazy"></a></div>
-        <h4><a href="p/4e/4e256949d1.html">Газовый генератор Pramac GGW750G в кожухе с АВР</a></h4>
-        <div class="meta">400В · Generac (США) · Тип запуска: АВР</div>
+        <div class="thumb"><a href="p/3e/3ed0565074.html"><img src="images/v2/7bb81a82810217a6.jpg" alt="Газовый генератор Pramac GGW750G в кожухе" loading="lazy"></a></div>
+        <h4><a href="p/3e/3ed0565074.html">Газовый генератор Pramac GGW750G в кожухе</a></h4>
+        <div class="meta">400В · Generac (США)</div>
         <div class="price">19 666 104 ₽</div>
-        <div class="acts-row"><a class="order" href="p/4e/4e256949d1.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/3e/3ed0565074.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/3c/3c59fa7742.html"><img src="images/v2/7bb81a82810217a6.jpg" alt="Газовый генератор Pramac GGW750G с АВР" loading="lazy"></a></div>
-        <h4><a href="p/3c/3c59fa7742.html">Газовый генератор Pramac GGW750G с АВР</a></h4>
+        <div class="thumb"><a href="p/70/7072d5234e.html"><img src="images/v2/805754ecf1906eb2.jpg" alt="Газовый генератор Pramac GGW750G в контейнере с АВР" loading="lazy"></a></div>
+        <h4><a href="p/70/7072d5234e.html">Газовый генератор Pramac GGW750G в контейнере с АВР</a></h4>
         <div class="meta">400В · Generac (США) · Тип запуска: АВР</div>
-        <div class="price">18 991 962 ₽</div>
-        <div class="acts-row"><a class="order" href="p/3c/3c59fa7742.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="price">20 723 215 ₽</div>
+        <div class="acts-row"><a class="order" href="p/70/7072d5234e.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/22/22ec3f9ae0.html"><img src="images/v2/7d6f99e5b40ce1e7.jpg" alt="Газовый генератор REG BG10-230 с АВР" loading="lazy"></a></div>
-        <h4><a href="p/22/22ec3f9ae0.html">Газовый генератор REG BG10-230 с АВР</a></h4>
+        <div class="thumb"><a href="p/0f/0f68694f78.html"><img src="images/v2/eec3cbc5cc2c8ef4.jpg" alt="Газовый генератор REG BG10-230 в контейнере" loading="lazy"></a></div>
+        <h4><a href="p/0f/0f68694f78.html">Газовый генератор REG BG10-230 в контейнере</a></h4>
+        <div class="meta">230В · Briggs&amp;Stratton (США)</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/0f/0f68694f78.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/d9/d9163fc585.html"><img src="images/v2/0aced792b37492f3.jpg" alt="Газовый генератор REG BG10-230S в кожухе с АВР" loading="lazy"></a></div>
+        <h4><a href="p/d9/d9163fc585.html">Газовый генератор REG BG10-230S в кожухе с АВР</a></h4>
         <div class="meta">230В · Briggs&amp;Stratton (США) · Тип запуска: АВР</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/22/22ec3f9ae0.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/d9/d9163fc585.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/40/4053777db2.html"><img src="images/v2/eec3cbc5cc2c8ef4.jpg" alt="Газовый генератор REG BG10-380 в контейнере" loading="lazy"></a></div>
-        <h4><a href="p/40/4053777db2.html">Газовый генератор REG BG10-380 в контейнере</a></h4>
-        <div class="meta">400В · Briggs&amp;Stratton (США)</div>
-        <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/40/4053777db2.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/b3/b3c5db269a.html"><img src="images/v2/7d6f99e5b40ce1e7.jpg" alt="Газовый генератор REG BG10-380 с АВР" loading="lazy"></a></div>
-        <h4><a href="p/b3/b3c5db269a.html">Газовый генератор REG BG10-380 с АВР</a></h4>
+        <div class="thumb"><a href="p/71/71b8bb93e0.html"><img src="images/v2/eec3cbc5cc2c8ef4.jpg" alt="Газовый генератор REG BG10-380 в контейнере с АВР" loading="lazy"></a></div>
+        <h4><a href="p/71/71b8bb93e0.html">Газовый генератор REG BG10-380 в контейнере с АВР</a></h4>
         <div class="meta">400В · Briggs&amp;Stratton (США) · Тип запуска: АВР</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/b3/b3c5db269a.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/71/71b8bb93e0.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/ed/ed0ba90aa1.html"><img src="images/v2/5fc2c78b10002aa7.jpg" alt="Газовый генератор REG BG16-230 в контейнере с АВР" loading="lazy"></a></div>
-        <h4><a href="p/ed/ed0ba90aa1.html">Газовый генератор REG BG16-230 в контейнере с АВР</a></h4>
+        <div class="thumb"><a href="p/86/86612530d0.html"><img src="images/v2/0aced792b37492f3.jpg" alt="Газовый генератор REG BG10-380S в кожухе с АВР" loading="lazy"></a></div>
+        <h4><a href="p/86/86612530d0.html">Газовый генератор REG BG10-380S в кожухе с АВР</a></h4>
+        <div class="meta">400В · Briggs&amp;Stratton (США) · Тип запуска: АВР</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/86/86612530d0.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/70/70b4c2769a.html"><img src="images/v2/7a13e6010e4ea234.jpg" alt="Газовый генератор REG BG16-230 с АВР" loading="lazy"></a></div>
+        <h4><a href="p/70/70b4c2769a.html">Газовый генератор REG BG16-230 с АВР</a></h4>
         <div class="meta">230В · Briggs&amp;Stratton (США) · Тип запуска: АВР</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/ed/ed0ba90aa1.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/70/70b4c2769a.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/61/61328824d7.html"><img src="images/v2/5fc2c78b10002aa7.jpg" alt="Газовый генератор REG BG16-380 в контейнере с АВР" loading="lazy"></a></div>
-        <h4><a href="p/61/61328824d7.html">Газовый генератор REG BG16-380 в контейнере с АВР</a></h4>
+        <div class="thumb"><a href="p/ce/ce1152c4ff.html"><img src="images/v2/cec0c62026e2cd3e.jpg" alt="Газовый генератор REG BG16-380 с АВР" loading="lazy"></a></div>
+        <h4><a href="p/ce/ce1152c4ff.html">Газовый генератор REG BG16-380 с АВР</a></h4>
         <div class="meta">400В · Briggs&amp;Stratton (США) · Тип запуска: АВР</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/61/61328824d7.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/ce/ce1152c4ff.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/08/08e7240cc5.html"><img src="images/v2/4fbca564522d7285.jpg" alt="Газовый генератор REG BG16-380S в кожухе с АВР" loading="lazy"></a></div>
-        <h4><a href="p/08/08e7240cc5.html">Газовый генератор REG BG16-380S в кожухе с АВР</a></h4>
-        <div class="meta">400В · Briggs&amp;Stratton (США) · Тип запуска: АВР</div>
-        <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/08/08e7240cc5.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/1a/1ad6b98c71.html"><img src="images/v2/52d5d8807ceb1189.jpg" alt="Газовый генератор REG G114-3-RE-LF с АВР" loading="lazy"></a></div>
-        <h4><a href="p/1a/1ad6b98c71.html">Газовый генератор REG G114-3-RE-LF с АВР</a></h4>
+        <div class="thumb"><a href="p/93/93e3669f3f.html"><img src="images/v2/28c495a918a5790c.jpg" alt="Газовый генератор REG G114-3-RE-LF в контейнере с АВР" loading="lazy"></a></div>
+        <h4><a href="p/93/93e3669f3f.html">Газовый генератор REG G114-3-RE-LF в контейнере с АВР</a></h4>
         <div class="meta">400В · REG (Россия) · Тип запуска: АВР</div>
-        <div class="price">2 402 690 ₽</div>
-        <div class="acts-row"><a class="order" href="p/1a/1ad6b98c71.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="price">3 253 234 ₽</div>
+        <div class="acts-row"><a class="order" href="p/93/93e3669f3f.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/9b/9b08573465.html"><img src="images/v2/1003571f9720ee40.jpg" alt="Газовый генератор REG G12-1-RE-LF с АВР" loading="lazy"></a></div>
-        <h4><a href="p/9b/9b08573465.html">Газовый генератор REG G12-1-RE-LF с АВР</a></h4>
-        <div class="meta">230В · REG (Россия) · Тип запуска: АВР</div>
-        <div class="price">1 067 599 ₽</div>
-        <div class="acts-row"><a class="order" href="p/9b/9b08573465.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/e1/e110500c8f.html"><img src="images/v2/52d5d8807ceb1189.jpg" alt="Газовый генератор REG G132-3-RE-LF с АВР" loading="lazy"></a></div>
-        <h4><a href="p/e1/e110500c8f.html">Газовый генератор REG G132-3-RE-LF с АВР</a></h4>
-        <div class="meta">400В · REG (Россия) · Тип запуска: АВР</div>
-        <div class="price">2 501 630 ₽</div>
-        <div class="acts-row"><a class="order" href="p/e1/e110500c8f.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/3f/3f0c4cbc9e.html"><img src="images/v2/1003571f9720ee40.jpg" alt="Газовый генератор REG G15-3-RE-LF с АВР" loading="lazy"></a></div>
-        <h4><a href="p/3f/3f0c4cbc9e.html">Газовый генератор REG G15-3-RE-LF с АВР</a></h4>
-        <div class="meta">400В · REG (Россия) · Тип запуска: АВР</div>
-        <div class="price">1 131 440 ₽</div>
-        <div class="acts-row"><a class="order" href="p/3f/3f0c4cbc9e.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
-      </div>
-      <div class="item">
-        <div class="thumb"><a href="p/94/94364cca3d.html"><img src="images/v2/9cfc4d88b8869474.jpg" alt="Газовый генератор REG G18-1-RE-LF в контейнере с АВР" loading="lazy"></a></div>
-        <h4><a href="p/94/94364cca3d.html">Газовый генератор REG G18-1-RE-LF в контейнере с АВР</a></h4>
+        <div class="thumb"><a href="p/32/3206222a09.html"><img src="images/v2/9cfc4d88b8869474.jpg" alt="Газовый генератор REG G12-1-RE-LF в контейнере с АВР" loading="lazy"></a></div>
+        <h4><a href="p/32/3206222a09.html">Газовый генератор REG G12-1-RE-LF в контейнере с АВР</a></h4>
         <div class="meta">230В · REG (Россия) · Тип запуска: АВР</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/94/94364cca3d.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/32/3206222a09.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/ed/edef1a0827.html"><img src="images/v2/54110388e2afee9c.jpg" alt="Газовый генератор REG G12-1-RE-LS в кожухе с АВР" loading="lazy"></a></div>
+        <h4><a href="p/ed/edef1a0827.html">Газовый генератор REG G12-1-RE-LS в кожухе с АВР</a></h4>
+        <div class="meta">230В · REG (Россия) · Тип запуска: АВР</div>
+        <div class="price">1 126 689 ₽</div>
+        <div class="acts-row"><a class="order" href="p/ed/edef1a0827.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/d5/d5d8833146.html"><img src="images/v2/9cfc4d88b8869474.jpg" alt="Газовый генератор REG G15-3-RE-LF в контейнере с АВР" loading="lazy"></a></div>
+        <h4><a href="p/d5/d5d8833146.html">Газовый генератор REG G15-3-RE-LF в контейнере с АВР</a></h4>
+        <div class="meta">400В · REG (Россия) · Тип запуска: АВР</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/d5/d5d8833146.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/31/31a8af67bc.html"><img src="images/v2/54110388e2afee9c.jpg" alt="Газовый генератор REG G15-3-RE-LS в кожухе с АВР" loading="lazy"></a></div>
+        <h4><a href="p/31/31a8af67bc.html">Газовый генератор REG G15-3-RE-LS в кожухе с АВР</a></h4>
+        <div class="meta">400В · REG (Россия) · Тип запуска: АВР</div>
+        <div class="price">1 196 558 ₽</div>
+        <div class="acts-row"><a class="order" href="p/31/31a8af67bc.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/c4/c43be45561.html"><img src="images/v2/1003571f9720ee40.jpg" alt="Газовый генератор REG G18-1-RE-LF с АВР" loading="lazy"></a></div>
+        <h4><a href="p/c4/c43be45561.html">Газовый генератор REG G18-1-RE-LF с АВР</a></h4>
+        <div class="meta">230В · REG (Россия) · Тип запуска: АВР</div>
+        <div class="price">1 258 642 ₽</div>
+        <div class="acts-row"><a class="order" href="p/c4/c43be45561.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+      </div>
+      <div class="item">
+        <div class="thumb"><a href="p/53/53195de74c.html"><img src="images/v2/946ba784d54a57a5.jpg" alt="Газовый генератор REG G193-3-RE-LF Cummins" loading="lazy"></a></div>
+        <h4><a href="p/53/53195de74c.html">Газовый генератор REG G193-3-RE-LF Cummins</a></h4>
+        <div class="meta">Cummins (Великобритания) · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер, кожух; Вид: на раме</div>
+        <div class="price">3 937 812 ₽</div>
+        <div class="acts-row"><a class="order" href="p/53/53195de74c.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
     </div>
     <div class="pager">
