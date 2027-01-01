@@ -56,21 +56,28 @@
   var acts = pdp.querySelector('.acts');
   if (!acts) return;
 
+  /* без входа кнопку КП не показываем (и в липкой панели тоже) */
+  if (!auth) {
+    if (!document.getElementById('kp-css-hide')) {
+      var sth = document.createElement('style'); sth.id = 'kp-css-hide';
+      sth.textContent = '#sbar-kp{display:none!important}';
+      document.head.appendChild(sth);
+    }
+    return;
+  }
+
   var btn = document.createElement('a');
-  btn.className = 'btn' + (auth ? '' : ' sec');
+  btn.className = 'btn';
   btn.id = 'kp-open';
-  btn.href = auth ? '#' : 'login.html?next=' + encodeURIComponent(location.pathname);
-  btn.textContent = auth ? 'Коммерческое предложение (.docx)' : 'Коммерческое предложение — вход для клиентов';
+  btn.href = '#';
+  btn.textContent = 'Коммерческое предложение (.docx)';
   acts.appendChild(btn);
 
   var who = document.createElement('div');
   who.id = 'kp-who';
   who.className = 'kp-who';
-  if (auth) who.innerHTML = 'Клиент: <b>' + esc(auth.n) + '</b> · <a href="#" id="kp-exit">выйти</a>';
-  else who.textContent = 'Коммерческое предложение доступно после входа для клиентов.';
+  who.innerHTML = 'Клиент: <b>' + esc(auth.n) + '</b> · <a href="#" id="kp-exit">выйти</a>';
   acts.parentNode.insertBefore(who, acts.nextSibling);
-
-  if (!auth) return;
 
   document.addEventListener('click', function(e){
     if (e.target && e.target.id === 'kp-exit') { e.preventDefault(); dropAuth(); location.reload(); }
