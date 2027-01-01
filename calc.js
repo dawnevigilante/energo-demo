@@ -6,7 +6,7 @@
   var out = document.getElementById('calc-out');
   var items = document.getElementById('calc-items');
   var more = document.getElementById('calc-more');
-  var DATA = null, loading = false, lastNeed = 0, afterLoad = null;
+  var DATA = null, loading = false, lastNeed = 0, lastWelder = false, afterLoad = null;
 
   function fmt(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ' '); }
   function money(n) { return n ? fmt(n) + ' ₽' : 'Цена по запросу'; }
@@ -28,29 +28,48 @@
     document.head.appendChild(s);
   }
 
-  function showOffers() {
+  function brandOf(r) { return ((r[3] || '') + ' ' + (r[0] || '')).toLowerCase(); }
+  function isWelderPri(r) {
+    var s = brandOf(r);
+    return s.indexOf('амперос') >= 0 || s.indexOf('tss') >= 0 || s.indexOf('тсс') >= 0;
+  }
+
+  function showOffers(welder) {
     if (more) more.hidden = true;
     if (!items) return;
     items.innerHTML = '<div class="calc-hint">Подбираю из каталога…</div>';
     load(function () {
       var need = lastNeed;
       var cats = window.SEARCH_CATS || [];
-      var ci = -1, cname = 'dizel';
-      for (var i = 0; i < cats.length; i++) if (cats[i][0] === 'dizel') { ci = i; break; }
+      var ci = -1, code = welder ? 'svarka' : 'dizel';
+      for (var i = 0; i < cats.length; i++) if (cats[i][0] === code) { ci = i; break; }
       var res = [];
       for (var k = 0; k < DATA.length; k++) {
         var r = DATA[k];
         if (ci >= 0 && r[7] !== ci) continue;
-        var kw = r[2] || 0;
-        if (!kw || kw < need || kw > need * 1.6) continue;
+        if (welder && !isWelderPri(r)) continue;
         res.push(r);
       }
-      res.sort(function (a, b) { return (a[2] - b[2]) || ((a[1] || 1e12) - (b[1] || 1e12)); });
-      var seen = {}, picked = [];
-      for (var j = 0; j < res.length && picked.length < 4; j++) {
-        var key = res[j][0];
-        if (seen[key]) continue;
-        seen[key] = 1; picked.push(res[j]);
+      var picked = [];
+      if (welder) {
+        // сварочные генераторы: только Амперос и ТСС, по 2 ближайших к расчётной мощности марки
+        function d(r) { var kw = r[2] || 0; return Math.abs(kw - need) + (kw < need ? 1000 : 0); }
+        function byBrand(rx) {
+          return res.filter(function (r) { return rx.test(brandOf(r)); })
+            .sort(function (a, b) { return (d(a) - d(b)) || ((a[1] || 1e12) - (b[1] || 1e12)); })
+            .slice(0, 2);
+        }
+        picked = byBrand(/амперос/).concat(byBrand(/tss|тсс/))
+          .sort(function (a, b) { return (a[2] - b[2]) || ((a[1] || 1e12) - (b[1] || 1e12)); });
+      } else {
+        res = res.filter(function (r) { var kw = r[2] || 0; return kw && kw >= need && kw <= need * 1.6; });
+        res.sort(function (a, b) { return (a[2] - b[2]) || ((a[1] || 1e12) - (b[1] || 1e12)); });
+        var seen = {};
+        for (var j = 0; j < res.length && picked.length < 4; j++) {
+          var key = res[j][0];
+          if (seen[key]) continue;
+          seen[key] = 1; picked.push(res[j]);
+        }
       }
       if (!picked.length) {
         items.innerHTML = '<div class="calc-hint">В каталоге нет готовых позиций в этом диапазоне — уточните задачу, подберём под заказ.</div>';
@@ -62,8 +81,13 @@
       }
       if (more) {
         more.hidden = false;
-        more.href = 'search.html?q=' + encodeURIComponent(need + ' кВт');
-        more.textContent = 'Все генераторы от ' + need + ' кВт →';
+        if (welder) {
+          more.href = 'search.html?q=' + encodeURIComponent('сварочный генератор');
+          more.textContent = 'Все сварочные генераторы →';
+        } else {
+          more.href = 'search.html?q=' + encodeURIComponent(need + ' кВт');
+          more.textContent = 'Все генераторы от ' + need + ' кВт →';
+        }
       }
     });
   }
@@ -92,7 +116,9 @@
       '<p class="calc-note">Нагрузка ' + String(Math.round(sum * 10) / 10).replace('.', ',') + ' кВт' +
       (extra > 0 ? ', пусковой запас +' + String(Math.round(extra * 10) / 10).replace('.', ',') + ' кВт' : '') +
       ', резерв 15%. Рекомендуемая мощность — <b>от ' + need + ' кВт</b>.</p>';
-    if (need !== lastNeed) { lastNeed = need; showOffers(); }
+    var welder = false;
+    for (var w = 0; w < ins.length; w++) if (ins[w].getAttribute('data-cat') === 'svarka') welder = true;
+    if (need !== lastNeed || welder !== lastWelder) { lastNeed = need; lastWelder = welder; showOffers(welder); }
   }
 
   box.addEventListener('change', calc);
