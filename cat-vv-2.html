@@ -560,11 +560,13 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
 .filts{border:1px solid #e5e2d6;background:var(--off);padding:14px 16px;margin:0 0 22px}
 .filts .frow{display:flex;align-items:flex-start;gap:10px;margin:7px 0}
 .filts .flab{flex:0 0 110px;font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--grey);padding-top:9px}
-.filts .fchips{display:flex;flex-wrap:wrap;gap:7px}
-.filts .fch{border:1px solid #cfc9b5;background:#fff;padding:6px 12px;font-size:14px;font-weight:600;font-family:inherit;color:var(--black);cursor:pointer;line-height:1.3}
+.filts .fchips{display:flex;flex-wrap:wrap;gap:6px}
+.filts .fch{border:1px solid #cfc9b5;background:#fff;padding:5px 10px;font-size:13.5px;font-weight:600;font-family:inherit;color:var(--black);cursor:pointer;line-height:1.3}
 .filts .fch span{color:var(--grey);font-weight:600;font-size:12px;margin-left:2px}
 .filts .fch:hover{border-color:var(--black)}
 .filts .fch.on{background:var(--yellow);border-color:var(--yellow)}
+.filts .fch.z{opacity:.4}
+.filts .fch.z:not(.on){cursor:default}
 .filts .fch.on span{color:#3a3000}
 .filts .fstat{justify-content:space-between;align-items:center;margin-top:2px}
 .filts .fcount{font-size:13px;color:var(--grey)}
@@ -572,6 +574,7 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
 .filts .freset{border:0;background:none;text-decoration:underline;font-size:13px;font-family:inherit;color:var(--grey);cursor:pointer;padding:6px 0}
 .filts .freset:hover{color:var(--black)}
 .fmore{margin:22px 0 0}
+.fempty{margin:26px 0;color:var(--grey);font-size:15px}
 .fmore-btn{display:inline-block;border:2px solid var(--black);background:#fff;color:var(--black);padding:11px 26px;font-weight:800;font-size:15px;font-family:inherit;cursor:pointer}
 .fmore-btn:hover{background:var(--yellow);border-color:var(--yellow)}
 .fempty{padding:26px 0;color:var(--grey);font-size:15px}
@@ -611,13 +614,17 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
 </section>
 <section class="alt">
   <div class="wrap">
-    <div class="chips kwbar"><a href="cat-vv-kw-500.html">500 кВт</a> <a href="cat-vv-kw-600.html">600 кВт</a> <a href="cat-vv-kw-800.html">800 кВт</a></div>
         <div class="filts" id="filts" data-src="f-vv.js">
-      <div class="frow"><span class="flab">Топливо</span><div class="fchips"><button type="button" class="fch" data-grp="fuel" data-b="1">дизель</button><button type="button" class="fch" data-grp="fuel" data-b="2">бензин</button><button type="button" class="fch" data-grp="fuel" data-b="4">газ</button></div></div>
-      <div class="frow"><span class="flab">Охлаждение</span><div class="fchips"><button type="button" class="fch" data-grp="cool" data-b="8">жидкостное</button><button type="button" class="fch" data-grp="cool" data-b="16">воздушное</button></div></div>
-      <div class="frow"><span class="flab">Исполнение</span><div class="fchips"><button type="button" class="fch" data-grp="enc" data-b="32">в кожухе</button><button type="button" class="fch" data-grp="enc" data-b="64">без кожуха</button><button type="button" class="fch" data-grp="enc" data-b="128">контейнер</button></div></div>
-      <div class="frow"><span class="flab">АВР</span><div class="fchips"><button type="button" class="fch" data-grp="avr" data-b="1024">с АВР</button><button type="button" class="fch" data-grp="avr" data-b="2048">без АВР</button></div></div>
-      <div class="frow"><span class="flab">Запуск</span><div class="fchips"><button type="button" class="fch" data-grp="start" data-b="256">электростартер</button><button type="button" class="fch" data-grp="start" data-b="512">ручной</button></div></div>
+      <div class="frow"><span class="flab">Мощность</span><div class="fchips"><button type="button" class="fch" data-grp="kw" data-f="kw" data-lo="150" data-hi="500" data-label="150–500 кВт">150–500 кВт <span>6</span></button><button type="button" class="fch" data-grp="kw" data-f="kw" data-lo="500" data-hi="99999" data-label="от 500 кВт">от 500 кВт <span>94</span></button></div></div>
+      <div class="frow"><span class="flab">Цена</span><div class="fchips"><button type="button" class="fch" data-grp="price" data-f="price" data-lo="5000000" data-hi="15000000" data-label="5–15 млн ₽">5–15 млн ₽ <span>10</span></button><button type="button" class="fch" data-grp="price" data-f="price" data-lo="15000000" data-hi="999999999999" data-label="от 15 млн ₽">от 15 млн ₽ <span>18</span></button><button type="button" class="fch" data-grp="price" data-zero="1" data-label="цена по запросу">цена по запросу <span>72</span></button></div></div>
+      <div class="frow"><span class="flab">Топливо</span><div class="fchips"><button type="button" class="fch" data-grp="fuel" data-b="1" data-label="дизель">дизель <span>100</span></button></div></div>
+      <div class="frow"><span class="flab">Напряжение</span><div class="fchips"><button type="button" class="fch" data-grp="volt" data-b="8192" data-label="400 В">400 В <span>10</span></button></div></div>
+      <div class="frow"><span class="flab">Исполнение</span><div class="fchips"><button type="button" class="fch" data-grp="enc" data-b="64" data-label="без кожуха">без кожуха <span>99</span></button><button type="button" class="fch" data-grp="enc" data-b="128" data-label="контейнер">контейнер <span>71</span></button></div></div>
+      <div class="frow"><span class="flab">Охлаждение</span><div class="fchips"><button type="button" class="fch" data-grp="cool" data-b="8" data-label="жидкостное">жидкостное <span>100</span></button></div></div>
+      <div class="frow"><span class="flab">Запуск</span><div class="fchips"><button type="button" class="fch" data-grp="start" data-b="256" data-label="электростартер">электростартер <span>100</span></button></div></div>
+      <div class="frow"><span class="flab">АВР</span><div class="fchips"><button type="button" class="fch" data-grp="avr" data-b="1024" data-label="с АВР">с АВР <span>2</span></button><button type="button" class="fch" data-grp="avr" data-b="2048" data-label="без АВР">без АВР <span>98</span></button></div></div>
+      <div class="frow"><span class="flab">Частота</span><div class="fchips"><button type="button" class="fch" data-grp="freq" data-b="16384" data-label="50 Гц">50 Гц <span>100</span></button></div></div>
+      <div class="frow"><span class="flab">Двигатель</span><div class="fchips"><button type="button" class="fch" data-grp="brand" data-s="Cummins" data-label="Cummins">Cummins <span>36</span></button><button type="button" class="fch" data-grp="brand" data-s="Baudouin" data-label="Baudouin">Baudouin <span>26</span></button><button type="button" class="fch" data-grp="brand" data-s="Perkins" data-label="Perkins">Perkins <span>14</span></button><button type="button" class="fch" data-grp="brand" data-s="Mitsubishi" data-label="Mitsubishi">Mitsubishi <span>13</span></button></div></div>
       <div class="frow fstat"><span class="fcount" id="fcount"></span><button type="button" class="freset" id="freset">Сбросить фильтры</button></div>
     </div>
     <div class="fmore" id="fmorewrap" hidden><button type="button" class="fmore-btn" id="fmore">Показать ещё</button></div>

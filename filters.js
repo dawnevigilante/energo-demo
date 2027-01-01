@@ -1,4 +1,6 @@
-/* Фильтры каталога: топливо, охлаждение, исполнение, АВР, запуск.
+/* Фильтры каталога (v9): многозначный выбор.
+   Внутри группы чипы складываются по ИЛИ (можно нажать несколько),
+   между группами — по И. Счётчики пересчитываются под текущий выбор.
    Индекс раздела (f-<slug>.js) грузится лениво при первом клике по чипу. */
 (function () {
   var box = document.getElementById('filts');
@@ -14,30 +16,23 @@
   var origPager = pager ? pager.outerHTML : '';
   var pagerShown = true;
   var DATA = null, loaded = false, loading = false;
-  var state = {};          // группа -> бит
-  var cur = [];            // текущая выборка
+  var chips = [].slice.call(box.querySelectorAll('.fch'));
+  var groups = {};
+  var cur = [];
   var shown = 0;
   var STEP = 60;
 
   if (fmorewrap && pager && pager.parentNode) {
     pager.parentNode.insertBefore(fmorewrap, pager);
   }
-  var chips = [].slice.call(box.querySelectorAll('.fch'));
   chips.forEach(function (el) {
-    el.setAttribute('data-label', el.textContent.trim());
+    if (!el.getAttribute('data-label')) el.setAttribute('data-label', el.textContent.trim());
+    var g = el.getAttribute('data-grp');
+    (groups[g] = groups[g] || []).push(el);
     el.addEventListener('click', function () {
-      var bit = parseInt(el.getAttribute('data-b'), 10);
-      withData(function () {
-        var g = el.getAttribute('data-grp');
-        if (state[g] === bit) { delete state[g]; el.classList.remove('on'); }
-        else {
-          var prev = box.querySelector('.fch.on[data-grp="' + g + '"]');
-          if (prev) prev.classList.remove('on');
-          state[g] = bit;
-          el.classList.add('on');
-        }
-        apply();
-      });
+      if (el.classList.contains('z') && !el.classList.contains('on')) return;
+      el.classList.toggle('on');
+      withData(apply);
     });
   });
 
@@ -72,48 +67,91 @@
     s.onload = function () {
       loaded = true; loading = false;
       DATA = window.FDATA || [];
-      countChips();
+      countChips([]);
       cb();
     };
     s.onerror = function () { loading = false; };
     document.head.appendChild(s);
   }
 
-  function countChips() {
-    chips.forEach(function (el) {
-      var bit = parseInt(el.getAttribute('data-b'), 10) | 0;
-      var n = 0;
-      for (var i = 0; i < DATA.length; i++) if (DATA[i][6] & bit) n++;
-      el.setAttribute('data-n', n);
-      if (!n) { el.style.display = 'none'; return; }
-      el.innerHTML = esc(el.getAttribute('data-label')) + ' <span>' + fmt(n) + '</span>';
-    });
+  // --- подходит ли чип строке данных (бит, диапазон kW/цены, бренд, «по запросу»)
+  function chipOk(el, r) {
+    var b = el.getAttribute('data-b');
+    if (b) return (r[6] & (b | 0)) !== 0;
+    if (el.getAttribute('data-zero')) return !r[1];
+    var lo = el.getAttribute('data-lo');
+    if (lo !== null) {
+      var v = el.getAttribute('data-f') === 'price' ? r[1] : r[2];
+      if (!v || v <= 0) return false;
+      if (v < +lo) return false;
+      var hi = el.getAttribute('data-hi');
+      if (hi && v >= +hi) return false;
+      return true;
+    }
+    var s = el.getAttribute('data-s');
+    if (s) return r[7] === s;
+    return false;
   }
 
-  function activeBits() {
+  function groupSel(g) {
+    return (groups[g] || []).filter(function (el) { return el.classList.contains('on'); });
+  }
+
+  function activeGroups() {
     var out = [];
-    for (var k in state) if (state[k]) out.push(state[k]);
+    for (var g in groups) {
+      var s = groupSel(g);
+      if (s.length) out.push([g, s]);
+    }
     return out;
   }
 
+  function rowMatches(r, sel) {
+    for (var i = 0; i < sel.length; i++) {
+      var cs = sel[i][1], ok = false;
+      for (var j = 0; j < cs.length; j++) if (chipOk(cs[j], r)) { ok = true; break; }
+      if (!ok) return false;
+    }
+    return true;
+  }
+
+  // счётчик чипа = число позиций, подходящих под все ДРУГИЕ группы + под этот чип
+  function countChips(sel) {
+    for (var g in groups) {
+      var others = sel.filter(function (p) { return p[0] !== g; });
+      var rows = DATA.filter(function (r) { return rowMatches(r, others); });
+      groups[g].forEach(function (el) {
+        var n = 0;
+        for (var i = 0; i < rows.length; i++) if (chipOk(el, rows[i])) n++;
+        el.setAttribute('data-n', n);
+        el.classList.toggle('z', !n);
+        el.innerHTML = esc(el.getAttribute('data-label')) + ' <span>' + fmt(n) + '</span>';
+        if (!el.getAttribute('data-init')) {
+          el.setAttribute('data-init', '1');
+          el.style.display = n ? '' : 'none';
+        }
+      });
+    }
+  }
+
   function apply() {
-    var bits = activeBits();
-    if (!bits.length) {
+    if (!loaded) return;
+    var sel = activeGroups();
+    if (!sel.length) {
       cat.innerHTML = origCat;
       if (pager) { pager.style.display = pagerShown ? '' : 'none'; }
       if (fmorewrap) fmorewrap.hidden = true;
       fcount.textContent = '';
-      cur = [];
+      cur = []; shown = 0;
+      countChips([]);
       return;
     }
     if (pager) pager.style.display = 'none';
-    cur = DATA.filter(function (r) {
-      for (var i = 0; i < bits.length; i++) if (!(r[6] & bits[i])) return false;
-      return true;
-    });
+    cur = DATA.filter(function (r) { return rowMatches(r, sel); });
     shown = 0;
     cat.innerHTML = '';
     renderMore();
+    countChips(sel);
   }
 
   function renderMore() {
@@ -137,7 +175,6 @@
   if (fmore) fmore.addEventListener('click', function () { renderMore(); });
 
   if (freset) freset.addEventListener('click', function () {
-    state = {};
     chips.forEach(function (el) { el.classList.remove('on'); });
     if (!loaded) { fcount.textContent = ''; return; }
     apply();

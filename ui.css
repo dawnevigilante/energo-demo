@@ -97,11 +97,13 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
 .filts{border:1px solid #e5e2d6;background:var(--off);padding:14px 16px;margin:0 0 22px}
 .filts .frow{display:flex;align-items:flex-start;gap:10px;margin:7px 0}
 .filts .flab{flex:0 0 110px;font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--grey);padding-top:9px}
-.filts .fchips{display:flex;flex-wrap:wrap;gap:7px}
-.filts .fch{border:1px solid #cfc9b5;background:#fff;padding:6px 12px;font-size:14px;font-weight:600;font-family:inherit;color:var(--black);cursor:pointer;line-height:1.3}
+.filts .fchips{display:flex;flex-wrap:wrap;gap:6px}
+.filts .fch{border:1px solid #cfc9b5;background:#fff;padding:5px 10px;font-size:13.5px;font-weight:600;font-family:inherit;color:var(--black);cursor:pointer;line-height:1.3}
 .filts .fch span{color:var(--grey);font-weight:600;font-size:12px;margin-left:2px}
 .filts .fch:hover{border-color:var(--black)}
 .filts .fch.on{background:var(--yellow);border-color:var(--yellow)}
+.filts .fch.z{opacity:.4}
+.filts .fch.z:not(.on){cursor:default}
 .filts .fch.on span{color:#3a3000}
 .filts .fstat{justify-content:space-between;align-items:center;margin-top:2px}
 .filts .fcount{font-size:13px;color:var(--grey)}
@@ -109,6 +111,7 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
 .filts .freset{border:0;background:none;text-decoration:underline;font-size:13px;font-family:inherit;color:var(--grey);cursor:pointer;padding:6px 0}
 .filts .freset:hover{color:var(--black)}
 .fmore{margin:22px 0 0}
+.fempty{margin:26px 0;color:var(--grey);font-size:15px}
 .fmore-btn{display:inline-block;border:2px solid var(--black);background:#fff;color:var(--black);padding:11px 26px;font-weight:800;font-size:15px;font-family:inherit;cursor:pointer}
 .fmore-btn:hover{background:var(--yellow);border-color:var(--yellow)}
 .fempty{padding:26px 0;color:var(--grey);font-size:15px}
