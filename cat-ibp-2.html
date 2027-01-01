@@ -28,9 +28,9 @@
   .head{display:flex;align-items:center;justify-content:space-between;height:76px;position:relative}
   .logo{font-weight:900;font-size:30px;letter-spacing:.5px;text-transform:uppercase}
   .logo span{color:var(--yellow)}
-  nav a{margin-left:20px;font-size:15px;font-weight:600;opacity:.9;white-space:nowrap}
+  nav a{margin-left:16px;font-size:15px;font-weight:600;opacity:.9;white-space:nowrap}
   nav a:hover{color:var(--yellow);opacity:1}
-  .phone{background:var(--yellow);color:var(--black);padding:10px 18px;font-weight:800;border-radius:4px;white-space:nowrap}
+  .phone{background:var(--yellow);color:var(--black);padding:10px 18px;font-weight:800;border-radius:4px;white-space:nowrap;margin-left:16px;flex:0 0 auto}
   .nav-toggle{position:absolute;opacity:0;pointer-events:none}
   .burger{display:none;align-items:center;justify-content:center;width:42px;height:42px;border:2px solid var(--yellow);border-radius:4px;color:var(--yellow);cursor:pointer;flex:0 0 auto;margin-left:12px}
   .burger b,.burger b:before,.burger b:after{display:block;width:20px;height:2px;background:currentColor;position:relative;content:""}
@@ -92,6 +92,8 @@
   .item h4{font-size:18px;overflow-wrap:break-word}
   .item .meta{color:var(--grey);font-size:14px}
   .item .price{font-weight:900;font-size:20px;margin-top:auto}
+.price a[data-modal]{color:inherit;text-decoration:underline dotted;text-underline-offset:3px;cursor:pointer}
+.price a[data-modal]:hover{color:#000;text-decoration-color:#000}
   .item .price small{font-size:12px;color:var(--grey);font-weight:600;display:block}
   .item .order{background:var(--black);color:var(--yellow);text-align:center;padding:10px;font-weight:800;font-size:14px}
   .note{margin-top:28px;font-size:14px;color:var(--grey)}
@@ -162,7 +164,7 @@
     .head{height:auto;padding-top:10px;padding-bottom:10px;flex-wrap:wrap;row-gap:10px}
     .logo{font-size:24px}
     .burger{margin-left:auto}
-    .phone{order:10;flex:1 0 100%;text-align:center;font-size:15px;padding:11px}
+    .phone{order:10;flex:1 0 100%;text-align:center;font-size:15px;padding:11px;margin-left:0}
     section[id],#top{scroll-margin-top:120px}
     .cat-title,.item{scroll-margin-top:130px}
   }
@@ -608,7 +610,7 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
         <div class="thumb"><a href="p/20/20e25503d9.html"><img src="images/v2/d7c32f1d749e809c.jpg" alt="универсальный ИБП Eaton EX 1500 RT2U Marine" loading="lazy"></a></div>
         <h4><a href="p/20/20e25503d9.html">универсальный ИБП Eaton EX 1500 RT2U Marine</a></h4>
         <div class="meta">1,35 кВт · Eaton (США)</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/20/20e25503d9.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
@@ -622,21 +624,21 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
         <div class="thumb"><a href="p/15/156d25ab00.html"><img src="images/v2/ed107eb7d922310d.jpg" alt="напольный ИБП AEC CPSS3020060" loading="lazy"></a></div>
         <h4><a href="p/15/156d25ab00.html">напольный ИБП AEC CPSS3020060</a></h4>
         <div class="meta">1,5 кВт · AEC (Италия)</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/15/156d25ab00.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/10/107eb8a3d2.html"><img src="images/v2/fd366e6b2d1f4024.jpg" alt="напольный ИБП N-Power Leo 1500" loading="lazy"></a></div>
         <h4><a href="p/10/107eb8a3d2.html">напольный ИБП N-Power Leo 1500</a></h4>
         <div class="meta">1,5 кВт · N-Power (Россия)</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/10/107eb8a3d2.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/f7/f731d4e116.html"><img src="images/v2/fd366e6b2d1f4024.jpg" alt="напольный ИБП N-Power Leo 1500 LT" loading="lazy"></a></div>
         <h4><a href="p/f7/f731d4e116.html">напольный ИБП N-Power Leo 1500 LT</a></h4>
         <div class="meta">1,5 кВт · N-Power (Россия)</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/f7/f731d4e116.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
@@ -678,14 +680,14 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
         <div class="thumb"><a href="p/c7/c742924c0e.html"><img src="images/v2/14084dd45b8c90aa.jpg" alt="универсальный ИБП N-Power Smart-Vision S2000N RT" loading="lazy"></a></div>
         <h4><a href="p/c7/c742924c0e.html">универсальный ИБП N-Power Smart-Vision S2000N RT</a></h4>
         <div class="meta">1,6 кВт · N-Power (Россия)</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/c7/c742924c0e.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/d7/d77b4d2ad4.html"><img src="images/v2/fa879b17536e7b7c.jpg" alt="напольный ИБП BORRI GALILEO T UPS 2000 VA" loading="lazy"></a></div>
         <h4><a href="p/d7/d77b4d2ad4.html">напольный ИБП BORRI GALILEO T UPS 2000 VA</a></h4>
         <div class="meta">1,8 кВт · BORRI (Италия)</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/d7/d77b4d2ad4.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
@@ -713,28 +715,28 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
         <div class="thumb"><a href="p/f6/f687bee038.html"><img src="images/v2/1c5abb3f6d9b2fd3.jpg" alt="напольный ИБП HIDEN KU9102H" loading="lazy"></a></div>
         <h4><a href="p/f6/f687bee038.html">напольный ИБП HIDEN KU9102H</a></h4>
         <div class="meta">1,8 кВт · HIDEN (Китай)</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/f6/f687bee038.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/49/495a773f33.html"><img src="images/v2/13193bf159fead8f.jpg" alt="напольный ИБП HIDEN KU9102S" loading="lazy"></a></div>
         <h4><a href="p/49/495a773f33.html">напольный ИБП HIDEN KU9102S</a></h4>
         <div class="meta">1,8 кВт · HIDEN (Китай)</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/49/495a773f33.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/c1/c1213c392a.html"><img src="images/v2/072f02bc1babf2d2.jpg" alt="напольный ИБП N-Power Pro-Vision Black M2000 P" loading="lazy"></a></div>
         <h4><a href="p/c1/c1213c392a.html">напольный ИБП N-Power Pro-Vision Black M2000 P</a></h4>
         <div class="meta">1,8 кВт · N-Power (Россия)</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/c1/c1213c392a.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/29/29a7c3a98b.html"><img src="images/v2/072f02bc1babf2d2.jpg" alt="напольный ИБП N-Power Pro-Vision Black M2000 P LT" loading="lazy"></a></div>
         <h4><a href="p/29/29a7c3a98b.html">напольный ИБП N-Power Pro-Vision Black M2000 P LT</a></h4>
         <div class="meta">1,8 кВт · N-Power (Россия)</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/29/29a7c3a98b.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
@@ -755,14 +757,14 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
         <div class="thumb"><a href="p/a2/a261f06266.html"><img src="images/v2/dd15441ced062e52.jpg" alt="стоечный ИБП Штиль SR1102L" loading="lazy"></a></div>
         <h4><a href="p/a2/a261f06266.html">стоечный ИБП Штиль SR1102L</a></h4>
         <div class="meta">1,8 кВт · Штиль (Россия)</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/a2/a261f06266.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/22/2287325cfe.html"><img src="images/v2/c06bd6b4b4bb33c5.jpg" alt="универсальный ИБП BORRI GALILEO RT UPS 2000 VA" loading="lazy"></a></div>
         <h4><a href="p/22/2287325cfe.html">универсальный ИБП BORRI GALILEO RT UPS 2000 VA</a></h4>
         <div class="meta">1,8 кВт · BORRI (Италия)</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/22/2287325cfe.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
@@ -811,28 +813,28 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
         <div class="thumb"><a href="p/6c/6c39a2f03b.html"><img src="images/v2/50cd83f91c2037b1.jpg" alt="универсальный ИБП N-Power Pro-Vision Black M2000 P RT" loading="lazy"></a></div>
         <h4><a href="p/6c/6c39a2f03b.html">универсальный ИБП N-Power Pro-Vision Black M2000 P RT</a></h4>
         <div class="meta">1,8 кВт · N-Power (Россия)</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/6c/6c39a2f03b.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/c7/c7001afb28.html"><img src="images/v2/50cd83f91c2037b1.jpg" alt="универсальный ИБП N-Power Pro-Vision Black M2000 P RT LT" loading="lazy"></a></div>
         <h4><a href="p/c7/c7001afb28.html">универсальный ИБП N-Power Pro-Vision Black M2000 P RT LT</a></h4>
         <div class="meta">1,8 кВт · N-Power (Россия)</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/c7/c7001afb28.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/e4/e418bb060f.html"><img src="images/v2/aa518c7c648af1a6.jpg" alt="универсальный ИБП Штиль STR1102L" loading="lazy"></a></div>
         <h4><a href="p/e4/e418bb060f.html">универсальный ИБП Штиль STR1102L</a></h4>
         <div class="meta">1,8 кВт · Штиль (Россия)</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/e4/e418bb060f.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/92/9274a48861.html"><img src="images/v2/3ee81240b4fa5c84.jpg" alt="универсальный ИБП Штиль STR1102LD" loading="lazy"></a></div>
         <h4><a href="p/92/9274a48861.html">универсальный ИБП Штиль STR1102LD</a></h4>
         <div class="meta">1,8 кВт · Штиль (Россия)</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/92/9274a48861.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
@@ -846,21 +848,21 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
         <div class="thumb"><a href="p/69/69aa0965d8.html"><img src="images/v2/b09d40d672804ac8.jpg" alt="универсальный ИБП Eaton EX 2200 RT Marine" loading="lazy"></a></div>
         <h4><a href="p/69/69aa0965d8.html">универсальный ИБП Eaton EX 2200 RT Marine</a></h4>
         <div class="meta">1,98 кВт · Eaton (США)</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/69/69aa0965d8.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/66/66103d9216.html"><img src="images/v2/5c3841bfab145226.jpg" alt="напольный ИБП AEC IST3020-L" loading="lazy"></a></div>
         <h4><a href="p/66/66103d9216.html">напольный ИБП AEC IST3020-L</a></h4>
         <div class="meta">2 кВт · AEC (Италия)</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/66/66103d9216.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/20/2075904f2b.html"><img src="images/v2/5c3841bfab145226.jpg" alt="напольный ИБП AEC IST3020010" loading="lazy"></a></div>
         <h4><a href="p/20/2075904f2b.html">напольный ИБП AEC IST3020010</a></h4>
         <div class="meta">2 кВт · AEC (Италия)</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/20/2075904f2b.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
@@ -881,14 +883,14 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
         <div class="thumb"><a href="p/7c/7c6ef8fac9.html"><img src="images/v2/dd0db67fe381c63a.jpg" alt="стоечный ИБП AEC IST8020-LI" loading="lazy"></a></div>
         <h4><a href="p/7c/7c6ef8fac9.html">стоечный ИБП AEC IST8020-LI</a></h4>
         <div class="meta">2 кВт · AEC (Италия)</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/7c/7c6ef8fac9.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/85/852093edb0.html"><img src="images/v2/0d1685fe2eb3f94a.jpg" alt="универсальный ИБП AEC IST3100020J-L" loading="lazy"></a></div>
         <h4><a href="p/85/852093edb0.html">универсальный ИБП AEC IST3100020J-L</a></h4>
         <div class="meta">2 кВт · AEC (Италия)</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/85/852093edb0.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
@@ -923,7 +925,7 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
         <div class="thumb"><a href="p/2c/2ccf4687c0.html"><img src="images/v2/be0ade6b25114673.jpg" alt="универсальный ИБП Eaton 9PX 2200i RT2U Netpack" loading="lazy"></a></div>
         <h4><a href="p/2c/2ccf4687c0.html">универсальный ИБП Eaton 9PX 2200i RT2U Netpack</a></h4>
         <div class="meta">2,2 кВт · Eaton (США)</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/2c/2ccf4687c0.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
@@ -937,21 +939,21 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
         <div class="thumb"><a href="p/ce/ce5297be58.html"><img src="images/v2/cdb394e13abc0372.jpg" alt="универсальный ИБП Eaton 9PX 2200i RT3U HotSwap HW" loading="lazy"></a></div>
         <h4><a href="p/ce/ce5297be58.html">универсальный ИБП Eaton 9PX 2200i RT3U HotSwap HW</a></h4>
         <div class="meta">2,2 кВт · Eaton (США)</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/ce/ce5297be58.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/4f/4ffa7f1d99.html"><img src="images/v2/4b3553a5aac2e7e6.jpg" alt="универсальный ИБП Eaton 9PX 2200i RT3U HotSwap IEC" loading="lazy"></a></div>
         <h4><a href="p/4f/4ffa7f1d99.html">универсальный ИБП Eaton 9PX 2200i RT3U HotSwap IEC</a></h4>
         <div class="meta">2,2 кВт · Eaton (США)</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/4f/4ffa7f1d99.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/96/969bf70960.html"><img src="images/v2/19e1ff20b6b00d5e.jpg" alt="напольный ИБП AEC CPSS3030060" loading="lazy"></a></div>
         <h4><a href="p/96/969bf70960.html">напольный ИБП AEC CPSS3030060</a></h4>
         <div class="meta">2,25 кВт · AEC (Италия)</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/96/969bf70960.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
@@ -986,7 +988,7 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
         <div class="thumb"><a href="p/1b/1bec9d874b.html"><img src="images/v2/14084dd45b8c90aa.jpg" alt="универсальный ИБП N-Power Smart-Vision S3000N RT" loading="lazy"></a></div>
         <h4><a href="p/1b/1bec9d874b.html">универсальный ИБП N-Power Smart-Vision S3000N RT</a></h4>
         <div class="meta">2,4 кВт · N-Power (Россия)</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/1b/1bec9d874b.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
@@ -1000,14 +1002,14 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
         <div class="thumb"><a href="p/0c/0c1cbebe67.html"><img src="images/v2/524ce7fe13b4c6a5.jpg" alt="напольный ИБП BORRI GALILEO T UPS 3000 VA" loading="lazy"></a></div>
         <h4><a href="p/0c/0c1cbebe67.html">напольный ИБП BORRI GALILEO T UPS 3000 VA</a></h4>
         <div class="meta">2,7 кВт · BORRI (Италия)</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/0c/0c1cbebe67.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/2f/2f77edd0c3.html"><img src="images/v2/126f12fb1f52bb2c.jpg" alt="напольный ИБП Delta N-3K" loading="lazy"></a></div>
         <h4><a href="p/2f/2f77edd0c3.html">напольный ИБП Delta N-3K</a></h4>
         <div class="meta">2,7 кВт · Delta (Тайвань)</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/2f/2f77edd0c3.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
     </div>

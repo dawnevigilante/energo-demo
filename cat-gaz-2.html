@@ -28,9 +28,9 @@
   .head{display:flex;align-items:center;justify-content:space-between;height:76px;position:relative}
   .logo{font-weight:900;font-size:30px;letter-spacing:.5px;text-transform:uppercase}
   .logo span{color:var(--yellow)}
-  nav a{margin-left:20px;font-size:15px;font-weight:600;opacity:.9;white-space:nowrap}
+  nav a{margin-left:16px;font-size:15px;font-weight:600;opacity:.9;white-space:nowrap}
   nav a:hover{color:var(--yellow);opacity:1}
-  .phone{background:var(--yellow);color:var(--black);padding:10px 18px;font-weight:800;border-radius:4px;white-space:nowrap}
+  .phone{background:var(--yellow);color:var(--black);padding:10px 18px;font-weight:800;border-radius:4px;white-space:nowrap;margin-left:16px;flex:0 0 auto}
   .nav-toggle{position:absolute;opacity:0;pointer-events:none}
   .burger{display:none;align-items:center;justify-content:center;width:42px;height:42px;border:2px solid var(--yellow);border-radius:4px;color:var(--yellow);cursor:pointer;flex:0 0 auto;margin-left:12px}
   .burger b,.burger b:before,.burger b:after{display:block;width:20px;height:2px;background:currentColor;position:relative;content:""}
@@ -92,6 +92,8 @@
   .item h4{font-size:18px;overflow-wrap:break-word}
   .item .meta{color:var(--grey);font-size:14px}
   .item .price{font-weight:900;font-size:20px;margin-top:auto}
+.price a[data-modal]{color:inherit;text-decoration:underline dotted;text-underline-offset:3px;cursor:pointer}
+.price a[data-modal]:hover{color:#000;text-decoration-color:#000}
   .item .price small{font-size:12px;color:var(--grey);font-weight:600;display:block}
   .item .order{background:var(--black);color:var(--yellow);text-align:center;padding:10px;font-weight:800;font-size:14px}
   .note{margin-top:28px;font-size:14px;color:var(--grey)}
@@ -162,7 +164,7 @@
     .head{height:auto;padding-top:10px;padding-bottom:10px;flex-wrap:wrap;row-gap:10px}
     .logo{font-size:24px}
     .burger{margin-left:auto}
-    .phone{order:10;flex:1 0 100%;text-align:center;font-size:15px;padding:11px}
+    .phone{order:10;flex:1 0 100%;text-align:center;font-size:15px;padding:11px;margin-left:0}
     section[id],#top{scroll-margin-top:120px}
     .cat-title,.item{scroll-margin-top:130px}
   }
@@ -720,14 +722,14 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
         <div class="thumb"><a href="p/33/33379ad8fb.html"><img src="images/v2/8e252ddf1e16d8e9.jpg" alt="Газовый генератор CTG 600MG в кожухе" loading="lazy"></a></div>
         <h4><a href="p/33/33379ad8fb.html">Газовый генератор CTG 600MG в кожухе</a></h4>
         <div class="meta">400В · MWM (Германия)</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/33/33379ad8fb.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/1c/1c202a86a9.html"><img src="images/v2/8e252ddf1e16d8e9.jpg" alt="Газовый генератор CTG 600MG в кожухе с АВР" loading="lazy"></a></div>
         <h4><a href="p/1c/1c202a86a9.html">Газовый генератор CTG 600MG в кожухе с АВР</a></h4>
         <div class="meta">400В · MWM (Германия) · Тип запуска: АВР</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/1c/1c202a86a9.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
@@ -783,14 +785,14 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
         <div class="thumb"><a href="p/e8/e8dbf8f771.html"><img src="images/v2/ce0187b9347596d6.jpg" alt="Газовый генератор CTG 800MG в кожухе" loading="lazy"></a></div>
         <h4><a href="p/e8/e8dbf8f771.html">Газовый генератор CTG 800MG в кожухе</a></h4>
         <div class="meta">400В · MWM (Германия)</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/e8/e8dbf8f771.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/bb/bb31a83fc4.html"><img src="images/v2/ce0187b9347596d6.jpg" alt="Газовый генератор CTG 800MG в кожухе с АВР" loading="lazy"></a></div>
         <h4><a href="p/bb/bb31a83fc4.html">Газовый генератор CTG 800MG в кожухе с АВР</a></h4>
         <div class="meta">400В · MWM (Германия) · Тип запуска: АВР</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/bb/bb31a83fc4.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
@@ -895,14 +897,14 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
         <div class="thumb"><a href="p/2a/2afa8e24bb.html"><img src="images/v2/d8b748f71d7e7d94.jpg" alt="Газовый генератор Generac 7046 в кожухе с АВР" loading="lazy"></a></div>
         <h4><a href="p/2a/2afa8e24bb.html">Газовый генератор Generac 7046 в кожухе с АВР</a></h4>
         <div class="meta">230В · Generac (США) · Тип запуска: АВР</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/2a/2afa8e24bb.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/e4/e487f2e7a2.html"><img src="images/v2/aee1fe68e506134f.jpg" alt="Газовый генератор Generac 7144 в кожухе с АВР" loading="lazy"></a></div>
         <h4><a href="p/e4/e487f2e7a2.html">Газовый генератор Generac 7144 в кожухе с АВР</a></h4>
         <div class="meta">230В · Generac (США) · Тип запуска: АВР</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/e4/e487f2e7a2.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
@@ -937,7 +939,7 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
         <div class="thumb"><a href="p/37/375e34fa9e.html"><img src="images/v2/c1ff9d01d99ff6d7.jpg" alt="Газовый генератор Generac CG250 в кожухе с АВР" loading="lazy"></a></div>
         <h4><a href="p/37/375e34fa9e.html">Газовый генератор Generac CG250 в кожухе с АВР</a></h4>
         <div class="meta">400В · Generac (США) · Тип запуска: АВР</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/37/375e34fa9e.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
@@ -1007,7 +1009,7 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
         <div class="thumb"><a href="p/3d/3d4bf5b89f.html"><img src="images/v2/c58b5626929e1f94.jpg" alt="Газовый генератор Generac SG120/PG108 в кожухе" loading="lazy"></a></div>
         <h4><a href="p/3d/3d4bf5b89f.html">Газовый генератор Generac SG120/PG108 в кожухе</a></h4>
         <div class="meta">400В · Generac (США)</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/3d/3d4bf5b89f.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
     </div>

@@ -28,9 +28,9 @@
   .head{display:flex;align-items:center;justify-content:space-between;height:76px;position:relative}
   .logo{font-weight:900;font-size:30px;letter-spacing:.5px;text-transform:uppercase}
   .logo span{color:var(--yellow)}
-  nav a{margin-left:20px;font-size:15px;font-weight:600;opacity:.9;white-space:nowrap}
+  nav a{margin-left:16px;font-size:15px;font-weight:600;opacity:.9;white-space:nowrap}
   nav a:hover{color:var(--yellow);opacity:1}
-  .phone{background:var(--yellow);color:var(--black);padding:10px 18px;font-weight:800;border-radius:4px;white-space:nowrap}
+  .phone{background:var(--yellow);color:var(--black);padding:10px 18px;font-weight:800;border-radius:4px;white-space:nowrap;margin-left:16px;flex:0 0 auto}
   .nav-toggle{position:absolute;opacity:0;pointer-events:none}
   .burger{display:none;align-items:center;justify-content:center;width:42px;height:42px;border:2px solid var(--yellow);border-radius:4px;color:var(--yellow);cursor:pointer;flex:0 0 auto;margin-left:12px}
   .burger b,.burger b:before,.burger b:after{display:block;width:20px;height:2px;background:currentColor;position:relative;content:""}
@@ -91,6 +91,8 @@
   .item h4{font-size:18px;overflow-wrap:break-word}
   .item .meta{color:var(--grey);font-size:14px}
   .item .price{font-weight:900;font-size:20px;margin-top:auto}
+.price a[data-modal]{color:inherit;text-decoration:underline dotted;text-underline-offset:3px;cursor:pointer}
+.price a[data-modal]:hover{color:#000;text-decoration-color:#000}
   .item .price small{font-size:12px;color:var(--grey);font-weight:600;display:block}
   .item .order{background:var(--black);color:var(--yellow);text-align:center;padding:10px;font-weight:800;font-size:14px}
   .note{margin-top:28px;font-size:14px;color:var(--grey)}
@@ -170,7 +172,7 @@
     .head{height:auto;padding-top:10px;padding-bottom:10px;flex-wrap:wrap;row-gap:10px}
     .logo{font-size:24px}
     .burger{margin-left:auto}
-    .phone{order:10;flex:1 0 100%;text-align:center;font-size:15px;padding:11px}
+    .phone{order:10;flex:1 0 100%;text-align:center;font-size:15px;padding:11px;margin-left:0}
     section[id],#top{scroll-margin-top:120px}
     .cat-title,.item{scroll-margin-top:130px}
   }
@@ -388,10 +390,10 @@
         <h4>Самовывоз</h4>
         <p>Забрать оборудование можно самовывозом:</p>
         <ul class="dlv-list">
-          <li>со склада поставщика — по адресу, который сообщит менеджер;</li>
+          <li>со склада поставщика — по адресу, который сообщит инженер;</li>
           <li>с нашего склада в Москве — по предварительной договорённости.</li>
         </ul>
-        <p class="note" style="margin-top:12px">Сроки и стоимость доставки рассчитывает менеджер при оформлении заказа.</p>
+        <p class="note" style="margin-top:12px">Сроки и стоимость доставки рассчитывает инженер при оформлении заказа.</p>
       </div>
     </div>
   </div>
@@ -402,7 +404,7 @@
     <div>
       <div class="kicker">Обратная связь</div>
       <h2>Остались вопросы? <mark style="background:var(--black);color:var(--yellow)">Оставьте заявку</mark></h2>
-      <p>Менеджер подберёт оптимальный вариант под вашу задачу и рассчитает доставку.</p>
+      <p>Инженер подберёт оптимальный вариант под вашу задачу и рассчитает доставку.</p>
     </div>
     <form onsubmit="event.preventDefault();this.querySelector('.ok').style.display='block';this.reset();">
       <input type="text" name="name" placeholder="Ваше имя" aria-label="Ваше имя" required>

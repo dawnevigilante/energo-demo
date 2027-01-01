@@ -28,9 +28,9 @@
   .head{display:flex;align-items:center;justify-content:space-between;height:76px;position:relative}
   .logo{font-weight:900;font-size:30px;letter-spacing:.5px;text-transform:uppercase}
   .logo span{color:var(--yellow)}
-  nav a{margin-left:20px;font-size:15px;font-weight:600;opacity:.9;white-space:nowrap}
+  nav a{margin-left:16px;font-size:15px;font-weight:600;opacity:.9;white-space:nowrap}
   nav a:hover{color:var(--yellow);opacity:1}
-  .phone{background:var(--yellow);color:var(--black);padding:10px 18px;font-weight:800;border-radius:4px;white-space:nowrap}
+  .phone{background:var(--yellow);color:var(--black);padding:10px 18px;font-weight:800;border-radius:4px;white-space:nowrap;margin-left:16px;flex:0 0 auto}
   .nav-toggle{position:absolute;opacity:0;pointer-events:none}
   .burger{display:none;align-items:center;justify-content:center;width:42px;height:42px;border:2px solid var(--yellow);border-radius:4px;color:var(--yellow);cursor:pointer;flex:0 0 auto;margin-left:12px}
   .burger b,.burger b:before,.burger b:after{display:block;width:20px;height:2px;background:currentColor;position:relative;content:""}
@@ -92,6 +92,8 @@
   .item h4{font-size:18px;overflow-wrap:break-word}
   .item .meta{color:var(--grey);font-size:14px}
   .item .price{font-weight:900;font-size:20px;margin-top:auto}
+.price a[data-modal]{color:inherit;text-decoration:underline dotted;text-underline-offset:3px;cursor:pointer}
+.price a[data-modal]:hover{color:#000;text-decoration-color:#000}
   .item .price small{font-size:12px;color:var(--grey);font-weight:600;display:block}
   .item .order{background:var(--black);color:var(--yellow);text-align:center;padding:10px;font-weight:800;font-size:14px}
   .note{margin-top:28px;font-size:14px;color:var(--grey)}
@@ -162,7 +164,7 @@
     .head{height:auto;padding-top:10px;padding-bottom:10px;flex-wrap:wrap;row-gap:10px}
     .logo{font-size:24px}
     .burger{margin-left:auto}
-    .phone{order:10;flex:1 0 100%;text-align:center;font-size:15px;padding:11px}
+    .phone{order:10;flex:1 0 100%;text-align:center;font-size:15px;padding:11px;margin-left:0}
     section[id],#top{scroll-margin-top:120px}
     .cat-title,.item{scroll-margin-top:130px}
   }
@@ -568,7 +570,7 @@ nav a:hover::after{transform:scaleX(1)}
         <div class="thumb"><a href="p/2f/2ff1fffd26.html"><img src="images/v2/e7512c3c2e85deca.jpg" alt="Дизельный генератор Covax KDE2500E с АВР" loading="lazy"></a></div>
         <h4><a href="p/2f/2ff1fffd26.html">Дизельный генератор Covax KDE2500E с АВР</a></h4>
         <div class="meta">2 кВт · 230В · Kipor · Тип запуска: АВР</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/2f/2ff1fffd26.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
@@ -589,28 +591,28 @@ nav a:hover::after{transform:scaleX(1)}
         <div class="thumb"><a href="p/e6/e6fbbe3a6a.html"><img src="images/v2/465d470945336b02.jpg" alt="ДГУ Вепрь АДП 2,2-230 ВЯ-Б" loading="lazy"></a></div>
         <h4><a href="p/e6/e6fbbe3a6a.html">ДГУ Вепрь АДП 2,2-230 ВЯ-Б</a></h4>
         <div class="meta">2,2 кВт · Yanmar (Япония) · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/e6/e6fbbe3a6a.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/f8/f8b117391e.html"><img src="images/v2/a04cc9e586889d14.jpg" alt="Дизель генератор Yanmar YDG 2700 N-5EB2 electric" loading="lazy"></a></div>
         <h4><a href="p/f8/f8b117391e.html">Дизель генератор Yanmar YDG 2700 N-5EB2 electric</a></h4>
         <div class="meta">2,2 кВт · Yanmar (Япония) · Тип запуска: электростарт, АВР; Исполнение: открытое; Вид: на раме</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/f8/f8b117391e.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/bc/bc0d7d7686.html"><img src="images/v2/6f37576e633e6609.jpg" alt="Дизельный генератор Yanmar YDG 2700 N-5B2" loading="lazy"></a></div>
         <h4><a href="p/bc/bc0d7d7686.html">Дизельный генератор Yanmar YDG 2700 N-5B2</a></h4>
         <div class="meta">2,2 кВт · 230В · Yanmar (Япония)</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/bc/bc0d7d7686.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/e2/e2af6f6830.html"><img src="images/v2/ee8af15511dfdeb4.jpg" alt="Дизельный генератор Yanmar YDG 2700 N-5EB2 electric с АВР" loading="lazy"></a></div>
         <h4><a href="p/e2/e2af6f6830.html">Дизельный генератор Yanmar YDG 2700 N-5EB2 electric с АВР</a></h4>
         <div class="meta">2,2 кВт · 230В · Yanmar (Япония) · Тип запуска: АВР</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/e2/e2af6f6830.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
@@ -645,7 +647,7 @@ nav a:hover::after{transform:scaleX(1)}
         <div class="thumb"><a href="p/97/9760621a46.html"><img src="images/v2/78b01fbadadcf556.jpg" alt="Дизельный генератор CTG CD3500E с АВР" loading="lazy"></a></div>
         <h4><a href="p/97/9760621a46.html">Дизельный генератор CTG CD3500E с АВР</a></h4>
         <div class="meta">2,9 кВт · 230В · Lifan · Тип запуска: АВР</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/97/9760621a46.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
@@ -659,7 +661,7 @@ nav a:hover::after{transform:scaleX(1)}
         <div class="thumb"><a href="p/45/454b7d8b9d.html"><img src="images/v2/1cb340a4e741d8f3.jpg" alt="Дизельный электрогенератор CTG CD3500E" loading="lazy"></a></div>
         <h4><a href="p/45/454b7d8b9d.html">Дизельный электрогенератор CTG CD3500E</a></h4>
         <div class="meta">2,9 кВт · Lifan · Тип запуска: электростарт, АВР; Исполнение: открытое; Вид: на раме</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/45/454b7d8b9d.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
@@ -687,56 +689,56 @@ nav a:hover::after{transform:scaleX(1)}
         <div class="thumb"><a href="p/80/809e928b60.html"><img src="images/v2/6c681933abdd376e.jpg" alt="ДЭС Baysar PR5D6S в кожухе" loading="lazy"></a></div>
         <h4><a href="p/80/809e928b60.html">ДЭС Baysar PR5D6S в кожухе</a></h4>
         <div class="meta">3 кВт · 230В · Baysar · Тип запуска: электростарт, АВР; Исполнение: кожух; Вид: на раме, на шасси</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/80/809e928b60.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/4b/4b21b7c356.html"><img src="images/v2/17c293d033bdeeae.jpg" alt="ДЭС ТСС SDG 3000EH" loading="lazy"></a></div>
         <h4><a href="p/4b/4b21b7c356.html">ДЭС ТСС SDG 3000EH</a></h4>
         <div class="meta">3 кВт · Lifan · Тип запуска: электростарт, АВР; Исполнение: открытое; Вид: на раме</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/4b/4b21b7c356.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/32/32e31019fd.html"><img src="images/v2/99f9c333f2f7e91c.jpg" alt="Дизель генератор Energo ED 3.0/230-SE" loading="lazy"></a></div>
         <h4><a href="p/32/32e31019fd.html">Дизель генератор Energo ED 3.0/230-SE</a></h4>
         <div class="meta">3 кВт · Robin-Subaru (Япония) · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер; Вид: на раме</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/32/32e31019fd.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/6a/6aa54804af.html"><img src="images/v2/cf7bad7f11f38afa.jpg" alt="Дизельная электростанция Energo ED 3.0/230-S" loading="lazy"></a></div>
         <h4><a href="p/6a/6aa54804af.html">Дизельная электростанция Energo ED 3.0/230-S</a></h4>
         <div class="meta">3 кВт · Robin-Subaru (Япония) · Тип запуска: ручной; Исполнение: открытое, контейнер; Вид: на раме</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/6a/6aa54804af.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/03/03ebed91c3.html"><img src="images/v2/eec3cbc5cc2c8ef4.jpg" alt="Дизельный генератор Energo ED 3.0/230-S в контейнере" loading="lazy"></a></div>
         <h4><a href="p/03/03ebed91c3.html">Дизельный генератор Energo ED 3.0/230-S в контейнере</a></h4>
         <div class="meta">3 кВт · 230В · Robin-Subaru (Япония)</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/03/03ebed91c3.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/aa/aac87622b3.html"><img src="images/v2/eec3cbc5cc2c8ef4.jpg" alt="Дизельный генератор Energo ED 3.0/230-SE в контейнере" loading="lazy"></a></div>
         <h4><a href="p/aa/aac87622b3.html">Дизельный генератор Energo ED 3.0/230-SE в контейнере</a></h4>
         <div class="meta">3 кВт · 230В · Robin-Subaru (Япония)</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/aa/aac87622b3.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/d2/d2f971aa61.html"><img src="images/v2/eec3cbc5cc2c8ef4.jpg" alt="Дизельный генератор Energo ED 3.0/230-SE в контейнере с АВР" loading="lazy"></a></div>
         <h4><a href="p/d2/d2f971aa61.html">Дизельный генератор Energo ED 3.0/230-SE в контейнере с АВР</a></h4>
         <div class="meta">3 кВт · 230В · Robin-Subaru (Япония) · Тип запуска: АВР</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/d2/d2f971aa61.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/0b/0bf01e5b77.html"><img src="images/v2/eb2fd43c2df7aca2.jpg" alt="Дизельный генератор Energo ED 3.0/230-SE с АВР" loading="lazy"></a></div>
         <h4><a href="p/0b/0bf01e5b77.html">Дизельный генератор Energo ED 3.0/230-SE с АВР</a></h4>
         <div class="meta">3 кВт · 230В · Robin-Subaru (Япония) · Тип запуска: АВР</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/0b/0bf01e5b77.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
@@ -750,28 +752,28 @@ nav a:hover::after{transform:scaleX(1)}
         <div class="thumb"><a href="p/53/53c0a2fa12.html"><img src="images/v2/80c0acc8a27563dd.jpg" alt="Дизельный генератор Yanmar YDG 3700 V-5B" loading="lazy"></a></div>
         <h4><a href="p/53/53c0a2fa12.html">Дизельный генератор Yanmar YDG 3700 V-5B</a></h4>
         <div class="meta">3 кВт · 230В · Yanmar (Япония) · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/53/53c0a2fa12.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/90/90ae0cd4e3.html"><img src="images/v2/80c0acc8a27563dd.jpg" alt="Дизельный генератор Yanmar YDG 3700 V-5EB" loading="lazy"></a></div>
         <h4><a href="p/90/90ae0cd4e3.html">Дизельный генератор Yanmar YDG 3700 V-5EB</a></h4>
         <div class="meta">3 кВт · 230В · Yanmar (Япония) · Тип запуска: электростарт, АВР; Исполнение: открытое; Вид: на раме</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/90/90ae0cd4e3.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/6e/6e39852f7e.html"><img src="images/v2/1553c50d1be324ce.jpg" alt="Дизельный генератор Yanmar YDG 3700 V-5EB с АВР" loading="lazy"></a></div>
         <h4><a href="p/6e/6e39852f7e.html">Дизельный генератор Yanmar YDG 3700 V-5EB с АВР</a></h4>
         <div class="meta">3 кВт · 230В · Yanmar (Япония) · Тип запуска: АВР</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/6e/6e39852f7e.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/33/33fab3bc98.html"><img src="images/v2/62bd0aaacac10501.jpg" alt="Дизельный генератор ТСС SDG 3000EH с АВР" loading="lazy"></a></div>
         <h4><a href="p/33/33fab3bc98.html">Дизельный генератор ТСС SDG 3000EH с АВР</a></h4>
         <div class="meta">3 кВт · 230В · Lifan · Тип запуска: АВР</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/33/33fab3bc98.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
@@ -785,28 +787,28 @@ nav a:hover::after{transform:scaleX(1)}
         <div class="thumb"><a href="p/8e/8e44602304.html"><img src="images/v2/b8219871ad0a6857.jpg" alt="Дизель генератор Yanmar YDG 3700 N-5EB2 electric" loading="lazy"></a></div>
         <h4><a href="p/8e/8e44602304.html">Дизель генератор Yanmar YDG 3700 N-5EB2 electric</a></h4>
         <div class="meta">3,2 кВт · Yanmar (Япония) · Тип запуска: электростарт, АВР; Исполнение: открытое; Вид: на раме</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/8e/8e44602304.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/e3/e3826e2f98.html"><img src="images/v2/68ccde0a6bda9873.jpg" alt="Дизельный генератор Yanmar YDG 3700 N-5B2" loading="lazy"></a></div>
         <h4><a href="p/e3/e3826e2f98.html">Дизельный генератор Yanmar YDG 3700 N-5B2</a></h4>
         <div class="meta">3,2 кВт · Yanmar (Япония) · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/e3/e3826e2f98.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/ed/ed6875c2ba.html"><img src="images/v2/e68b01923e58d7cf.jpg" alt="Дизельный генератор Yanmar YDG 3700 N-5EB2 electric с АВР" loading="lazy"></a></div>
         <h4><a href="p/ed/ed6875c2ba.html">Дизельный генератор Yanmar YDG 3700 N-5EB2 electric с АВР</a></h4>
         <div class="meta">3,2 кВт · 230В · Yanmar (Япония) · Тип запуска: АВР</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/ed/ed6875c2ba.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/f6/f69c3fb4a8.html"><img src="images/v2/6378b7fe21cb5163.jpg" alt="ДГУ Вепрь АДП 3,0-230 ВЯ-Б" loading="lazy"></a></div>
         <h4><a href="p/f6/f69c3fb4a8.html">ДГУ Вепрь АДП 3,0-230 ВЯ-Б</a></h4>
         <div class="meta">3,3 кВт · Yanmar (Япония) · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/f6/f69c3fb4a8.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
@@ -855,7 +857,7 @@ nav a:hover::after{transform:scaleX(1)}
         <div class="thumb"><a href="p/c2/c2b39225c2.html"><img src="images/v2/3cbc68cbfb91fda1.jpg" alt="Дизельный генератор ТСС SDG 3300EH с АВР" loading="lazy"></a></div>
         <h4><a href="p/c2/c2b39225c2.html">Дизельный генератор ТСС SDG 3300EH с АВР</a></h4>
         <div class="meta">3,3 кВт · 230В · TSS (Россия) · Тип запуска: АВР</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/c2/c2b39225c2.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
@@ -904,21 +906,21 @@ nav a:hover::after{transform:scaleX(1)}
         <div class="thumb"><a href="p/84/84569dc39f.html"><img src="images/v2/2d3143ea37521c73.jpg" alt="Дизельная установка Atlas Copco QEP 4" loading="lazy"></a></div>
         <h4><a href="p/84/84569dc39f.html">Дизельная установка Atlas Copco QEP 4</a></h4>
         <div class="meta">3,5 кВт · Yanmar (Япония) · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/84/84569dc39f.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/a2/a22b4319f4.html"><img src="images/v2/5d15e012a47a85b3.jpg" alt="Дизельная установка Magnus ДГ3500E (FA)" loading="lazy"></a></div>
         <h4><a href="p/a2/a22b4319f4.html">Дизельная установка Magnus ДГ3500E (FA)</a></h4>
         <div class="meta">3,5 кВт · Magnus (Россия) · Тип запуска: электростарт, АВР; Исполнение: открытое; Вид: на раме</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/a2/a22b4319f4.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/a5/a57d506ef5.html"><img src="images/v2/fa3c1d23627d0e87.jpg" alt="Дизельная установка Pramac E4500" loading="lazy"></a></div>
         <h4><a href="p/a5/a57d506ef5.html">Дизельная установка Pramac E4500</a></h4>
         <div class="meta">3,5 кВт · Yanmar (Япония) · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/a5/a57d506ef5.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
@@ -953,28 +955,28 @@ nav a:hover::after{transform:scaleX(1)}
         <div class="thumb"><a href="p/2b/2b3e1aa863.html"><img src="images/v2/eb7656537c12cdfc.jpg" alt="ДЭС Pramac P4500" loading="lazy"></a></div>
         <h4><a href="p/2b/2b3e1aa863.html">ДЭС Pramac P4500</a></h4>
         <div class="meta">3,7 кВт · Yanmar (Япония) · Тип запуска: ручной; Исполнение: открытое; Вид: на раме</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/2b/2b3e1aa863.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/86/861d8d9a89.html"><img src="images/v2/300e2ed245fa1fbf.jpg" alt="Дизельный генератор Atlas Copco QEP S4 в кожухе" loading="lazy"></a></div>
         <h4><a href="p/86/861d8d9a89.html">Дизельный генератор Atlas Copco QEP S4 в кожухе</a></h4>
         <div class="meta">3,7 кВт · Yanmar (Япония) · Тип запуска: электростарт, АВР; Исполнение: кожух; Вид: на раме</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/86/861d8d9a89.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/1e/1e67430cc6.html"><img src="images/v2/5c57557d48ae4648.jpg" alt="Дизельный генератор Atlas Copco QEP S4 в кожухе с АВР" loading="lazy"></a></div>
         <h4><a href="p/1e/1e67430cc6.html">Дизельный генератор Atlas Copco QEP S4 в кожухе с АВР</a></h4>
         <div class="meta">3,7 кВт · 230В · Yanmar (Япония) · Тип запуска: АВР</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/1e/1e67430cc6.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/7e/7ef4e30096.html"><img src="images/v2/58b31025b08154df.jpg" alt="Дизельный генератор Genmac COMBIPLUS RG4000KEO" loading="lazy"></a></div>
         <h4><a href="p/7e/7ef4e30096.html">Дизельный генератор Genmac COMBIPLUS RG4000KEO</a></h4>
         <div class="meta">3,7 кВт · 230В · Kohler (Франция)</div>
-        <div class="price">Цена по запросу</div>
+        <div class="price"><a href="index.html#contact" data-modal>Цена по запросу</a></div>
         <div class="acts-row"><a class="order" href="p/7e/7ef4e30096.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
     </div>
