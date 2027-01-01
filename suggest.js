@@ -109,12 +109,8 @@
       var h = '';
       for (var i=0; i<list.length; i++){
         var r = list[i];
-        var img = r[8] ? '<span class="sg-th"><img src="images/v2/'+esc(r[8])+'" alt="" loading="lazy"></span>' : '<span class="sg-th"></span>';
-        var meta = [];
-        if (r[2]) meta.push(String(r[2]).replace('.',',')+' кВт');
-        if (r[3]) meta.push(r[3]);
-        h += '<a class="sg-item" role="option" href="'+esc(r[9])+'">' + img +
-             '<span class="sg-t"><b>'+esc(r[0])+'</b><i>'+esc(meta.join(' · '))+'</i></span>' +
+        h += '<a class="sg-item" role="option" href="'+esc(r[9])+'">' +
+             '<b class="sg-t">'+esc(r[0])+'</b>' +
              '<span class="sg-p">'+price(r[1])+'</span></a>';
       }
       h += '<a class="sg-all" href="search.html?q='+encodeURIComponent(q.trim())+'">Все результаты по запросу «'+esc(q.trim())+'» →</a>';

@@ -136,3 +136,5 @@ form.sg-wrap{position:relative}
 .sg-all{display:block;padding:12px;font-size:14px;font-weight:800;color:var(--black);background:var(--yellow);text-decoration:none}
 .sg-none{padding:14px 12px;font-size:14px;color:var(--grey)}
 @media(max-width:520px){.sg-t b{white-space:normal}.sg-p{font-size:12px}}
+
+.sg-item b.sg-t{white-space:normal;line-height:1.3}
