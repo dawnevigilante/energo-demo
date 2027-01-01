@@ -111,6 +111,15 @@
   .steps h4{font-size:18px;margin-bottom:6px}
   .steps p{font-size:14px;color:#bbb}
 
+  /* delivery */
+  .dlv{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+  .dlv-card{background:var(--white);border:1px solid #e5e2d6;border-top:5px solid var(--yellow);padding:30px 28px}
+  .dlv-card h4{font-size:19px;margin-bottom:10px}
+  .dlv-card p{font-size:15px;color:var(--grey);margin-bottom:14px}
+  .dlv-chips span{font-size:14px}
+  .dlv-list{padding-left:20px;font-size:15px;color:var(--grey)}
+  .dlv-list li{margin-bottom:6px}
+
   /* form */
   .cta{background:var(--yellow);padding:90px 0}
   .cta-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
@@ -133,7 +142,7 @@
 
   @media (max-width:960px){
     h1{font-size:40px} h2{font-size:30px}
-    .cards,.cta-grid,.foot,.picker{grid-template-columns:minmax(0,1fr)}
+    .cards,.cta-grid,.foot,.picker,.dlv{grid-template-columns:minmax(0,1fr)}
     .catalog{grid-template-columns:repeat(2,minmax(0,1fr))}
     .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
     .adv{grid-template-columns:1fr} .adv div{border-right:none!important;border-bottom:2px solid var(--black)!important}
@@ -186,6 +195,7 @@
       <a href="search.html">Поиск</a>
       <a href="#advantages">Преимущества</a>
       <a href="#process">Этапы</a>
+      <a href="#delivery">Доставка</a>
       <a href="#contact">Контакты</a>
     </nav>
     <a class="phone" href="tel:+700****0000">+7 (000) 000-00-00</a>
@@ -349,6 +359,43 @@
   </div>
 </section>
 
+<section id="delivery">
+  <div class="wrap">
+    <div class="kicker">Доставка</div>
+    <h2>Доставка по <mark>всей России</mark></h2>
+    <p class="sub">Работаем со всеми крупными транспортными компаниями. Отгружаем оборудование со склада в Москве и напрямую со склада поставщика — вы можете забрать заказ самовывозом или получить его в любом городе.</p>
+    <div class="dlv">
+      <div class="dlv-card">
+        <h4>Транспортные компании</h4>
+        <p>Отправка через крупнейших перевозчиков страны:</p>
+        <div class="chips dlv-chips">
+          <span>Деловые Линии</span>
+          <span>ПЭК</span>
+          <span>СДЭК</span>
+          <span>ЖелДорЭкспедиция</span>
+          <span>Кашалот</span>
+          <span>Байкал Сервис</span>
+          <span>Возовоз</span>
+          <span>КИТ</span>
+          <span>Энергия</span>
+          <span>GTD</span>
+          <span>ТК Луч</span>
+          <span>Почта России</span>
+        </div>
+      </div>
+      <div class="dlv-card">
+        <h4>Самовывоз</h4>
+        <p>Забрать оборудование можно самовывозом:</p>
+        <ul class="dlv-list">
+          <li>со склада поставщика — по адресу, который сообщит менеджер;</li>
+          <li>с нашего склада в Москве — по предварительной договорённости.</li>
+        </ul>
+        <p class="note" style="margin-top:12px">Сроки и стоимость доставки рассчитывает менеджер при оформлении заказа.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="cta" id="contact">
   <div class="wrap cta-grid">
     <div>
@@ -391,6 +438,7 @@
         <a href="#directions">Направления</a>
         <a href="catalog.html">Каталог</a>
         <a href="#advantages">Преимущества</a>
+        <a href="#delivery">Доставка</a>
         <a href="#contact" data-modal>Заявка</a>
       </div>
     </div>
