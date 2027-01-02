@@ -206,3 +206,33 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
 .sbar-b{background:var(--yellow);color:var(--black);font-weight:800;padding:11px 16px;border-radius:4px;font-size:15px;white-space:nowrap;border:0;cursor:pointer;line-height:1.2}
 .sbar-b.sec{background:transparent;color:#fff;border:2px solid #5a574d}
 @media(max-width:860px){.sbar{display:flex}body.has-sbar{padding-bottom:66px}}
+
+/* ==== v7: микроанимации плиток главной, карточек марок, рекомендаций, подвала ==== */
+.offer,.bcard,.rec,.rec-main{will-change:transform}
+.offer .offer-ph img,.bcard .bcard-ph img,.rec img,.rec-main img{transition:transform .4s var(--ease)}
+.offer:hover .offer-ph img,.bcard:hover .bcard-ph img{transform:scale(1.045)}
+.rec:hover{transform:translateY(-2px)}
+.offer:active,.bcard:active,.rec:active,.rec-main:active{transform:translateY(-1px) scale(.995)}
+.offer:hover h3,.bcard:hover h3,.rec:hover h4{text-decoration:underline;text-decoration-color:var(--yellow);text-underline-offset:3px}
+.offer-go,.rec b,.bcard-logo img{transition:transform .2s var(--ease)}
+.offer:hover .offer-go,.rec:hover b{transform:translateX(3px)}
+.bcard:hover .bcard-logo img{transform:scale(1.06)}
+.offer-k{transition:color .2s var(--ease)}
+.offer:hover .offer-k{color:var(--yellow-dark)}
+/* заголовки секций: жёлтая черта у кикера растёт при наведении на секцию */
+.kicker{position:relative}
+.kicker::after{content:"";position:absolute;left:0;bottom:-6px;height:2px;width:0;background:var(--yellow);transition:width .3s var(--ease)}
+section:hover .kicker::after{width:34px}
+/* подвал: плитки марок приподнимаются */
+footer .fbrands a{transition:transform .18s var(--ease),outline-color .18s var(--ease)}
+footer .fbrands a:hover{transform:translateY(-2px)}
+.foot nav a,.foot a{transition:color .18s var(--ease)}
+/* фильтры и калькулятор: плавные состояния */
+.filts .fch{transition:background .16s var(--ease),color .16s var(--ease)}
+.calc-it,.cl{transition:background .16s var(--ease),border-color .16s var(--ease),transform .16s var(--ease)}
+.cl:active{transform:scale(.99)}
+.calc-num{transition:transform .25s var(--ease)}
+.calc-num.bump{transform:scale(1.06)}
+/* «заявка» в карточке: мягкое нажатие */
+.order{transition:background .18s var(--ease),color .18s var(--ease),transform .12s var(--ease),box-shadow .18s var(--ease)}
+.order:active{transform:scale(.97)}

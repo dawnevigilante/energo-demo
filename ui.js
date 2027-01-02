@@ -14,20 +14,34 @@
   document.querySelectorAll('img').forEach(wireImg);
 
   // 2) появление карточек/блоков при прокрутке (стаггер по ряду)
-  var sel = '.item,.sec-card,.card,.pdp .big,.specs,.rel,.cat-title,.adv,.step';
+  var sel = '.item,.sec-card,.card,.pdp .big,.specs,.rel,.cat-title,.adv,.step,' +
+            '.offer,.bcard,.rec,.rec-main,.pick,.dlv-card,.chips,.calc,.calc-res,' +
+            '.calc-loads,.filts,.page-head,.kicker,.sub,.subh,h2';
   if (!reduce && 'IntersectionObserver' in window) {
     var io = new IntersectionObserver(function(entries){
       entries.forEach(function(e){
-        if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+        if (e.isIntersecting) {
+          var el = e.target;
+          el.classList.add('in'); io.unobserve(el);
+          // после анимации снимаем .rv, чтобы ховер-переходы снова были быстрыми
+          setTimeout(function(){ el.classList.remove('rv','in'); el.style.transitionDelay = ''; }, 900);
+        }
       });
     }, {rootMargin:'0px 0px -8% 0px', threshold:0.05});
-    var groups = {};
+    var lastParent = null, n = -1;
     document.querySelectorAll(sel).forEach(function(el){
-      // только первые элементы, ниже первого экрана
+      // только элементы ниже первого экрана
       var r = el.getBoundingClientRect();
       if (r.top < window.innerHeight * 0.9) return;
+      // номер в ряду: индекс среди соседей (стаггер 0..5 -> 0..225 мс)
+      var idx = 0;
+      if (el.parentNode) {
+        if (el.parentNode !== lastParent) { lastParent = el.parentNode; n = -1; }
+        idx = ++n;
+      }
+      if (idx > 5) idx = 5;
       el.classList.add('rv');
-      el.style.transitionDelay = Math.min((el.cellIndex || 0) * 20, 120) + 'ms';
+      el.style.transitionDelay = (idx * 45) + 'ms';
       io.observe(el);
     });
   }
@@ -64,6 +78,24 @@
         })(items[i], i);
       }
     }).observe(res, {childList:true});
+  }
+
+  // 5б) калькулятор: число мягко «подпрыгивает» при пересчёте, позиции выезжают
+  var cout = document.getElementById('calc-out');
+  var citems = document.getElementById('calc-items');
+  function pop(el){
+    if (el.animate) el.animate([{transform:'scale(.92)',opacity:.35},{transform:'scale(1.05)'},{transform:'none'}],
+      {duration:320, easing:'cubic-bezier(.22,.61,.36,1)'});
+  }
+  function slide(el, i){
+    if (el.animate) el.animate([{transform:'translateY(8px)',opacity:0},{transform:'none',opacity:1}],
+      {duration:280, delay:Math.min(i*40,200), easing:'cubic-bezier(.22,.61,.36,1)', fill:'backwards'});
+  }
+  if (cout && 'MutationObserver' in window && !reduce) {
+    new MutationObserver(function(){
+      var n = cout.querySelector('.calc-num'); if (n) pop(n);
+      if (citems) citems.querySelectorAll('.calc-it').forEach(slide);
+    }).observe(cout, {childList:true, subtree:true});
   }
 
   // 6) всплывающая форма заявки для кнопок «Получить расчёт» (data-modal)
