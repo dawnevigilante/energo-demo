@@ -1,70 +1,20 @@
-/* КП: вход для клиентов и генерация коммерческого предложения (.docx)
-   Файлы рядом: kp-access.json (логины/пароли), kp-template.docx (шаблон), jszip.min.js */
+/* КП: генерация коммерческого предложения (.docx)
+   Файлы рядом: kp-template.docx (шаблон), jszip.min.js.
+   Вход по паролю в браузере убран: доступ закрыт видимостью репозитория (private). */
 (function(){
   'use strict';
-
-  var AUTH_KEY = '***';
-  var DAYS = 30;
-
-  function readAuth(){
-    try {
-      var o = JSON.parse(localStorage.getItem(AUTH_KEY) || 'null');
-      if (!o || !o.u || (o.exp && o.exp < Date.now())) return null;
-      return o;
-    } catch(e){ return null; }
-  }
-  function writeAuth(u){
-    localStorage.setItem(AUTH_KEY, JSON.stringify({u: u.login, n: u.name || u.login, exp: Date.now() + DAYS*86400000}));
-  }
-  function dropAuth(){ try { localStorage.removeItem(AUTH_KEY); } catch(e){} }
 
   function esc(s){ return String(s == null ? '' : s).replace(/[&<>"']/g, function(c){
     return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
   function money(n){ return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g, ' '); }
   function d2(n){ return n < 10 ? '0' + n : '' + n; }
 
-  /* ---------------- страница входа ---------------- */
-  var lf = document.getElementById('kp-login-form');
-  if (lf) {
-    var errBox = document.getElementById('kp-login-err');
-    lf.addEventListener('submit', function(e){
-      e.preventDefault();
-      if (errBox) errBox.textContent = '';
-      var login = String(lf.elements.login.value || '').trim().toLowerCase();
-      var pass = String(lf.elements.pass.value || '');
-      fetch('kp-access.json', {cache: 'no-store'})
-        .then(function(r){ if (!r.ok) throw new Error('нет файла доступа (HTTP ' + r.status + ')'); return r.json(); })
-        .then(function(j){
-          var users = (j && j.users) || [], u = null;
-          for (var i = 0; i < users.length; i++)
-            if (String(users[i].login).toLowerCase() === login && String(users[i].password) === pass) u = users[i];
-          if (!u) { if (errBox) errBox.textContent = 'Неверный логин или пароль'; return; }
-          writeAuth(u);
-          var next = new URLSearchParams(location.search).get('next');
-          location.href = next || 'index.html';
-        })
-        .catch(function(e2){ if (errBox) errBox.textContent = 'Ошибка входа: ' + e2.message; });
-    });
-    return;
-  }
-
   /* ---------------- карточка товара ---------------- */
   var pdp = document.querySelector('.pdp');
   if (!pdp) return;
 
-  var auth = readAuth();
   var acts = pdp.querySelector('.acts');
   if (!acts) return;
-
-  /* без входа кнопку КП не показываем (и в липкой панели тоже) */
-  if (!auth) {
-    if (!document.getElementById('kp-css-hide')) {
-      var sth = document.createElement('style'); sth.id = 'kp-css-hide';
-      sth.textContent = '#sbar-kp{display:none!important}';
-      document.head.appendChild(sth);
-    }
-    return;
-  }
 
   var btn = document.createElement('a');
   btn.className = 'btn';
@@ -73,15 +23,6 @@
   btn.textContent = 'Коммерческое предложение (.docx)';
   acts.appendChild(btn);
 
-  var who = document.createElement('div');
-  who.id = 'kp-who';
-  who.className = 'kp-who';
-  who.innerHTML = 'Клиент: <b>' + esc(auth.n) + '</b> · <a href="#" id="kp-exit">выйти</a>';
-  acts.parentNode.insertBefore(who, acts.nextSibling);
-
-  document.addEventListener('click', function(e){
-    if (e.target && e.target.id === 'kp-exit') { e.preventDefault(); dropAuth(); location.reload(); }
-  });
   btn.addEventListener('click', function(e){ e.preventDefault(); openKp(); });
 
   /* ---------------- данные карточки ---------------- */
