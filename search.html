@@ -558,9 +558,9 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
 .filts .freset{border:0;background:none;font:inherit;font-size:13px;color:var(--grey);cursor:pointer;text-decoration:underline;padding:0}
 .filts .freset:hover{color:var(--black)}
 .filts .fmob{display:none}
-.filts .fsort{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:12px 16px;border-bottom:1px solid #efecdf}
-.filts .fsort label{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--grey)}
-.filts .fsort select{flex:1;min-width:0;max-width:170px;border:1px solid #d9d4c2;background:#fff;border-radius:4px;padding:7px 8px;font:inherit;font-size:13px;font-weight:700;cursor:pointer}
+.filts .fsort{padding:12px 16px;border-bottom:1px solid #efecdf}
+.filts .fsort label{display:block;margin-bottom:6px;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--grey)}
+.filts .fsort select{width:100%;box-sizing:border-box;border:1px solid #d9d4c2;background:#fff;border-radius:4px;padding:8px 8px;font:inherit;font-size:13px;font-weight:700;cursor:pointer}
 .filts .fsort select:focus{outline:2px solid var(--yellow);outline-offset:1px}
 .filts .fgrp{border-bottom:1px solid #efecdf}
 .filts .fgrp:last-of-type{border-bottom:0}
@@ -735,6 +735,7 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
   </div>
 </footer>
 <script src="suggest.js" defer></script>
+<script src="kp.js" defer></script>
 <script>
   document.querySelectorAll('nav a').forEach(function(a){
     a.addEventListener('click', function(){ document.getElementById('nav-toggle').checked = false; });
@@ -772,7 +773,8 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
   function buildHay(){
     HAY = DATA.map(function(r){
       var kwt = r[2] ? String(r[2]).replace('.',',')+' квт '+String(r[2]).replace('.',',')+' '+String(r[2])+' квт ' : '';
-      return norm(r[0] + ' ' + kwt + r[3] + ' ' + r[4] + ' ' + r[5] + ' ' + r[6] + ' ' + catTitle(r));
+      var kvt = r[10] ? String(r[10]).replace('.',',')+' ква '+String(r[10]).replace('.',',')+' '+String(r[10])+' ква ' : '';
+      return norm(r[0] + ' ' + kwt + kvt + r[3] + ' ' + r[4] + ' ' + r[5] + ' ' + r[6] + ' ' + catTitle(r));
     });
   }
   function stem(t){
@@ -796,8 +798,12 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
     if(!HAY) buildHay();
     var tn = [];
     for(var j=0;j<ts.length;j++){
-      var isNum = /^\d+([.,]\d+)?$/.test(ts[j]);
-      tn.push({s: stem(ts[j]), num: isNum ? parseFloat(ts[j].replace(',', '.')) : NaN, raw: ts[j]});
+      var tj = ts[j];
+      if(tj === 'ква' || tj === 'kva'){ if(tn.length && !isNaN(tn[tn.length-1].num)) tn[tn.length-1].kva = true; continue; }
+      if(tj.indexOf('трехфаз') === 0){ tn.push({s:'', num:NaN, kind:'phase400', raw:tj}); continue; }
+      if(tj.indexOf('однофаз') === 0){ tn.push({s:'', num:NaN, kind:'phase230', raw:tj}); continue; }
+      var isNum = /^\d+([.,]\d+)?$/.test(tj);
+      tn.push({s: stem(tj), num: isNum ? parseFloat(tj.replace(',', '.')) : NaN, raw: tj});
     }
     for(var i=0;i<DATA.length;i++){
       var r = DATA[i];
@@ -806,11 +812,22 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
       for(var j2=0;j2<tn.length;j2++){
         var o = tn[j2];
         if(!isNaN(o.num)){
-          var kwok = r[2] && Math.abs(r[2] - o.num) < 0.05;
-          var nmok = numInName(r[0], o.raw);
-          if(kwok){ score += 60; }
-          else if(nmok){ score += 15; }
-          else { ok = false; break; }
+          if(o.kva){
+            if(r[10] && Math.abs(r[10] - o.num) < 0.05){ score += 60; }
+            else { ok = false; break; }
+          } else {
+            var kwok = r[2] && Math.abs(r[2] - o.num) < 0.05;
+            var nmok = numInName(r[0], o.raw);
+            if(kwok){ score += 60; }
+            else if(nmok){ score += 15; }
+            else { ok = false; break; }
+          }
+        } else if(o.kind === 'phase400'){
+          if((r[4] || '').indexOf('400') < 0){ ok = false; break; }
+          score += 30;
+        } else if(o.kind === 'phase230'){
+          if((r[4] || '').indexOf('230') < 0){ ok = false; break; }
+          score += 30;
         } else {
           var st = o.s;
           if(st === 'квт' || st === 'kw'){ score += 1; continue; }
@@ -835,6 +852,7 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
       var img = r[8] ? '<div class="thumb"><a href="'+r[9]+'"><img src="images/v2/'+r[8]+'" alt="" loading="lazy"></a></div>' : '<div class="thumb">фото по запросу</div>';
       var meta = [];
       if(r[2]) meta.push(String(r[2]).replace('.',',')+' кВт');
+      if(r[10]) meta.push(String(r[10]).replace('.',',')+' кВА');
       if(r[4]) meta.push(r[4]);
       if(r[3]) meta.push(r[3]);
       if(r[5]) meta.push(r[5]);
@@ -881,6 +899,5 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
 </script>
 <script src="ui.js" defer></script>
 <script src="suggest.js" defer></script>
-<script src="kp.js" defer></script>
 </body>
 </html>

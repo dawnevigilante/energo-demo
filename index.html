@@ -206,6 +206,22 @@
     .logo{font-size:20px}
     .chips a,.chips span{font-size:13px;padding:5px 10px}
   }
+
+  /* согласие на обработку ПДн в форме */
+  form .consent{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:#ccc;line-height:1.45;cursor:pointer}
+  form .consent input[type=checkbox]{width:18px;height:18px;flex:0 0 18px;margin-top:2px;padding:0;border:none;background:none;accent-color:var(--yellow);cursor:pointer}
+  form .consent a{color:var(--yellow);text-decoration:underline}
+  form .consent a:hover{color:#fff}
+
+  /* cookie-баннер */
+  .cookie{position:fixed;left:0;right:0;bottom:0;z-index:100;background:var(--black);color:#ddd;border-top:3px solid var(--yellow);padding:14px 0;box-shadow:0 -8px 24px rgba(0,0,0,.25)}
+  .cookie[hidden]{display:none}
+  .cookie-in{display:flex;align-items:center;gap:16px;flex-wrap:wrap;justify-content:space-between}
+  .cookie p{font-size:14px;margin:0;max-width:760px}
+  .cookie a{color:var(--yellow);text-decoration:underline}
+  .cookie button{background:var(--yellow);color:var(--black);border:none;padding:10px 22px;font-weight:800;font-size:14px;cursor:pointer;flex:0 0 auto}
+  .cookie button:hover{background:var(--yellow-dark)}
+  @media (max-width:560px){ .cookie-in{gap:10px} .cookie button{width:100%} }
 </style>
 <link rel="stylesheet" href="ui.css">
 </head>
@@ -259,65 +275,107 @@
     </form>
 
     <div class="picker" id="picker">
-          <div class="pick">
-            <h3>По мощности, кВт</h3>
-            <div class="chips">
-              <a href="catalog.html#p-3kvt">3 кВт</a>
-              <a href="catalog.html#p-5kvt">5 кВт</a>
-              <a href="catalog.html#p-10kvt">10 кВт</a>
-              <a href="catalog.html#p-15kvt">15 кВт</a>
-              <a href="catalog.html#p-20kvt">20 кВт</a>
-              <a href="catalog.html#p-30kvt">30 кВт</a>
-              <a href="catalog.html#p-50kvt">50 кВт</a>
-              <a href="catalog.html#p-80kvt">80 кВт</a>
-              <a href="catalog.html#p-100kvt">100 кВт</a>
-              <a href="catalog.html#p-150kvt">150 кВт</a>
-              <a href="catalog.html#p-200kvt">200 кВт</a>
-              <a href="catalog.html#p-300kvt">300 кВт</a>
-              <a href="catalog.html#p-500kvt">500 кВт</a>
-            </div>
-          </div>
-          <div class="pick">
-            <h3>По мощности, кВА</h3>
-            <div class="chips">
-              <a href="catalog.html#kva-6">5,5 кВА</a>
-              <a href="catalog.html#kva-12">12,5 кВА</a>
-              <a href="catalog.html#kva-19">18,8 кВА</a>
-              <a href="catalog.html#kva-25">25 кВА</a>
-              <a href="catalog.html#kva-38">37,5 кВА</a>
-              <a href="catalog.html#kva-63">62,5 кВА</a>
-              <a href="catalog.html#kva-100">100 кВА</a>
-              <a href="catalog.html#kva-125">125 кВА</a>
-              <a href="catalog.html#kva-250">250 кВА</a>
-              <a href="catalog.html#kva-400">375 кВА</a>
-              <a href="catalog.html#kva-625">625 кВА</a>
-            </div>
-          </div>
-          <div class="pick">
-            <h3>По категориям</h3>
-            <div class="chips">
-              <a href="cat-dizel.html">Дизельные</a>
-              <a href="cat-benzin.html">Бензиновые</a>
-              <a href="cat-gaz.html">Газовые</a>
-              <a href="cat-svarka.html">Сварочные</a>
-              <a href="cat-stab.html">Стабилизаторы</a>
-              <a href="cat-vv.html">Высоковольтные</a>
-              <a href="cat-gibrid.html">Гибридные</a>
-              <a href="cat-ibp.html">ИБП и доп. оборудование</a>
-            </div>
-          </div>
-          <div class="pick">
-            <h3>По исполнению</h3>
-            <div class="chips">
-              <a href="catalog.html#cat-dizel">Открытое</a>
-              <a href="catalog.html#cat-dizel">В кожухе</a>
-              <a href="catalog.html#cat-dizel">В контейнере</a>
-              <a href="catalog.html#cat-dizel">С автозапуском</a>
-              <a href="catalog.html#cat-dizel">Трёхфазные</a>
-              <a href="catalog.html#cat-dizel">Передвижные на шасси</a>
-            </div>
-          </div>
+      <div class="pick">
+        <h3>По мощности, кВт</h3>
+        <div class="chips">
+          <a href="search.html?q=1+кВт">1 кВт</a>
+          <a href="search.html?q=2+кВт">2 кВт</a>
+          <a href="search.html?q=3+кВт">3 кВт</a>
+          <a href="search.html?q=4+кВт">4 кВт</a>
+          <a href="search.html?q=5+кВт">5 кВт</a>
+          <a href="search.html?q=6+кВт">6 кВт</a>
+          <a href="search.html?q=8+кВт">8 кВт</a>
+          <a href="search.html?q=10+кВт">10 кВт</a>
+          <a href="search.html?q=12+кВт">12 кВт</a>
+          <a href="search.html?q=15+кВт">15 кВт</a>
+          <a href="search.html?q=16+кВт">16 кВт</a>
+          <a href="search.html?q=20+кВт">20 кВт</a>
+          <a href="search.html?q=25+кВт">25 кВт</a>
+          <a href="search.html?q=30+кВт">30 кВт</a>
+          <a href="search.html?q=40+кВт">40 кВт</a>
+          <a href="search.html?q=50+кВт">50 кВт</a>
+          <a href="search.html?q=60+кВт">60 кВт</a>
+          <a href="search.html?q=80+кВт">80 кВт</a>
+          <a href="search.html?q=100+кВт">100 кВт</a>
+          <a href="search.html?q=120+кВт">120 кВт</a>
+          <a href="search.html?q=150+кВт">150 кВт</a>
+          <a href="search.html?q=200+кВт">200 кВт</a>
+          <a href="search.html?q=250+кВт">250 кВт</a>
+          <a href="search.html?q=300+кВт">300 кВт</a>
+          <a href="search.html?q=400+кВт">400 кВт</a>
+          <a href="search.html?q=500+кВт">500 кВт</a>
+          <a href="search.html?q=600+кВт">600 кВт</a>
+          <a href="search.html?q=800+кВт">800 кВт</a>
+          <a href="search.html?q=1000+кВт">1000 кВт</a>
         </div>
+      </div>
+      <div class="pick">
+        <h3>По мощности, кВА</h3>
+        <div class="chips">
+          <a href="search.html?q=5,5+кВА">5,5 кВА</a>
+          <a href="search.html?q=6+кВА">6 кВА</a>
+          <a href="search.html?q=8+кВА">8 кВА</a>
+          <a href="search.html?q=10+кВА">10 кВА</a>
+          <a href="search.html?q=12,5+кВА">12,5 кВА</a>
+          <a href="search.html?q=15+кВА">15 кВА</a>
+          <a href="search.html?q=16+кВА">16 кВА</a>
+          <a href="search.html?q=18,8+кВА">18,8 кВА</a>
+          <a href="search.html?q=20+кВА">20 кВА</a>
+          <a href="search.html?q=25+кВА">25 кВА</a>
+          <a href="search.html?q=30+кВА">30 кВА</a>
+          <a href="search.html?q=37,5+кВА">37,5 кВА</a>
+          <a href="search.html?q=40+кВА">40 кВА</a>
+          <a href="search.html?q=50+кВА">50 кВА</a>
+          <a href="search.html?q=62,5+кВА">62,5 кВА</a>
+          <a href="search.html?q=80+кВА">80 кВА</a>
+          <a href="search.html?q=100+кВА">100 кВА</a>
+          <a href="search.html?q=125+кВА">125 кВА</a>
+          <a href="search.html?q=150+кВА">150 кВА</a>
+          <a href="search.html?q=200+кВА">200 кВА</a>
+          <a href="search.html?q=250+кВА">250 кВА</a>
+          <a href="search.html?q=300+кВА">300 кВА</a>
+          <a href="search.html?q=375+кВА">375 кВА</a>
+          <a href="search.html?q=400+кВА">400 кВА</a>
+          <a href="search.html?q=500+кВА">500 кВА</a>
+          <a href="search.html?q=625+кВА">625 кВА</a>
+          <a href="search.html?q=800+кВА">800 кВА</a>
+          <a href="search.html?q=1000+кВА">1000 кВА</a>
+          <a href="search.html?q=1250+кВА">1250 кВА</a>
+        </div>
+      </div>
+      <div class="pick">
+        <h3>По категориям</h3>
+        <div class="chips">
+          <a href="cat-dizel.html">Дизельные</a>
+          <a href="cat-benzin.html">Бензиновые</a>
+          <a href="cat-gaz.html">Газовые</a>
+          <a href="cat-svarka.html">Сварочные</a>
+          <a href="cat-stab.html">Стабилизаторы</a>
+          <a href="cat-vv.html">Высоковольтные</a>
+          <a href="cat-gibrid.html">Гибридные</a>
+          <a href="cat-ibp.html">ИБП и доп. оборудование</a>
+          <a href="cat-machy.html">Осветительные мачты</a>
+          <a href="cat-pompy.html">Мотопомпы</a>
+        </div>
+      </div>
+      <div class="pick">
+        <h3>По исполнению</h3>
+        <div class="chips">
+          <a href="search.html?q=открытое">Открытое</a>
+          <a href="search.html?q=кожух">В кожухе</a>
+          <a href="search.html?q=контейнер">В контейнере</a>
+          <a href="search.html?q=миниконтейнер">В миниконтейнере</a>
+          <a href="search.html?q=капот">С капотом</a>
+          <a href="search.html?q=авр">С автозапуском</a>
+          <a href="search.html?q=электростарт">С электростартером</a>
+          <a href="search.html?q=ручной">С ручным запуском</a>
+          <a href="search.html?q=раме">На раме</a>
+          <a href="search.html?q=шасси">Передвижные на шасси</a>
+          <a href="search.html?q=трёхфазные">Трёхфазные</a>
+          <a href="search.html?q=однофазные">Однофазные</a>
+        </div>
+      </div>
+    </div>
 
     <p style="margin-top:40px"><a class="btn btn-y" href="catalog.html">Весь каталог</a></p>
 
@@ -464,7 +522,7 @@
       <textarea name="msg" rows="4" placeholder="Мощность, объект, сроки" aria-label="Мощность, объект, сроки"></textarea>
       <button type="submit">Отправить заявку</button>
       <div class="ok" style="display:none;color:var(--yellow);font-weight:800">Форма-заглушка: заявка не отправляется. Позвоните по указанному телефону.</div>
-      <div class="fine">Нажимая кнопку, вы соглашаетесь с обработкой персональных данных.</div>
+      <label class="consent"><input type="checkbox" name="consent" required><span>Даю согласие на обработку персональных данных в соответствии с <a href="privacy.html" target="_blank" rel="noopener">политикой обработки персональных данных</a>.</span></label>
     </form>
   </div>
 </section>
@@ -488,6 +546,7 @@
         <a href="catalog.html">Каталог</a>
         <a href="#advantages">Преимущества</a>
         <a href="#contact" data-modal>Заявка</a>
+        <a href="privacy.html">Политика обработки персональных данных</a>
       </div>
     </div>
     <div class="foot-brands">
@@ -509,5 +568,22 @@
 <script src="kp.js" defer></script>
 <script src="suggest.js" defer></script>
 <script src="calc.js" defer></script>
+
+<div class="cookie" id="cookie-banner" hidden>
+  <div class="wrap cookie-in">
+    <p>Мы используем cookie для работы сайта и сбора обезличенной статистики. Подробнее — в <a href="privacy.html#cookies">политике обработки персональных данных</a>.</p>
+    <button type="button" id="cookie-ok">Принять</button>
+  </div>
+</div>
+<script>
+  (function(){
+    var b=document.getElementById('cookie-banner'), key='cookie_ok';
+    try { if(!localStorage.getItem(key)) b.hidden=false; } catch(e){ b.hidden=false; }
+    document.getElementById('cookie-ok').addEventListener('click', function(){
+      b.hidden=true;
+      try { localStorage.setItem(key,'1'); } catch(e){}
+    });
+  })();
+</script>
 </body>
 </html>
