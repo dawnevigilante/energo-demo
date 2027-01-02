@@ -29,9 +29,12 @@
   }
 
   function brandOf(r) { return ((r[3] || '') + ' ' + (r[0] || '')).toLowerCase(); }
-  function isWelderPri(r) {
+  // приоритетные марки в выдаче калькулятора: Амперос, TSS/ТСС, Hyundai, Mitsui, iPower
+  var PRI = [/амперос/, /tss|тсс/, /hyundai/, /mitsui/, /ipower/];
+  function isPri(r) {
     var s = brandOf(r);
-    return s.indexOf('амперос') >= 0 || s.indexOf('tss') >= 0 || s.indexOf('тсс') >= 0;
+    for (var i = 0; i < PRI.length; i++) if (PRI[i].test(s)) return true;
+    return false;
   }
 
   function showOffers(welder) {
@@ -47,30 +50,31 @@
       for (var k = 0; k < DATA.length; k++) {
         var r = DATA[k];
         if (ci >= 0 && r[7] !== ci) continue;
-        if (welder && !isWelderPri(r)) continue;
+        if (welder && !isPri(r)) continue;
         res.push(r);
       }
-      var picked = [];
+      var picked = [], seen = {};
+      function add(r) {
+        if (!r || seen[r[0]]) return;
+        seen[r[0]] = 1; picked.push(r);
+      }
+      function d(r) { var kw = r[2] || 0; return Math.abs(kw - need) + (kw < need ? 1000 : 0); }
+      function byBrand(rx, n) {
+        return res.filter(function (r) { return rx.test(brandOf(r)); })
+          .sort(function (a, b) { return (d(a) - d(b)) || ((a[1] || 1e12) - (b[1] || 1e12)); })
+          .slice(0, n);
+      }
       if (welder) {
-        // сварочные генераторы: только Амперос и ТСС, по 2 ближайших к расчётной мощности марки
-        function d(r) { var kw = r[2] || 0; return Math.abs(kw - need) + (kw < need ? 1000 : 0); }
-        function byBrand(rx) {
-          return res.filter(function (r) { return rx.test(brandOf(r)); })
-            .sort(function (a, b) { return (d(a) - d(b)) || ((a[1] || 1e12) - (b[1] || 1e12)); })
-            .slice(0, 2);
-        }
-        picked = byBrand(/амперос/).concat(byBrand(/tss|тсс/))
-          .sort(function (a, b) { return (a[2] - b[2]) || ((a[1] || 1e12) - (b[1] || 1e12)); });
+        // сварочные генераторы: только приоритетные марки, по 2 ближайших к расчётной мощности
+        for (var p = 0; p < PRI.length; p++) byBrand(PRI[p], 2).forEach(add);
       } else {
         res = res.filter(function (r) { var kw = r[2] || 0; return kw && kw >= need && kw <= need * 1.6; });
+        // сначала по одной ближайшей позиции каждой приоритетной марки, потом добор до 4
+        for (var q = 0; q < PRI.length; q++) byBrand(PRI[q], 1).forEach(add);
         res.sort(function (a, b) { return (a[2] - b[2]) || ((a[1] || 1e12) - (b[1] || 1e12)); });
-        var seen = {};
-        for (var j = 0; j < res.length && picked.length < 4; j++) {
-          var key = res[j][0];
-          if (seen[key]) continue;
-          seen[key] = 1; picked.push(res[j]);
-        }
+        for (var j = 0; j < res.length && picked.length < 4; j++) add(res[j]);
       }
+      picked.sort(function (a, b) { return (a[2] - b[2]) || ((a[1] || 1e12) - (b[1] || 1e12)); });
       if (!picked.length) {
         items.innerHTML = '<div class="calc-hint">В каталоге нет готовых позиций в этом диапазоне — уточните задачу, подберём под заказ.</div>';
       } else {
