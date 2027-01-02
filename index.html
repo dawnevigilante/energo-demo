@@ -222,6 +222,60 @@
   .cookie button{background:var(--yellow);color:var(--black);border:none;padding:10px 22px;font-weight:800;font-size:14px;cursor:pointer;flex:0 0 auto}
   .cookie button:hover{background:var(--yellow-dark)}
   @media (max-width:560px){ .cookie-in{gap:10px} .cookie button{width:100%} }
+
+  /* HOME-SELL-BLOCK: что продаём + основные марки */
+  .offers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+  .offer{display:flex;flex-direction:column;background:var(--white);border:1px solid #e5e2d6;transition:.25s}
+  .offer:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(0,0,0,.12);border-color:var(--yellow)}
+  .offer-ph{aspect-ratio:4/3;background:#fff;border-bottom:3px solid var(--black);overflow:hidden}
+  .offer-ph img{width:100%;height:100%;object-fit:contain;display:block}
+  .offer-b{padding:18px 20px 20px;display:flex;flex-direction:column;gap:10px;flex:1}
+  .offer-k{font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:var(--grey)}
+  .offer h3{font-size:21px;font-weight:900;line-height:1.2}
+  .offer p{font-size:14px;color:var(--grey);flex:1}
+  .offer-go{font-size:14px;font-weight:800;border-top:1px solid #eee;padding-top:12px}
+  .offer:hover .offer-go{color:var(--yellow-dark)}
+  .bgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+  .bcard{display:flex;flex-direction:column;background:var(--white);border:1px solid #e5e2d6;transition:.25s}
+  .bcard:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(0,0,0,.12);border-color:var(--yellow)}
+  .bcard-ph{aspect-ratio:4/3;background:#fff;border-bottom:1px solid #eee}
+  .bcard-ph img{width:100%;height:100%;object-fit:contain;display:block}
+  .bcard-b{padding:16px 18px 18px;display:flex;flex-direction:column;gap:8px;flex:1}
+  .bcard-logo{height:22px;display:flex;align-items:center}
+  .bcard-logo img{height:100%;width:auto;display:block}
+  .bcard h3{font-size:15px;font-weight:800;line-height:1.3}
+  .bcard p{font-size:13px;color:var(--grey)}
+  .bcard-price{margin-top:auto;font-size:18px;font-weight:900;white-space:nowrap}
+  .recs{margin-top:44px;background:var(--white);border:1px solid #e5e2d6;padding:26px}
+  .recs-grid{display:grid;grid-template-columns:minmax(0,290px) minmax(0,1fr);gap:28px}
+  .rec-main{display:flex;flex-direction:column;gap:8px}
+  .rec-main .rlabel{font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase;background:var(--yellow);align-self:flex-start;padding:3px 8px}
+  .rec-main img{width:100%;aspect-ratio:4/3;object-fit:contain;background:#fff;border:1px solid #eee}
+  .rec-main h3{font-size:17px;font-weight:900;line-height:1.25}
+  .rec-main p{font-size:13px;color:var(--grey)}
+  .rec-main b{font-size:20px;font-weight:900;white-space:nowrap}
+  .recs-cap{font-size:15px;font-weight:800;margin-bottom:14px}
+  .recs-cap span{font-weight:600;color:var(--grey);font-size:13px}
+  .rec-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+  .rec{display:flex;gap:12px;border:1px solid #e5e2d6;padding:10px;transition:.2s;background:var(--white)}
+  .rec:hover{border-color:var(--yellow);box-shadow:0 10px 24px rgba(0,0,0,.08)}
+  .rec img{flex:0 0 96px;width:96px;height:72px;object-fit:contain;background:#fff}
+  .rec h4{font-size:13px;font-weight:700;line-height:1.3}
+  .rec p{font-size:12px;color:var(--grey);margin:4px 0}
+  .rec b{font-size:14px;font-weight:900;white-space:nowrap}
+  @media (max-width:1060px){
+    .offers{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .bgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    .recs-grid{grid-template-columns:minmax(0,1fr)}
+    .rec-main{flex-direction:row;align-items:flex-start;gap:16px}
+    .rec-main img{flex:0 0 200px;width:200px;aspect-ratio:4/3}
+  }
+  @media (max-width:560px){
+    .offers,.bgrid,.rec-list{grid-template-columns:minmax(0,1fr)}
+    .recs{padding:18px}
+    .rec-main{flex-direction:column}
+    .rec-main img{width:100%;flex:none}
+  }
 </style>
 <link rel="stylesheet" href="ui.css">
 </head>
@@ -232,7 +286,7 @@
     <a class="logo" href="#top">Энерго<span>решение</span></a>
     <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Меню">
     <nav id="mainnav">
-      <a href="#directions">Направления</a>
+      <a href="#what">Что продаём</a>
       <a href="catalog.html">Каталог</a>
       <a href="search.html">Поиск</a>
       <a href="#advantages">Преимущества</a>
@@ -250,7 +304,7 @@
   <div class="wrap">
     <span class="tag">Электроснабжение под ключ</span>
     <h1>Энергия, которой <em>можно доверять</em></h1>
-    <p class="lead">Генераторы, электрооборудование, проектирование и монтаж систем&nbsp;электроснабжения. От расчёта нагрузки до запуска и сервиса.</p>
+    <p class="lead">Генераторы и ДГУ, допоборудование к ним, тележки и шасси: дизельные, бензиновые и газовые электростанции от&nbsp;6&nbsp;кВт. Подбираем по нагрузке, привозим и запускаем.</p>
     <div class="btns">
       <a class="btn btn-y" href="catalog.html">Смотреть каталог</a>
       <a class="btn btn-o" href="#contact" data-modal>Получить расчёт</a>
@@ -403,29 +457,144 @@
   </div>
 </section>
 
-<section id="directions">
+<section id="what">
   <div class="wrap">
-    <div class="kicker">Направления</div>
-    <h2>Два направления — <mark>одна ответственность</mark></h2>
-    <p class="sub">Продаём оборудование и делаем систему, которая работает. Подбираем решение под задачу, а не продаём то, что лежит на складе.</p>
-    <div class="cards">
-      <div class="card">
-        <h3>Генераторы и электрооборудование</h3>
-        <p>Дизельные и бензиновые генераторы, сварочные агрегаты, стабилизаторы и ИБП для дома, объекта и производства.</p>
-        <ul>
-          <li>Подбор по мощности кВт / кВА</li>
-          <li>Официальная гарантия и сервис</li>
-          <li>Доставка по России</li>
-        </ul>
-      </div>
-      <div class="card">
-        <h3>Проектирование и монтаж</h3>
-        <p>Системы электроснабжения объектов: расчёты, схемы, поставка, монтаж, пусконаладка и обслуживание.</p>
-        <ul>
-          <li>Проектирование и расчёт нагрузок</li>
-          <li>Монтаж, наладка, ввод в эксплуатацию</li>
-          <li>Гарантийное и послегарантийное обслуживание</li>
-        </ul>
+    <div class="kicker">Что мы продаём</div>
+    <h2>Генераторы, ДГУ и <mark>всё, что к ним нужно</mark></h2>
+    <p class="sub">Продаём технику под задачу, а не «что лежит на складе»: бензиновые, дизельные и газовые электростанции от&nbsp;6&nbsp;кВт, допоборудование к ним и к ДГУ, тележки и шасси. В каталоге 5 952 позиций — у каждой фото, характеристики и цена.</p>
+    <div class="offers">
+      <a class="offer" href="cat-benzin.html">
+        <div class="offer-ph"><img src="images/v2/74fcd7a2f10e257a.jpg" alt="Бензиновый генератор A-iPower A13000TEAX" loading="lazy"></div>
+        <div class="offer-b">
+          <span class="offer-k">Дом, дача, выезд</span>
+          <h3>Бензиновые генераторы</h3>
+          <p>6–30 кВт: обычные, инверторные и сварочные — в кожухе, на раме, на шасси.</p>
+          <span class="offer-go">760 позиций →</span>
+        </div>
+      </a>
+      <a class="offer" href="cat-dizel.html">
+        <div class="offer-ph"><img src="images/v2/3ec15a1990983358.jpg" alt="Дизель генератор ТСС АД-12С-230-1РКМ5 в кожухе" loading="lazy"></div>
+        <div class="offer-b">
+          <span class="offer-k">Бизнес, стройка, объект</span>
+          <h3>Дизельные генераторы и ДГУ</h3>
+          <p>6–3000 кВт: открытые, в кожухе, в контейнере, на шасси, с АВР.</p>
+          <span class="offer-go">3 600 позиций →</span>
+        </div>
+      </a>
+      <a class="offer" href="search.html?q=АВР">
+        <div class="offer-ph"><img src="images/v2/9009dfc6c2f679f9.jpg" alt="Дизельный генератор Hyundai DHY 12000SE в кожухе с АВР" loading="lazy"></div>
+        <div class="offer-b">
+          <span class="offer-k">К генератору и к ДГУ</span>
+          <h3>Допоборудование к генераторам и ДГУ</h3>
+          <p>АВР, кожух, контейнер, капот, подогрев двигателя, кабели и розетки — в исполнении или отдельным комплектом.</p>
+          <span class="offer-go">2 168 позиций с АВР →</span>
+        </div>
+      </a>
+      <a class="offer" href="search.html?q=шасси">
+        <div class="offer-ph"><img src="images/v2/64050ea47f531927.jpg" alt="Дизельный генератор Азимут ЭД-40С-Т400-1РКМ6 в кожухе на шасси" loading="lazy"></div>
+        <div class="offer-b">
+          <span class="offer-k">Перемещение и перевозка</span>
+          <h3>Тележки и шасси</h3>
+          <p>Колёсные тележки и рамы-шасси под модель и вес станции: генератор перемещается по объекту без крана.</p>
+          <span class="offer-go">13 позиций на шасси →</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="brands" class="alt">
+  <div class="wrap">
+    <div class="kicker">Основные марки</div>
+    <h2>Амперос, ТСС, Hyundai, <mark>Mitsui</mark>, iPower, Энерготех</h2>
+    <p class="sub">Эти марки стоят первыми в подборе и в рекомендациях к позициям каталога. Вот основные решения — с фото, характеристиками и ценой.</p>
+    <div class="bgrid">
+      <a class="bcard" href="p/6d/6dd57479c0.html">
+        <div class="bcard-ph"><img src="images/v2/3076627700a8116d.jpg" alt="Дизельный генератор Амперос LDG 16500S в шумозащитном кожухе" loading="lazy"></div>
+        <div class="bcard-b">
+          <span class="bcard-logo"><img src="images/brands/amperos.jpg" alt="Амперос" loading="lazy"></span>
+          <h3>Дизельный генератор Амперос LDG 16500S в шумозащитном кожухе</h3>
+          <p>12 кВт · 230 В</p>
+          <span class="bcard-price">346 969 ₽</span>
+        </div>
+      </a>
+      <a class="bcard" href="p/28/2880a07a7c.html">
+        <div class="bcard-ph"><img src="images/v2/3ec15a1990983358.jpg" alt="Дизель генератор ТСС АД-12С-230-1РКМ5 в кожухе" loading="lazy"></div>
+        <div class="bcard-b">
+          <span class="bcard-logo"><img src="images/brands/tss.jpg" alt="ТСС" loading="lazy"></span>
+          <h3>Дизель генератор ТСС АД-12С-230-1РКМ5 в кожухе</h3>
+          <p>12 кВт · 230 В</p>
+          <span class="bcard-price">542 734 ₽</span>
+        </div>
+      </a>
+      <a class="bcard" href="p/58/586e626393.html">
+        <div class="bcard-ph"><img src="images/v2/9009dfc6c2f679f9.jpg" alt="Дизельный генератор Hyundai DHY 12000SE в кожухе с АВР" loading="lazy"></div>
+        <div class="bcard-b">
+          <span class="bcard-logo"><img src="images/brands/hyundai.jpg" alt="Hyundai" loading="lazy"></span>
+          <h3>Дизельный генератор Hyundai DHY 12000SE в кожухе с АВР</h3>
+          <p>11 кВт · 230 В</p>
+          <span class="bcard-price">450 061 ₽</span>
+        </div>
+      </a>
+      <a class="bcard" href="p/d2/d2c3fc2eef.html">
+        <div class="bcard-ph"><img src="images/v2/5e0c5c69a6b4fad3.jpg" alt="Газовый генератор Mitsui Power Eco GM 19000-3 в кожухе" loading="lazy"></div>
+        <div class="bcard-b">
+          <span class="bcard-logo"><img src="images/brands/mitsui-power-eco.jpg" alt="Mitsui Power Eco" loading="lazy"></span>
+          <h3>Газовый генератор Mitsui Power Eco GM 19000-3 в кожухе</h3>
+          <p>14 кВт · 400 В</p>
+          <span class="bcard-price">586 850 ₽</span>
+        </div>
+      </a>
+      <a class="bcard" href="p/fe/fe6d5f1fa4.html">
+        <div class="bcard-ph"><img src="images/v2/74fcd7a2f10e257a.jpg" alt="Бензиновый генератор A-iPower A13000TEAX" loading="lazy"></div>
+        <div class="bcard-b">
+          <span class="bcard-logo"><img src="images/brands/a-ipower.jpg" alt="iPower" loading="lazy"></span>
+          <h3>Бензиновый генератор A-iPower A13000TEAX</h3>
+          <p>12 кВт · 230 В / 400 В</p>
+          <span class="bcard-price">266 391 ₽</span>
+        </div>
+      </a>
+      <a class="bcard" href="p/25/25f803856f.html">
+        <div class="bcard-ph"><img src="images/v2/fecfb5f2171dd7b6.jpg" alt="Стабилизатор напряжения Энерготех STANDARD 12000" loading="lazy"></div>
+        <div class="bcard-b">
+          <span class="bcard-logo"><img src="images/brands/energoteh.jpg" alt="Энерготех" loading="lazy"></span>
+          <h3>Стабилизатор напряжения Энерготех STANDARD 12000</h3>
+          <p>12 кВт</p>
+          <span class="bcard-price">76 727 ₽</span>
+        </div>
+      </a>
+    </div>
+
+    <div class="recs">
+      <div class="recs-grid">
+        <a class="rec-main" href="p/72/72f45f1511.html">
+          <span class="rlabel">Основное решение</span>
+          <img src="images/v2/b66510fbbb70c8f0.jpg" alt="Дизельный генератор Амперос АД 40-Т400 B" loading="lazy">
+          <h3>Дизельный генератор Амперос АД 40-Т400 B</h3>
+          <p>40 кВт · 400 В</p>
+          <b>466 745 ₽</b>
+        </a>
+        <div class="rec-side">
+          <div class="recs-cap">Рекомендуем к нему <span>— блок «Похожие позиции» из карточки товара: та же мощность, приоритетные марки</span></div>
+          <div class="rec-list">
+          <a class="rec" href="p/6d/6d60131da7.html">
+            <img src="images/v2/64050ea47f531927.jpg" alt="Дизельный генератор Азимут ЭД-40С-Т400-1РКМ6 в кожухе на шасси" loading="lazy">
+            <div><h4>Дизельный генератор Азимут ЭД-40С-Т400-1РКМ6 в кожухе на шасси</h4><p>40 кВт · 400 В</p><b>1 160 914 ₽</b></div>
+          </a>
+          <a class="rec" href="p/ae/ae45bef866.html">
+            <img src="images/v2/f270e2a3b458d8d2.jpg" alt="Дизельный генератор Амперос АД 40-Т400 P (Проф) в шумозащитном кожухе с АВР" loading="lazy">
+            <div><h4>Дизельный генератор Амперос АД 40-Т400 P (Проф) в шумозащитном кожухе с АВР</h4><p>40 кВт · 400 В</p><b>865 806 ₽</b></div>
+          </a>
+          <a class="rec" href="p/db/db14d194d0.html">
+            <img src="images/v2/f07a546fc34530ad.jpg" alt="Дизельный генератор ТСС АД-40С-Т400-1РКМ11 в кожухе" loading="lazy">
+            <div><h4>Дизельный генератор ТСС АД-40С-Т400-1РКМ11 в кожухе</h4><p>40 кВт · 400 В</p><b>Цена по запросу</b></div>
+          </a>
+          <a class="rec" href="p/55/55df261aa2.html">
+            <img src="images/v2/9dd00465296d4026.jpg" alt="Дизельный генератор ТСС АД-40С-Т400-1РМ11-060883" loading="lazy">
+            <div><h4>Дизельный генератор ТСС АД-40С-Т400-1РМ11-060883</h4><p>40 кВт · 400 В</p><b>571 369 ₽</b></div>
+          </a>
+          </div>
+        </div>
       </div>
     </div>
   </div>
@@ -537,7 +706,7 @@
       </div>
       <div>
         <h5>Разделы</h5>
-        <a href="#directions">Направления</a>
+        <a href="#what">Что продаём</a>
         <a href="catalog.html">Каталог</a>
         <a href="#advantages">Преимущества</a>
         <a href="#contact" data-modal>Заявка</a>
