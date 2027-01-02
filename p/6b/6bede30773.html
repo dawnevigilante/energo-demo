@@ -562,34 +562,59 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
   .mdl .fine{font-size:13px}
 }
 
-/* фильтры каталога (v8): топливо, охлаждение, исполнение, АВР, запуск */
-.filts{border:1px solid #e5e2d6;background:var(--off);padding:14px 16px;margin:0 0 22px}
-.filts .frow{display:flex;align-items:flex-start;gap:10px;margin:7px 0}
-.filts .flab{flex:0 0 110px;font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--grey);padding-top:9px}
-.filts .fchips{display:flex;flex-wrap:wrap;gap:6px}
-.filts .fch{border:1px solid #cfc9b5;background:#fff;padding:5px 10px;font-size:13.5px;font-weight:600;font-family:inherit;color:var(--black);cursor:pointer;line-height:1.3}
-.filts .fch span{color:var(--grey);font-weight:600;font-size:12px;margin-left:2px}
-.filts .fch:hover{border-color:var(--black)}
-.filts .fch.on{background:var(--yellow);border-color:var(--yellow)}
-.filts .fch.z{opacity:.4}
-.filts .fch.z:not(.on){cursor:default}
-.filts .fch.on span{color:#3a3000}
-.filts .fstat{justify-content:space-between;align-items:center;margin-top:2px}
-.filts .fcount{font-size:13px;color:var(--grey)}
-.filts .fcount b{color:var(--black)}
-.filts .freset{border:0;background:none;text-decoration:underline;font-size:13px;font-family:inherit;color:var(--grey);cursor:pointer;padding:6px 0}
+/* фильтры каталога (v10): боковая панель-чеклист */
+.cat-layout{display:flex;align-items:flex-start;gap:24px}
+.cat-main{flex:1;min-width:0}
+.cat-main .catalog{grid-template-columns:repeat(3,minmax(0,1fr))}
+.filts{flex:0 0 264px;position:sticky;top:14px;background:#fff;border:1px solid #e5e2d6;margin:0 0 22px;max-height:calc(100vh - 28px);overflow:auto}
+.filts .fhead{display:flex;align-items:center;flex-wrap:wrap;gap:10px;padding:14px 16px;border-bottom:1px solid #e5e2d6}
+.filts .fttl{font-size:15px;font-weight:800;letter-spacing:.02em;margin-right:auto}
+.filts .freset{border:0;background:none;font:inherit;font-size:13px;color:var(--grey);cursor:pointer;text-decoration:underline;padding:0}
 .filts .freset:hover{color:var(--black)}
+.filts .fmob{display:none}
+.filts .fsort{padding:12px 16px;border-bottom:1px solid #efecdf}
+.filts .fsort label{display:block;margin-bottom:6px;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--grey)}
+.filts .fsort select{width:100%;box-sizing:border-box;border:1px solid #d9d4c2;background:#fff;border-radius:4px;padding:8px 8px;font:inherit;font-size:13px;font-weight:700;cursor:pointer}
+.filts .fsort select:focus{outline:2px solid var(--yellow);outline-offset:1px}
+.filts .fgrp{border-bottom:1px solid #efecdf}
+.filts .fgrp:last-of-type{border-bottom:0}
+.filts .fgrp-h{display:flex;align-items:center;justify-content:space-between;width:100%;border:0;background:none;padding:12px 16px 8px;font:inherit;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--black);cursor:pointer;text-align:left}
+.filts .fchev{flex:none;width:8px;height:8px;border-right:2px solid var(--grey);border-bottom:2px solid var(--grey);transform:rotate(45deg);margin-right:3px;transition:transform .15s}
+.filts .fgrp.closed .fchev{transform:rotate(-45deg)}
+.filts .fgrp.closed .fopts,.filts .fgrp.closed .fmore-opt{display:none}
+.filts .fopts{display:flex;flex-direction:column;padding:0 8px 10px}
+.filts .fch{display:flex;align-items:center;gap:9px;width:100%;border:0;background:none;padding:6px 8px;border-radius:4px;font:inherit;font-size:13.5px;line-height:1.25;color:var(--black);cursor:pointer;text-align:left}
+.filts .fch:hover{background:#f4f1e4}
+.filts .fbox{flex:none;width:15px;height:15px;border:1.5px solid #b8b29f;border-radius:3px;background:#fff;position:relative;transition:border-color .12s,background .12s;box-sizing:border-box}
+.filts .fch-t{flex:1;min-width:0}
+.filts .fnum{flex:none;font-style:normal;font-size:12px;font-weight:600;color:var(--grey)}
+.filts .fch.on{background:var(--yellow);font-weight:700}
+.filts .fch.on .fbox{background:var(--black);border-color:var(--black)}
+.filts .fch.on .fbox::after{content:"";position:absolute;left:4px;top:1px;width:4px;height:7px;border-right:2px solid var(--yellow);border-bottom:2px solid var(--yellow);transform:rotate(40deg)}
+.filts .fch.on .fnum{color:#3a3000}
+.filts .fch.z{opacity:.35}
+.filts .fch.z:not(.on){cursor:default}
+.filts .fgrp.fold:not(.open) .fopts .fch:nth-child(n+9){display:none}
+.filts .fmore-opt{border:0;background:none;font:inherit;font-size:13px;font-weight:700;color:var(--black);text-decoration:underline;cursor:pointer;padding:0 16px 12px;text-align:left}
+.filts .fstat{min-height:0}
+.filts .fcount{display:block;padding:0 16px;font-size:12.5px;color:var(--grey);line-height:1.35}
+.filts .fcount:not(:empty){padding:12px 16px;border-top:1px solid #efecdf}
+.filts .fcount b{color:var(--black)}
 .fmore{margin:22px 0 0}
 .fempty{margin:26px 0;color:var(--grey);font-size:15px}
 .fmore-btn{display:inline-block;border:2px solid var(--black);background:#fff;color:var(--black);padding:11px 26px;font-weight:800;font-size:15px;font-family:inherit;cursor:pointer}
 .fmore-btn:hover{background:var(--yellow);border-color:var(--yellow)}
-.fempty{padding:26px 0;color:var(--grey);font-size:15px}
-@media(max-width:760px){
-  .filts{padding:12px}
-  .filts .frow{flex-direction:column;gap:6px;margin:10px 0}
-  .filts .flab{flex:none;padding-top:0}
-  .filts .fstat{flex-direction:row}
+@media(max-width:1280px){.cat-main .catalog{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:980px){
+  .cat-layout{flex-direction:column;gap:14px}
+  .filts{position:static;flex:none;width:100%;max-height:none;overflow:visible}
+  .filts .fttl{display:none}
+  .filts .fmob{display:inline-block;border:1px solid var(--black);background:#fff;padding:7px 14px;font:inherit;font-size:13px;font-weight:700;cursor:pointer;margin-right:auto}
+  .filts .fbody{display:none}
+  .filts.open .fbody{display:block}
+  .cat-main .catalog{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
+@media(max-width:760px){.cat-main .catalog{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 /* --- живой поиск: выпадающая выборка под строкой --- */
 form.sg-wrap{position:relative}
@@ -690,7 +715,7 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
           <a class="btn" href="index.html#contact">Заказать</a>
           <a class="btn sec" href="cat-dizel.html">Весь раздел «Дизельные электростанции»</a>
         </div>
-        <p class="pdp-note">Цена и характеристики указаны по каталогу поставщика на 01.01.2027. Подберём аналог под задачу.<br>Нужна консультация и подбор? <a href="index.html#contact">Оставьте заявку</a> — с вами свяжутся наши инженеры.</p>
+        <p class="pdp-note">Цена и характеристики указаны по каталогу поставщика на 02.01.2027. Подберём аналог под задачу.<br>Нужна консультация и подбор? <a href="index.html#contact">Оставьте заявку</a> — с вами свяжутся наши инженеры.</p>
       </div>
     </div>
     <h3 class="cat-title" style="margin-top:34px">Характеристики</h3>
@@ -699,18 +724,18 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
     <div class="pdp-desc"><p>Дизельный генератор General Power GP1000DN собран на базе профессионального четырехтактного двигателя внутреннего сгорания Doosan (Южная Корея) и синхронного бесщеточного альтернатора General Power (Россия) / Stamford (Великобритания). В конструкцию ДВС встроена улучшенная система подачи топлива, что улучшает экономичность двигателя. Система возбуждения в альтернаторе устойчива к кратковременным перегрузкам. При режиме работы 75% от номинальной мощности ДГУ проработает до 11 часов.</p><p>Электростанция General Power GP1000DN установлена на прочую раму, в которую интегрирован топливный бак на 1463 литров. За управление электрооборудованием отвечает панель управления. Контроллер ПУ считывает данные и отображает на экране в режиме реального времени. Для генераторной установки можно настроить два варианта запуска: ручной или автоматический – для этого нужен блок АВР. Автоматика подключается в сеть потребителя между источником основного питания, резервным генератором и потребителем.</p><p>В открытом исполнении генератор может работать только в помещении. Чтобы электрооборудование работало корректно, проводят системы вентиляции, пожарной безопасности отведение выхлопных газов, в некоторых случаях аварийное освещение. Генератор не может размещаться вплотную к стене — со всех сторон к электростанции должен быть прямой доступ.</p><p>Беспрепятственный доступ к элементам для осмотра и ремонта</p><p>Удобство визуального мониторинга состояния</p><p>Наиболее экономичный вариант</p><p>Простота встраивания в существующие системы</p><p>Эффективное снижение уровня шума</p><p>Полная защита от атмосферных осадков, пыли и несанкционированного проникновения</p><p>Отсутствие затрат на возведение отдельного здания</p><p>Минимальное время подготовки к работе после монтажа</p><p>Абсолютная защита от любых погодных факторов</p><p>Возможность круглогодичного обслуживания в комфортных условиях</p><p>Дополнительное пространство для установки вспомогательного оборудования</p><p>Готовность к немедленной эксплуатации после доставки на объект</p></div>
     <div class="pdp-desc">Дизельные электростанции: ДГУ General Power GP1000DN. Мощность — 730 кВт. Напряжение — 400В. Двигатель — Hyundai/Doosan (Южная Корея). Топливо — дизель. Тип запуска — электростарт, АВР; Исполнение — открытое, контейнер, кожух; Вид — на раме, на шасси. Позиция подходит для резервного и автономного электроснабжения дома, офиса, магазина, стройплощадки или производства.</div>
     <div class="rel"><h3 class="cat-title">Похожие позиции</h3><div class="catalog">      <div class="item">
-        <div class="thumb"><a href="p/5e/5e43431ca3.html"><img src="images/v2/fe6f1ef9934af787.jpg" alt="Дизельный генератор Hertz HG 1000 PM в контейнере" loading="lazy"></a></div>
-        <h4><a href="p/5e/5e43431ca3.html">Дизельный генератор Hertz HG 1000 PM в контейнере</a></h4>
-        <div class="meta">730 кВт · 400В · Perkins (Великобритания) · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер, кожух; Вид: на раме, на шасси</div>
+        <div class="thumb"><a href="p/5b/5bf9bf8c26.html"><img src="images/v2/4c71b7b496a301fe.jpg" alt="Дизельный генератор Hertz HG 1000 PM в контейнере с АВР" loading="lazy"></a></div>
+        <h4><a href="p/5b/5bf9bf8c26.html">Дизельный генератор Hertz HG 1000 PM в контейнере с АВР</a></h4>
+        <div class="meta">730 кВт · 400В · Perkins (Великобритания) · Тип запуска: АВР</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/5e/5e43431ca3.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/5b/5bf9bf8c26.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/40/4011792ff9.html"><img src="images/v2/80f901639933a9ca.jpg" alt="Дизельный генератор ТСС АД-730С-Т400-1РКМ17 в кожухе" loading="lazy"></a></div>
-        <h4><a href="p/40/4011792ff9.html">Дизельный генератор ТСС АД-730С-Т400-1РКМ17 в кожухе</a></h4>
+        <div class="thumb"><a href="p/bd/bd6a81e3ee.html"><img src="images/v2/7a7f03b5ec80f504.jpg" alt="Дизельный генератор ТСС АД-730С-Т400-1РМ17 (TSS-SA WT)" loading="lazy"></a></div>
+        <h4><a href="p/bd/bd6a81e3ee.html">Дизельный генератор ТСС АД-730С-Т400-1РМ17 (TSS-SA WT)</a></h4>
         <div class="meta">730 кВт · 400В · Hyundai/Doosan (Южная Корея)</div>
         <div class="price">Цена по запросу</div>
-        <div class="acts-row"><a class="order" href="p/40/4011792ff9.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/bd/bd6a81e3ee.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/19/192fb4762e.html"><img src="images/v2/d46e9523286fb59a.jpg" alt="Дизельный генератор MPMC MP915D в контейнере с АВР" loading="lazy"></a></div>
@@ -720,11 +745,11 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
         <div class="acts-row"><a class="order" href="p/19/192fb4762e.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/dd/dd3845e192.html"><img src="images/v2/18ecc12340c255d9.jpg" alt="Дизельный электрогенератор ТСС АД-720С-Т400-1РМ11 49344" loading="lazy"></a></div>
-        <h4><a href="p/dd/dd3845e192.html">Дизельный электрогенератор ТСС АД-720С-Т400-1РМ11 49344</a></h4>
-        <div class="meta">720 кВт · 400В · TSS Diesel (Россия) · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер; Вид: на раме</div>
+        <div class="thumb"><a href="p/c2/c21e8eb345.html"><img src="images/v2/cec8b2f65787642c.jpg" alt="Дизель генератор ТСС АД-720С-Т400-1РМ11" loading="lazy"></a></div>
+        <h4><a href="p/c2/c21e8eb345.html">Дизель генератор ТСС АД-720С-Т400-1РМ11</a></h4>
+        <div class="meta">720 кВт · 400В · TSS Diesel (Россия) · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер; Вид: на раме, на шасси</div>
         <div class="price">5 301 479 ₽</div>
-        <div class="acts-row"><a class="order" href="p/dd/dd3845e192.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="acts-row"><a class="order" href="p/c2/c21e8eb345.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
 </div></div>
     <p class="pdp-note">Артикул: 6bede30773. <a href="index.html#contact">Оставить заявку на расчёт</a></p>

@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
 <title>Газовый генератор CTG 800MG в кожухе — Газовые генераторы — Энергорешение</title>
-<meta name="description" content="Газовые генераторы: Газовый генератор CTG 800MG в кожухе. Напряжение — 400В. Двигатель — MWM (Германия). Топливо — газ. Позиция подходит для объектов с постоянн">
+<meta name="description" content="Газовые генераторы: Газовый генератор CTG 800MG в кожухе. Мощность — 800 кВт. Напряжение — 400В. Двигатель — MWM (Германия). Топливо — газ. Позиция подходит для">
 <style>
   :root{
     color-scheme:light dark;
@@ -562,34 +562,59 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
   .mdl .fine{font-size:13px}
 }
 
-/* фильтры каталога (v8): топливо, охлаждение, исполнение, АВР, запуск */
-.filts{border:1px solid #e5e2d6;background:var(--off);padding:14px 16px;margin:0 0 22px}
-.filts .frow{display:flex;align-items:flex-start;gap:10px;margin:7px 0}
-.filts .flab{flex:0 0 110px;font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--grey);padding-top:9px}
-.filts .fchips{display:flex;flex-wrap:wrap;gap:6px}
-.filts .fch{border:1px solid #cfc9b5;background:#fff;padding:5px 10px;font-size:13.5px;font-weight:600;font-family:inherit;color:var(--black);cursor:pointer;line-height:1.3}
-.filts .fch span{color:var(--grey);font-weight:600;font-size:12px;margin-left:2px}
-.filts .fch:hover{border-color:var(--black)}
-.filts .fch.on{background:var(--yellow);border-color:var(--yellow)}
-.filts .fch.z{opacity:.4}
-.filts .fch.z:not(.on){cursor:default}
-.filts .fch.on span{color:#3a3000}
-.filts .fstat{justify-content:space-between;align-items:center;margin-top:2px}
-.filts .fcount{font-size:13px;color:var(--grey)}
-.filts .fcount b{color:var(--black)}
-.filts .freset{border:0;background:none;text-decoration:underline;font-size:13px;font-family:inherit;color:var(--grey);cursor:pointer;padding:6px 0}
+/* фильтры каталога (v10): боковая панель-чеклист */
+.cat-layout{display:flex;align-items:flex-start;gap:24px}
+.cat-main{flex:1;min-width:0}
+.cat-main .catalog{grid-template-columns:repeat(3,minmax(0,1fr))}
+.filts{flex:0 0 264px;position:sticky;top:14px;background:#fff;border:1px solid #e5e2d6;margin:0 0 22px;max-height:calc(100vh - 28px);overflow:auto}
+.filts .fhead{display:flex;align-items:center;flex-wrap:wrap;gap:10px;padding:14px 16px;border-bottom:1px solid #e5e2d6}
+.filts .fttl{font-size:15px;font-weight:800;letter-spacing:.02em;margin-right:auto}
+.filts .freset{border:0;background:none;font:inherit;font-size:13px;color:var(--grey);cursor:pointer;text-decoration:underline;padding:0}
 .filts .freset:hover{color:var(--black)}
+.filts .fmob{display:none}
+.filts .fsort{padding:12px 16px;border-bottom:1px solid #efecdf}
+.filts .fsort label{display:block;margin-bottom:6px;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--grey)}
+.filts .fsort select{width:100%;box-sizing:border-box;border:1px solid #d9d4c2;background:#fff;border-radius:4px;padding:8px 8px;font:inherit;font-size:13px;font-weight:700;cursor:pointer}
+.filts .fsort select:focus{outline:2px solid var(--yellow);outline-offset:1px}
+.filts .fgrp{border-bottom:1px solid #efecdf}
+.filts .fgrp:last-of-type{border-bottom:0}
+.filts .fgrp-h{display:flex;align-items:center;justify-content:space-between;width:100%;border:0;background:none;padding:12px 16px 8px;font:inherit;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--black);cursor:pointer;text-align:left}
+.filts .fchev{flex:none;width:8px;height:8px;border-right:2px solid var(--grey);border-bottom:2px solid var(--grey);transform:rotate(45deg);margin-right:3px;transition:transform .15s}
+.filts .fgrp.closed .fchev{transform:rotate(-45deg)}
+.filts .fgrp.closed .fopts,.filts .fgrp.closed .fmore-opt{display:none}
+.filts .fopts{display:flex;flex-direction:column;padding:0 8px 10px}
+.filts .fch{display:flex;align-items:center;gap:9px;width:100%;border:0;background:none;padding:6px 8px;border-radius:4px;font:inherit;font-size:13.5px;line-height:1.25;color:var(--black);cursor:pointer;text-align:left}
+.filts .fch:hover{background:#f4f1e4}
+.filts .fbox{flex:none;width:15px;height:15px;border:1.5px solid #b8b29f;border-radius:3px;background:#fff;position:relative;transition:border-color .12s,background .12s;box-sizing:border-box}
+.filts .fch-t{flex:1;min-width:0}
+.filts .fnum{flex:none;font-style:normal;font-size:12px;font-weight:600;color:var(--grey)}
+.filts .fch.on{background:var(--yellow);font-weight:700}
+.filts .fch.on .fbox{background:var(--black);border-color:var(--black)}
+.filts .fch.on .fbox::after{content:"";position:absolute;left:4px;top:1px;width:4px;height:7px;border-right:2px solid var(--yellow);border-bottom:2px solid var(--yellow);transform:rotate(40deg)}
+.filts .fch.on .fnum{color:#3a3000}
+.filts .fch.z{opacity:.35}
+.filts .fch.z:not(.on){cursor:default}
+.filts .fgrp.fold:not(.open) .fopts .fch:nth-child(n+9){display:none}
+.filts .fmore-opt{border:0;background:none;font:inherit;font-size:13px;font-weight:700;color:var(--black);text-decoration:underline;cursor:pointer;padding:0 16px 12px;text-align:left}
+.filts .fstat{min-height:0}
+.filts .fcount{display:block;padding:0 16px;font-size:12.5px;color:var(--grey);line-height:1.35}
+.filts .fcount:not(:empty){padding:12px 16px;border-top:1px solid #efecdf}
+.filts .fcount b{color:var(--black)}
 .fmore{margin:22px 0 0}
 .fempty{margin:26px 0;color:var(--grey);font-size:15px}
 .fmore-btn{display:inline-block;border:2px solid var(--black);background:#fff;color:var(--black);padding:11px 26px;font-weight:800;font-size:15px;font-family:inherit;cursor:pointer}
 .fmore-btn:hover{background:var(--yellow);border-color:var(--yellow)}
-.fempty{padding:26px 0;color:var(--grey);font-size:15px}
-@media(max-width:760px){
-  .filts{padding:12px}
-  .filts .frow{flex-direction:column;gap:6px;margin:10px 0}
-  .filts .flab{flex:none;padding-top:0}
-  .filts .fstat{flex-direction:row}
+@media(max-width:1280px){.cat-main .catalog{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:980px){
+  .cat-layout{flex-direction:column;gap:14px}
+  .filts{position:static;flex:none;width:100%;max-height:none;overflow:visible}
+  .filts .fttl{display:none}
+  .filts .fmob{display:inline-block;border:1px solid var(--black);background:#fff;padding:7px 14px;font:inherit;font-size:13px;font-weight:700;cursor:pointer;margin-right:auto}
+  .filts .fbody{display:none}
+  .filts.open .fbody{display:block}
+  .cat-main .catalog{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
+@media(max-width:760px){.cat-main .catalog{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 /* --- живой поиск: выпадающая выборка под строкой --- */
 form.sg-wrap{position:relative}
@@ -676,7 +701,7 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
   <div class="wrap">
     <div class="crumbs"><a href="index.html">Главная</a> / <a href="catalog.html">Каталог</a> / <a href="cat-gaz.html">Газовые генераторы</a> / Газовый генератор CTG 800MG в кожухе</div>
     <h1>Газовый генератор CTG 800MG в кожухе</h1>
-    <p>400В · MWM (Германия)</p>
+    <p>800 кВт · 400В · MWM (Германия)</p>
   </div>
 </section>
 <section class="alt">
@@ -685,46 +710,46 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
       <div class="big"><img src="images/v2/ce0187b9347596d6.jpg" alt="Газовый генератор CTG 800MG в кожухе" loading="lazy"></div>
       <div>
         <div class="price">Цена по запросу</div>
-        <div class="meta">400В · MWM (Германия)</div>
+        <div class="meta">800 кВт · 400В · MWM (Германия)</div>
         <div class="acts">
           <a class="btn" href="index.html#contact">Заказать</a>
           <a class="btn sec" href="cat-gaz.html">Весь раздел «Газовые генераторы»</a>
         </div>
-        <p class="pdp-note">Цена и характеристики указаны по каталогу поставщика на 01.01.2027. Подберём аналог под задачу.<br>Нужна консультация и подбор? <a href="index.html#contact">Оставьте заявку</a> — с вами свяжутся наши инженеры.</p>
+        <p class="pdp-note">Цена и характеристики указаны по каталогу поставщика на 02.01.2027. Подберём аналог под задачу.<br>Нужна консультация и подбор? <a href="index.html#contact">Оставьте заявку</a> — с вами свяжутся наши инженеры.</p>
       </div>
     </div>
     <h3 class="cat-title" style="margin-top:34px">Характеристики</h3>
     <table class="specs"><tbody><tr><th>Напряжение (Характеристики)</th><td>400 В</td></tr><tr><th>Двигатель</th><td>MWM (Германия)</td></tr><tr><th>Расход топлива</th><td>142 м 3 /час</td></tr><tr><th>Модель (Основное)</th><td>800MG</td></tr><tr><th>Основная мощность</th><td>800 кВт / 1000 кВА</td></tr><tr><th>Резервная мощность</th><td>880 кВт / 1100 кВА</td></tr><tr><th>Номинальная мощность (метан)</th><td>800 кВт / 1000 кВА</td></tr><tr><th>Максимальная мощность (метан)</th><td>880 кВт / 1100 кВА</td></tr><tr><th>Напряжение (Основное)</th><td>400 В</td></tr><tr><th>Номинальный ток</th><td>1440 А</td></tr><tr><th>Коэффициент мощности</th><td>0.8 (cos φ)</td></tr><tr><th>Количество фаз</th><td>3</td></tr><tr><th>Частота</th><td>50 Гц</td></tr><tr><th>Запуск</th><td>электростарт</td></tr><tr><th>Вид топлива</th><td>газ</td></tr><tr><th>Расход, м3/ч</th><td>142 м3/ч</td></tr><tr><th>Исполнение</th><td>в шумозащитном кожухе</td></tr><tr><th>Панель управления</th><td>ComAp InteliGas</td></tr><tr><th>Производитель</th><td>CTG</td></tr><tr><th>Марка (Двигатель)</th><td>MWM</td></tr><tr><th>Модель (Двигатель)</th><td>TCG3016 V16</td></tr><tr><th>Тип</th><td>газовый, 4-х тактный</td></tr><tr><th>Количество цилиндров</th><td>16</td></tr><tr><th>Рабочий объём</th><td>35 л</td></tr><tr><th>Охлаждение</th><td>жидкостное</td></tr><tr><th>Частота вращения</th><td>1500 об/мин</td></tr><tr><th>Регулятор оборотов</th><td>электронный</td></tr><tr><th>Объем масла в двигателе</th><td>120 л</td></tr><tr><th>Рекомендуемый тип масла</th><td>SAE 15W40/10W30</td></tr><tr><th>Объем охлаждающей жидкости</th><td>56 л</td></tr><tr><th>Марка (Генератор)</th><td>Leroy Somer</td></tr><tr><th>Модель (Генератор)</th><td>LSA50.2 M6</td></tr><tr><th>Тип генератора</th><td>синхронный, бесщеточный</td></tr><tr><th>Класс защиты</th><td>IP23</td></tr><tr><th>Класс изоляции</th><td>H</td></tr><tr><th>Стабильность напряжения</th><td>± 1,5 — 2,5 %</td></tr><tr><th>Гарантия</th><td>12 месяцев</td></tr></tbody></table>
     <h3 class="cat-title" style="margin-top:30px">Описание</h3>
     <div class="pdp-desc"><p>CTG 800MG — это электростанция промышленного класса. Ее используют как основной или резервный источник питания для объектов инфраструктуры.</p><p>Газовый генератор CTG 800MG мощностью 800 кВт собран на двигателе MWM (Германия). ДВС спроектирован и собран в Германии. В нем установлена система жидкостного охлаждения и электрический регулятор оборотов. Работает по технологии обогащённой топливной смеси (rich burn, RBG). Моторы RBG дешевле, чем те, которые работают на смеси lean burn. В конструкции цилиндров двигателя предотвращены детонационные процессы. MWM (Германия) может работать на топливе низкого качества.</p><p>Переменный ток генерирует альтернатор Leroy Somer. Это синхронный, бесщеточный ГПТ. Стабильность напряжения на выходе равна 1 %.</p><p>Газовая электростанция CTG 800MG установлена на стальную раму. Для управления ГУ в нее вмонтирован пульт с панелью ComAp InteliGas . На экране ПУ в реальном времени отображаются мощность, напряжение, обороты двигателя и количество отработанных моточасов. В ComAp InteliGas можно выбрать язык интерфейса, просмотреть журнал событий и настроить синхронную работу нескольких газогенераторов.</p><p>Комплектация генераторной установки CTG 800MG:</p><p>индустриальный глушитель;</p><p>моторизированный автомат защиты;</p><p>система утилизации тепла;</p><p>аварийный радиатор;</p><p>АКБ;</p><p>зарядное устройство АКБ;</p><p>подогреватель ОЖ 220В;</p><p>расходный маслобак с автоматической подачей в картер;</p><p>газовая линейка;</p><p>газовый редуктор.</p><p>Шумозащитный кожух уменьшает уровень шума при работе ГУ, защищает от осадков и от несанкционированного доступа. С лицевой и задней стороны кожуха установлены дверцы. Они открываются на 180°. Это упрощает проведение технического обслуживания. У пульта управления отдельная дверца с окном. Двери закрываются на ключ.</p><p>Менеджеры нашей компании организуют доставку на объект, монтаж, ПНР и инструктаж. Дополнительно подключим блок АВР и установим на шасси.</p><p>Беспрепятственный доступ к элементам для осмотра и ремонта</p><p>Удобство визуального мониторинга состояния</p><p>Наиболее экономичный вариант</p><p>Простота встраивания в существующие системы</p><p>Эффективное снижение уровня шума</p><p>Полная защита от атмосферных осадков, пыли и несанкционированного проникновения</p><p>Отсутствие затрат на возведение отдельного здания</p><p>Минимальное время подготовки к работе после монтажа</p><p>Абсолютная защита от любых погодных факторов</p><p>Возможность круглогодичного обслуживания в комфортных условиях</p><p>Дополнительное пространство для установки вспомогательного оборудования</p><p>Готовность к немедленной эксплуатации после доставки на объект</p></div>
-    <div class="pdp-desc">Газовые генераторы: Газовый генератор CTG 800MG в кожухе. Напряжение — 400В. Двигатель — MWM (Германия). Топливо — газ. Позиция подходит для объектов с постоянной нагрузкой и экономичным расходом топлива.</div>
+    <div class="pdp-desc">Газовые генераторы: Газовый генератор CTG 800MG в кожухе. Мощность — 800 кВт. Напряжение — 400В. Двигатель — MWM (Германия). Топливо — газ. Позиция подходит для объектов с постоянной нагрузкой и экономичным расходом топлива.</div>
     <div class="rel"><h3 class="cat-title">Похожие позиции</h3><div class="catalog">      <div class="item">
-        <div class="thumb"><a href="p/6b/6b6c3c045b.html"><img src="images/v2/d46e9523286fb59a.jpg" alt="Газовый генератор CTG 625CG в контейнере с АВР" loading="lazy"></a></div>
-        <h4><a href="p/6b/6b6c3c045b.html">Газовый генератор CTG 625CG в контейнере с АВР</a></h4>
-        <div class="meta">400В · Cummins (Великобритания) · Тип запуска: АВР</div>
-        <div class="price">27 863 662 ₽</div>
-        <div class="acts-row"><a class="order" href="p/6b/6b6c3c045b.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/a7/a7077b3aa4.html"><img src="images/v2/a6cc4a590ad758fa.jpg" alt="Газовый генератор CTG 1000CG" loading="lazy"></a></div>
+        <h4><a href="p/a7/a7077b3aa4.html">Газовый генератор CTG 1000CG</a></h4>
+        <div class="meta">800 кВт · 400В · Cummins · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер; Вид: на раме</div>
+        <div class="price">31 605 219 ₽</div>
+        <div class="acts-row"><a class="order" href="p/a7/a7077b3aa4.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
         <div class="thumb"><a href="p/15/152ae9a8cd.html"><img src="images/v2/f315fa5583cffebe.jpg" alt="Газовый генератор CTG 800MG в контейнере с АВР" loading="lazy"></a></div>
         <h4><a href="p/15/152ae9a8cd.html">Газовый генератор CTG 800MG в контейнере с АВР</a></h4>
-        <div class="meta">400В · MWM (Германия) · Тип запуска: АВР</div>
+        <div class="meta">800 кВт · 400В · MWM (Германия) · Тип запуска: АВР</div>
         <div class="price">37 349 592 ₽</div>
         <div class="acts-row"><a class="order" href="p/15/152ae9a8cd.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/cb/cb1af2eab4.html"><img src="images/v2/48dfe630176aae54.jpg" alt="Газовый генератор CTG 625CG в кожухе с АВР" loading="lazy"></a></div>
-        <h4><a href="p/cb/cb1af2eab4.html">Газовый генератор CTG 625CG в кожухе с АВР</a></h4>
-        <div class="meta">400В · Cummins (Великобритания) · Тип запуска: АВР</div>
-        <div class="price">28 973 262 ₽</div>
-        <div class="acts-row"><a class="order" href="p/cb/cb1af2eab4.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/54/5419c44c79.html"><img src="images/v2/e7f5c0445c9d0dc5.jpg" alt="Газовый генератор CTG 1000MG в контейнере" loading="lazy"></a></div>
+        <h4><a href="p/54/5419c44c79.html">Газовый генератор CTG 1000MG в контейнере</a></h4>
+        <div class="meta">720 кВт · 400В · MWM · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер, кожух; Вид: на раме</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/54/5419c44c79.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/3f/3f0d1dfefa.html"><img src="images/v2/f315fa5583cffebe.jpg" alt="Газовый генератор CTG 600MG в контейнере с АВР" loading="lazy"></a></div>
-        <h4><a href="p/3f/3f0d1dfefa.html">Газовый генератор CTG 600MG в контейнере с АВР</a></h4>
-        <div class="meta">400В · MWM (Германия) · Тип запуска: АВР</div>
-        <div class="price">30 730 120 ₽</div>
-        <div class="acts-row"><a class="order" href="p/3f/3f0d1dfefa.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/0a/0a9a501a90.html"><img src="images/v2/1d9a68edd159fa1e.jpg" alt="Газовый генератор Weichai WPG1100B7NG" loading="lazy"></a></div>
+        <h4><a href="p/0a/0a9a501a90.html">Газовый генератор Weichai WPG1100B7NG</a></h4>
+        <div class="meta">640 кВт · 400В · Weichai · Тип запуска: электростарт, АВР; Исполнение: открытое; Вид: на раме</div>
+        <div class="price">46 199 160 ₽</div>
+        <div class="acts-row"><a class="order" href="p/0a/0a9a501a90.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
 </div></div>
     <p class="pdp-note">Артикул: e8dbf8f771. <a href="index.html#contact">Оставить заявку на расчёт</a></p>

@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
 <title>Газовый генератор REG G220-3-RE-LF в контейнере с АВР — Газовые генераторы — Энергорешение</title>
-<meta name="description" content="Газовые генераторы: Газовый генератор REG G220-3-RE-LF в контейнере с АВР. Напряжение — 400В. Двигатель — Cummins (Великобритания). Топливо — газ. Тип запуска —">
+<meta name="description" content="Газовые генераторы: Газовый генератор REG G220-3-RE-LF в контейнере с АВР. Мощность — 150 кВт. Напряжение — 400В. Двигатель — Cummins (Великобритания). Топливо ">
 <style>
   :root{
     color-scheme:light dark;
@@ -562,34 +562,59 @@ h1,h2,h3,h4,.lead,.sub{text-wrap:balance}
   .mdl .fine{font-size:13px}
 }
 
-/* фильтры каталога (v8): топливо, охлаждение, исполнение, АВР, запуск */
-.filts{border:1px solid #e5e2d6;background:var(--off);padding:14px 16px;margin:0 0 22px}
-.filts .frow{display:flex;align-items:flex-start;gap:10px;margin:7px 0}
-.filts .flab{flex:0 0 110px;font-size:12px;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--grey);padding-top:9px}
-.filts .fchips{display:flex;flex-wrap:wrap;gap:6px}
-.filts .fch{border:1px solid #cfc9b5;background:#fff;padding:5px 10px;font-size:13.5px;font-weight:600;font-family:inherit;color:var(--black);cursor:pointer;line-height:1.3}
-.filts .fch span{color:var(--grey);font-weight:600;font-size:12px;margin-left:2px}
-.filts .fch:hover{border-color:var(--black)}
-.filts .fch.on{background:var(--yellow);border-color:var(--yellow)}
-.filts .fch.z{opacity:.4}
-.filts .fch.z:not(.on){cursor:default}
-.filts .fch.on span{color:#3a3000}
-.filts .fstat{justify-content:space-between;align-items:center;margin-top:2px}
-.filts .fcount{font-size:13px;color:var(--grey)}
-.filts .fcount b{color:var(--black)}
-.filts .freset{border:0;background:none;text-decoration:underline;font-size:13px;font-family:inherit;color:var(--grey);cursor:pointer;padding:6px 0}
+/* фильтры каталога (v10): боковая панель-чеклист */
+.cat-layout{display:flex;align-items:flex-start;gap:24px}
+.cat-main{flex:1;min-width:0}
+.cat-main .catalog{grid-template-columns:repeat(3,minmax(0,1fr))}
+.filts{flex:0 0 264px;position:sticky;top:14px;background:#fff;border:1px solid #e5e2d6;margin:0 0 22px;max-height:calc(100vh - 28px);overflow:auto}
+.filts .fhead{display:flex;align-items:center;flex-wrap:wrap;gap:10px;padding:14px 16px;border-bottom:1px solid #e5e2d6}
+.filts .fttl{font-size:15px;font-weight:800;letter-spacing:.02em;margin-right:auto}
+.filts .freset{border:0;background:none;font:inherit;font-size:13px;color:var(--grey);cursor:pointer;text-decoration:underline;padding:0}
 .filts .freset:hover{color:var(--black)}
+.filts .fmob{display:none}
+.filts .fsort{padding:12px 16px;border-bottom:1px solid #efecdf}
+.filts .fsort label{display:block;margin-bottom:6px;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--grey)}
+.filts .fsort select{width:100%;box-sizing:border-box;border:1px solid #d9d4c2;background:#fff;border-radius:4px;padding:8px 8px;font:inherit;font-size:13px;font-weight:700;cursor:pointer}
+.filts .fsort select:focus{outline:2px solid var(--yellow);outline-offset:1px}
+.filts .fgrp{border-bottom:1px solid #efecdf}
+.filts .fgrp:last-of-type{border-bottom:0}
+.filts .fgrp-h{display:flex;align-items:center;justify-content:space-between;width:100%;border:0;background:none;padding:12px 16px 8px;font:inherit;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--black);cursor:pointer;text-align:left}
+.filts .fchev{flex:none;width:8px;height:8px;border-right:2px solid var(--grey);border-bottom:2px solid var(--grey);transform:rotate(45deg);margin-right:3px;transition:transform .15s}
+.filts .fgrp.closed .fchev{transform:rotate(-45deg)}
+.filts .fgrp.closed .fopts,.filts .fgrp.closed .fmore-opt{display:none}
+.filts .fopts{display:flex;flex-direction:column;padding:0 8px 10px}
+.filts .fch{display:flex;align-items:center;gap:9px;width:100%;border:0;background:none;padding:6px 8px;border-radius:4px;font:inherit;font-size:13.5px;line-height:1.25;color:var(--black);cursor:pointer;text-align:left}
+.filts .fch:hover{background:#f4f1e4}
+.filts .fbox{flex:none;width:15px;height:15px;border:1.5px solid #b8b29f;border-radius:3px;background:#fff;position:relative;transition:border-color .12s,background .12s;box-sizing:border-box}
+.filts .fch-t{flex:1;min-width:0}
+.filts .fnum{flex:none;font-style:normal;font-size:12px;font-weight:600;color:var(--grey)}
+.filts .fch.on{background:var(--yellow);font-weight:700}
+.filts .fch.on .fbox{background:var(--black);border-color:var(--black)}
+.filts .fch.on .fbox::after{content:"";position:absolute;left:4px;top:1px;width:4px;height:7px;border-right:2px solid var(--yellow);border-bottom:2px solid var(--yellow);transform:rotate(40deg)}
+.filts .fch.on .fnum{color:#3a3000}
+.filts .fch.z{opacity:.35}
+.filts .fch.z:not(.on){cursor:default}
+.filts .fgrp.fold:not(.open) .fopts .fch:nth-child(n+9){display:none}
+.filts .fmore-opt{border:0;background:none;font:inherit;font-size:13px;font-weight:700;color:var(--black);text-decoration:underline;cursor:pointer;padding:0 16px 12px;text-align:left}
+.filts .fstat{min-height:0}
+.filts .fcount{display:block;padding:0 16px;font-size:12.5px;color:var(--grey);line-height:1.35}
+.filts .fcount:not(:empty){padding:12px 16px;border-top:1px solid #efecdf}
+.filts .fcount b{color:var(--black)}
 .fmore{margin:22px 0 0}
 .fempty{margin:26px 0;color:var(--grey);font-size:15px}
 .fmore-btn{display:inline-block;border:2px solid var(--black);background:#fff;color:var(--black);padding:11px 26px;font-weight:800;font-size:15px;font-family:inherit;cursor:pointer}
 .fmore-btn:hover{background:var(--yellow);border-color:var(--yellow)}
-.fempty{padding:26px 0;color:var(--grey);font-size:15px}
-@media(max-width:760px){
-  .filts{padding:12px}
-  .filts .frow{flex-direction:column;gap:6px;margin:10px 0}
-  .filts .flab{flex:none;padding-top:0}
-  .filts .fstat{flex-direction:row}
+@media(max-width:1280px){.cat-main .catalog{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:980px){
+  .cat-layout{flex-direction:column;gap:14px}
+  .filts{position:static;flex:none;width:100%;max-height:none;overflow:visible}
+  .filts .fttl{display:none}
+  .filts .fmob{display:inline-block;border:1px solid var(--black);background:#fff;padding:7px 14px;font:inherit;font-size:13px;font-weight:700;cursor:pointer;margin-right:auto}
+  .filts .fbody{display:none}
+  .filts.open .fbody{display:block}
+  .cat-main .catalog{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
+@media(max-width:760px){.cat-main .catalog{grid-template-columns:repeat(2,minmax(0,1fr))}}
 
 /* --- живой поиск: выпадающая выборка под строкой --- */
 form.sg-wrap{position:relative}
@@ -676,7 +701,7 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
   <div class="wrap">
     <div class="crumbs"><a href="index.html">Главная</a> / <a href="catalog.html">Каталог</a> / <a href="cat-gaz.html">Газовые генераторы</a> / Газовый генератор REG G220-3-RE-LF в контейнере с АВР</div>
     <h1>Газовый генератор REG G220-3-RE-LF в контейнере с АВР</h1>
-    <p>400В · Cummins (Великобритания) · Тип запуска: АВР</p>
+    <p>150 кВт · 400В · Cummins (Великобритания) · Тип запуска: АВР</p>
   </div>
 </section>
 <section class="alt">
@@ -685,46 +710,46 @@ footer .fbrands img{height:44px;width:auto;max-width:100%;object-fit:contain;dis
       <div class="big"><img src="images/v2/c71d26642907d64e.jpg" alt="Газовый генератор REG G220-3-RE-LF в контейнере с АВР" loading="lazy"></div>
       <div>
         <div class="price">Цена по запросу</div>
-        <div class="meta">400В · Cummins (Великобритания) · Тип запуска: АВР</div>
+        <div class="meta">150 кВт · 400В · Cummins (Великобритания) · Тип запуска: АВР</div>
         <div class="acts">
           <a class="btn" href="index.html#contact">Заказать</a>
           <a class="btn sec" href="cat-gaz.html">Весь раздел «Газовые генераторы»</a>
         </div>
-        <p class="pdp-note">Цена и характеристики указаны по каталогу поставщика на 01.01.2027. Подберём аналог под задачу.<br>Нужна консультация и подбор? <a href="index.html#contact">Оставьте заявку</a> — с вами свяжутся наши инженеры.</p>
+        <p class="pdp-note">Цена и характеристики указаны по каталогу поставщика на 02.01.2027. Подберём аналог под задачу.<br>Нужна консультация и подбор? <a href="index.html#contact">Оставьте заявку</a> — с вами свяжутся наши инженеры.</p>
       </div>
     </div>
     <h3 class="cat-title" style="margin-top:34px">Характеристики</h3>
     <table class="specs"><tbody><tr><th>Напряжение (Характеристики)</th><td>400 В</td></tr><tr><th>Двигатель</th><td>Cummins (Великобритания)</td></tr><tr><th>Артикул:</th><td>GG220.0-3-RE-LF-REG</td></tr><tr><th>Модель (Основное)</th><td>G220-3-RE-LF</td></tr><tr><th>Основная мощность</th><td>150 кВт / 187.5 кВА</td></tr><tr><th>Резервная мощность</th><td>165 кВт / 206.25 кВА</td></tr><tr><th>Номинальная мощность (пропан)</th><td>150 кВт / 187.5 кВА</td></tr><tr><th>Номинальная мощность (метан)</th><td>150 кВт / 187.5 кВА</td></tr><tr><th>Максимальная мощность (пропан)</th><td>165 кВт / 206.25 кВА</td></tr><tr><th>Максимальная мощность (метан)</th><td>165 кВт / 206.25 кВА</td></tr><tr><th>Напряжение (Основное)</th><td>400 В</td></tr><tr><th>Номинальный ток</th><td>270 А</td></tr><tr><th>Коэффициент мощности</th><td>0.8 (cos φ)</td></tr><tr><th>Количество фаз</th><td>3</td></tr><tr><th>Частота</th><td>50 Гц</td></tr><tr><th>Запуск</th><td>автоматический (АВР)</td></tr><tr><th>Вид топлива</th><td>газ</td></tr><tr><th>Расход</th><td>0.3 м3/кВт.ч</td></tr><tr><th>Исполнение</th><td>в контейнере</td></tr><tr><th>Панель управления</th><td>Smartgen</td></tr><tr><th>Производитель</th><td>REG (Россия)</td></tr><tr><th>Длина</th><td>4500 мм</td></tr><tr><th>Ширина</th><td>2300 мм</td></tr><tr><th>Высота</th><td>2675 мм</td></tr><tr><th>Вес</th><td>5025 кг</td></tr><tr><th>Марка (Двигатель)</th><td>Cummins (Великобритания)</td></tr><tr><th>Модель (Двигатель)</th><td>NTA855</td></tr><tr><th>Тип</th><td>газовый, 4-х тактный</td></tr><tr><th>Количество цилиндров</th><td>6</td></tr><tr><th>Рабочий объём</th><td>14 л</td></tr><tr><th>Охлаждение</th><td>жидкостное</td></tr><tr><th>Частота вращения</th><td>1500 об/мин</td></tr><tr><th>Регулятор оборотов</th><td>механический</td></tr><tr><th>Рекомендуемый тип масла</th><td>SAE 15W40/10W30</td></tr><tr><th>Марка (Генератор)</th><td>Mecc Alte (Италия)</td></tr><tr><th>Тип генератора</th><td>синхронный, бесщеточный</td></tr><tr><th>Класс защиты</th><td>IP23</td></tr><tr><th>Класс изоляции</th><td>H</td></tr><tr><th>Стабильность напряжения</th><td>± 1,5 — 2,5 %</td></tr><tr><th>Гарантия</th><td>12 месяцев</td></tr><tr><th>Модель контейнера:</th><td>БК-4.5</td></tr><tr><th>Диапазон рабочей температуры:</th><td>от - 40 до + 40 °C</td></tr><tr><th>Корпус:</th><td>Металлический каркас</td></tr><tr><th>Обшивка:</th><td>Сэндвич панель 50 мм</td></tr><tr><th>Габариты контейнера, внешние (ДхШхВ):</th><td>4500х2300х2675 мм</td></tr><tr><th>Масса контейнера:</th><td>2025 кг</td></tr><tr><th>Уровень шумоподавления</th><td>10 Дб (А)</td></tr><tr><th>Система внутреннего обогрева:</th><td>Конвектор с терморегулятором (220В)</td></tr><tr><th>Основное освещение:</th><td>Светодиодное (220В)</td></tr><tr><th>Аварийное освещение:</th><td>Светодиодное (12В)</td></tr><tr><th>Пожарная сигнализация:</th><td>да</td></tr><tr><th>Система автоматического пожаротушения:</th><td>Буран</td></tr><tr><th>Система ручного пожаротушения:</th><td>Огнетушитель</td></tr><tr><th>Система приточно-вытяжной вентиляции:</th><td>Клапана с электроприводом (220В)</td></tr><tr><th>Защита от проникновения:</th><td>Входная дверь с ручкой и замком</td></tr><tr><th>Система выпуска отработанных газов:</th><td>да</td></tr><tr><th>Щит собственных нужд:</th><td>да</td></tr><tr><th>Кабельный ввод с защитой от осадков:</th><td>да</td></tr><tr><th>Прокладка кабельных линий в кабельных каналах:</th><td>да</td></tr><tr><th>Резьбовое крепление контура заземления:</th><td>да</td></tr><tr><th>Проушины для транспортировки:</th><td>да</td></tr><tr><th>Проем входной двери:</th><td>820х2000 мм</td></tr><tr><th>Габариты устанавливаемого оборудования, до (ДхШхВ):</th><td>3500x1950x2150 мм</td></tr><tr><th>Масса устанавливаемого оборудования, до:</th><td>5500 кг</td></tr><tr><th>Цвет контейнера (ral):</th><td>уточняйте при заказе</td></tr><tr><th>Серия:</th><td>Стандарт</td></tr><tr><th>Усиленный каркас:</th><td>да</td></tr><tr><th>Усиленный пол:</th><td>да</td></tr><tr><th>Утепление:</th><td>да</td></tr><tr><th>Шумоизоляция:</th><td>да</td></tr><tr><th>Техническая документация:</th><td>да</td></tr><tr><th>Система подкачки топлива:</th><td>опция</td></tr><tr><th>Принудительная вентиляция:</th><td>опция</td></tr><tr><th>Подогрев вентиляционных клапанов:</th><td>опция</td></tr><tr><th>Шумопоглощающая маркиза:</th><td>опция</td></tr><tr><th>Салазки:</th><td>опция</td></tr><tr><th>Охранная сигнализация:</th><td>опция</td></tr><tr><th>Дополнительный отсек:</th><td>опция</td></tr><tr><th>Распашные ворота:</th><td>опция</td></tr></tbody></table>
     <h3 class="cat-title" style="margin-top:30px">Описание</h3>
     <div class="pdp-desc"><p>Газовый генератор REG G220-3-RE-LF используют в качестве резервного источника питания в частном, промышленном или сельскохозяйственном секторе. Он намного экологичнее и экономичнее дизельных аналогов. В основе REG G220-3-RE-LF находится двигатель внутреннего сгорания Cummins и бесщеточный альтернатор синхронного типа Mecc Alte. Газогенератор выгодно приобретать на газифицированные объекты, где не нужно задумываться о количестве топлива.</p><p>Газовая электростанция установлена на прочную стальную раму. В раму вмонтирован шкаф управления с панелью. ПУ оснащена экраном, на котором отображаются выходные технические данные во время работы ГУ. Если произошла внештатная ситуация, на экране отобразится сообщение об ошибке. Опционально панель можно поменять на другую, с более дополнительными функциями. Например, с удаленным мониторингом или синхронизацией с уже имеющимися генераторами.</p><p>Генератор в открытом исполнении нужно размещать только в помещении. В нем должны быть система отвода выхлопных газов и вентиляция. Специалисты нашей компании могут выполнить все услуги по монтажу и пусконаладочным работам для корректной работы.</p><p>ООО «ЭНЕРГОКОНТИНЕНТ» — инжиниринговая компания. Мы предоставляем комплекс услуг по монтажу, ПНР и техническому обслуживанию. Дополнительно можем подключить блок АВР. Он самостоятельно запускает оборудование при обрыве основной сети.</p><p>Беспрепятственный доступ к элементам для осмотра и ремонта</p><p>Удобство визуального мониторинга состояния</p><p>Наиболее экономичный вариант</p><p>Простота встраивания в существующие системы</p><p>Эффективное снижение уровня шума</p><p>Полная защита от атмосферных осадков, пыли и несанкционированного проникновения</p><p>Отсутствие затрат на возведение отдельного здания</p><p>Минимальное время подготовки к работе после монтажа</p><p>Абсолютная защита от любых погодных факторов</p><p>Возможность круглогодичного обслуживания в комфортных условиях</p><p>Дополнительное пространство для установки вспомогательного оборудования</p><p>Готовность к немедленной эксплуатации после доставки на объект</p></div>
-    <div class="pdp-desc">Газовые генераторы: Газовый генератор REG G220-3-RE-LF в контейнере с АВР. Напряжение — 400В. Двигатель — Cummins (Великобритания). Топливо — газ. Тип запуска — АВР. Позиция подходит для объектов с постоянной нагрузкой и экономичным расходом топлива.</div>
+    <div class="pdp-desc">Газовые генераторы: Газовый генератор REG G220-3-RE-LF в контейнере с АВР. Мощность — 150 кВт. Напряжение — 400В. Двигатель — Cummins (Великобритания). Топливо — газ. Тип запуска — АВР. Позиция подходит для объектов с постоянной нагрузкой и экономичным расходом топлива.</div>
     <div class="rel"><h3 class="cat-title">Похожие позиции</h3><div class="catalog">      <div class="item">
-        <div class="thumb"><a href="p/a8/a8891001f8.html"><img src="images/v2/54110388e2afee9c.jpg" alt="Газовый генератор REG G22-3-RE-LS в кожухе с АВР" loading="lazy"></a></div>
-        <h4><a href="p/a8/a8891001f8.html">Газовый генератор REG G22-3-RE-LS в кожухе с АВР</a></h4>
-        <div class="meta">400В · REG (Россия) · Тип запуска: АВР</div>
-        <div class="price">1 439 303 ₽</div>
-        <div class="acts-row"><a class="order" href="p/a8/a8891001f8.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/60/6029c2aa65.html"><img src="images/v2/833008fec6927489.jpg" alt="Газовый генератор Genese GC200 с АВР" loading="lazy"></a></div>
+        <h4><a href="p/60/6029c2aa65.html">Газовый генератор Genese GC200 с АВР</a></h4>
+        <div class="meta">150 кВт · 400В · Genese (Россия) · Тип запуска: АВР</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/60/6029c2aa65.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/50/507cba3170.html"><img src="images/v2/9cfc4d88b8869474.jpg" alt="Газовый генератор REG G23-1-RE-LF в контейнере с АВР" loading="lazy"></a></div>
-        <h4><a href="p/50/507cba3170.html">Газовый генератор REG G23-1-RE-LF в контейнере с АВР</a></h4>
-        <div class="meta">230В · REG (Россия) · Тип запуска: АВР</div>
-        <div class="price">1 679 748 ₽</div>
-        <div class="acts-row"><a class="order" href="p/50/507cba3170.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/0b/0be863f926.html"><img src="images/v2/d6c5867450be205f.jpg" alt="Газовый генератор ФАС 150-3/ЯП" loading="lazy"></a></div>
+        <h4><a href="p/0b/0be863f926.html">Газовый генератор ФАС 150-3/ЯП</a></h4>
+        <div class="meta">150 кВт · 400В · ЯМЗ (Россия) · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер; Вид: на раме</div>
+        <div class="price">3 586 988 ₽</div>
+        <div class="acts-row"><a class="order" href="p/0b/0be863f926.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/ba/ba4e96943f.html"><img src="images/v2/ec779833b6ee4c9b.jpg" alt="Газовый генератор REG G193-3-RE-LF Cummins в контейнере" loading="lazy"></a></div>
-        <h4><a href="p/ba/ba4e96943f.html">Газовый генератор REG G193-3-RE-LF Cummins в контейнере</a></h4>
-        <div class="meta">Cummins (Великобритания) · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер, кожух; Вид: на раме</div>
-        <div class="price">4 832 572 ₽</div>
-        <div class="acts-row"><a class="order" href="p/ba/ba4e96943f.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/d8/d86ceca00d.html"><img src="images/v2/8166d634c0963e7d.jpg" alt="Газовый генератор KOHLER-SDMO GZ200 в кожухе с АВР" loading="lazy"></a></div>
+        <h4><a href="p/d8/d86ceca00d.html">Газовый генератор KOHLER-SDMO GZ200 в кожухе с АВР</a></h4>
+        <div class="meta">157 кВт · 400В · Hyundai/Doosan (Южная Корея) · Тип запуска: АВР</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/d8/d86ceca00d.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
       <div class="item">
-        <div class="thumb"><a href="p/8e/8e91b0f709.html"><img src="images/v2/8aebbd63875a24f3.jpg" alt="Газовый генератор REG G275-3-RE-LF Cummins" loading="lazy"></a></div>
-        <h4><a href="p/8e/8e91b0f709.html">Газовый генератор REG G275-3-RE-LF Cummins</a></h4>
-        <div class="meta">Cummins (Великобритания) · Тип запуска: электростарт, АВР; Исполнение: открытое, контейнер, кожух; Вид: на раме</div>
-        <div class="price">5 243 820 ₽</div>
-        <div class="acts-row"><a class="order" href="p/8e/8e91b0f709.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
+        <div class="thumb"><a href="p/21/217dc95461.html"><img src="images/v2/d69fdcd6b0d53b66.jpg" alt="Газовый генератор KOHLER-SDMO GZ200 в контейнере с АВР" loading="lazy"></a></div>
+        <h4><a href="p/21/217dc95461.html">Газовый генератор KOHLER-SDMO GZ200 в контейнере с АВР</a></h4>
+        <div class="meta">157 кВт · 400В · Hyundai/Doosan (Южная Корея) · Тип запуска: АВР</div>
+        <div class="price">Цена по запросу</div>
+        <div class="acts-row"><a class="order" href="p/21/217dc95461.html">Подробнее</a><a class="order alt" href="index.html#contact">Заказать</a></div>
       </div>
 </div></div>
     <p class="pdp-note">Артикул: 4ce94b08e6. <a href="index.html#contact">Оставить заявку на расчёт</a></p>
